@@ -1,0 +1,10 @@
+# Exported body textures belong to the game and other mods; regenerate with the dev action
+Export/
+
+# C# build output (dotnet build AnimalApparelMoreTextures.csproj -c 1.6); the exporter DLL is dev-only
+obj/
+bin/
+1.6/Assemblies/
+
+__pycache__/
+*.pyc

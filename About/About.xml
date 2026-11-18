@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ModMetaData>
+	<name>Animal Apparel: More Textures</name>
+	<author>tk421storm</author>
+	<packageId>tk421storm.AnimalApparelMoreTextures</packageId>
+	<supportedVersions>
+		<li>1.6</li>
+	</supportedVersions>
+	<description>Adds armor textures from Animal Apparel: Basic Armor to more medium and large animals, vanilla and modded. Development build.</description>
+	<modDependencies>
+		<li>
+			<packageId>Ingendum.AnimalApparelFramework</packageId>
+			<displayName>Animal Apparel: Framework</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/3513825850</steamWorkshopUrl>
+		</li>
+		<li>
+			<packageId>Ingendum.AnimalArmorBasic</packageId>
+			<displayName>Animal Apparel: Basic Armor</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/3513849448</steamWorkshopUrl>
+		</li>
+	</modDependencies>
+	<loadAfter>
+		<li>Ingendum.AnimalApparelFramework</li>
+		<li>Ingendum.AnimalArmorBasic</li>
+		<li>Ingendum.AnimalArmorUniversal</li>
+	</loadAfter>
+</ModMetaData>

@@ -1,0 +1,44 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- RimWorld 1.6 (Unity Mono, .NET Framework 4.8 profile). Build with: dotnet build AnimalApparelMoreTextures.csproj -c 1.6
+       The DLL only holds the dev-mode texture exporter; the released mod is meant to be textures and patches only. -->
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <Configurations>1.6</Configurations>
+    <Platforms>AnyCPU</Platforms>
+    <AssemblyName>AnimalApparelMoreTextures</AssemblyName>
+    <RootNamespace>AnimalApparelMoreTextures</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <!-- The folder also holds Python tooling and exported images, so source files are listed explicitly -->
+    <EnableDefaultItems>false</EnableDefaultItems>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <OutputPath>$(Configuration)\Assemblies\</OutputPath>
+    <DisableImplicitConfigurationDefines>true</DisableImplicitConfigurationDefines>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>portable</DebugType>
+    <Optimize>true</Optimize>
+    <RimWorldDir>..\..\</RimWorldDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)' == '1.6'">
+    <DefineConstants>v1_6</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Source\*.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Assembly-CSharp">
+      <HintPath>$(RimWorldDir)RimWorldWin64_Data\Managed\Assembly-CSharp.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(RimWorldDir)RimWorldWin64_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ImageConversionModule">
+      <HintPath>$(RimWorldDir)RimWorldWin64_Data\Managed\UnityEngine.ImageConversionModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,69 @@
+{
+ "_doc": [
+  "Which exported targets (Export/manifest.json, target: true) we try to draw armor for, by group.",
+  "quadruped / insect / bird: a close donor exists; generate. hard: possible but no close donor; later, by hand or skip.",
+  "skip: never generate. Targets missing from every list are treated as skip and reported by check_targets.py.",
+  "Animals that already have some sprites (Horse, Cow, ...) only get their missing slots filled."
+ ],
+ "groups": {
+  "quadruped": [
+   "Bear_Grizzly", "Bear_Polar", "Bison", "Boomalope", "Caribou", "Cougar", "Cow", "Deer", "Donkey", "Dromedary",
+   "Elephant", "Elk", "Horse", "Husky", "Ibex", "Megasloth", "Muffalo", "Panther", "Pig", "Rhinoceros", "Thrumbo",
+   "Warg", "WildBoar", "Wolf_Arctic", "Wolf_Timber", "Yak",
+   "Toxalope",
+   "AlphaThrumbo", "BogHound", "Cat_Scimitar", "Hippo", "Mastodon", "Moose", "Muskox", "Panda", "Tiger", "Wolf_Great",
+   "BotchJob_UndeadHorse", "BotchJob_UndeadWarg",
+   "RG_Hemolope", "RG_Neutrolope", "RG_Synthetion",
+   "RK_KingHamster",
+   "AEXP_AfricanWildDog", "AEXP_BlackRhino", "AEXP_Quagga", "AEXP_Thylacine",
+   "AEXP_BlackBear", "AEXP_Camel", "AEXP_CatMaineCoon", "AEXP_Cheetah", "AEXP_GermanShepherd", "AEXP_Giraffe",
+   "AEXP_GreatDane", "AEXP_IndianElephant", "AEXP_Jaguar", "AEXP_Lion", "AEXP_MegaWolverine", "AEXP_Tapir",
+   "AEXP_WelshTerrier", "AEXP_Wildebeest", "AEXP_Zebra",
+   "VAEWaste_Toxbear", "VAEWaste_Toxlion", "VAEWaste_Wasteboar", "VAEWaste_Wastedeer", "VAEWaste_Wasteffalo",
+   "AA_ArcticLion", "AA_ChameleonYak", "AA_Darkbeast", "AA_DuskProwler", "AA_Frostling", "AA_FrostLynx", "AA_Genix",
+   "AA_Gigantelope", "AA_Groundrunner", "AA_Nightling", "AA_NightMule", "AA_NightRam", "AA_Radyak", "AA_RayHound",
+   "AA_RipperHound", "AA_SandLion", "AA_SandProwler", "AA_SpinedGow", "AA_Thunderbeast", "AA_Thunderox", "AA_WindBeast"
+  ],
+  "insect": [
+   "Megaspider",
+   "VFEI2_Acidspitter", "VFEI2_Empress", "VFEI2_Fuelmite", "VFEI2_Gigalocust", "VFEI2_Gigamite", "VFEI2_Hellbeetle",
+   "VFEI2_Ironclad", "VFEI2_Megapede", "VFEI2_Megawasp", "VFEI2_Patriarch", "VFEI2_Queen", "VFEI2_RoyalMegaspider",
+   "VFEI2_RoyalSpelopede", "VFEI2_Silverfish", "VFEI2_Tankroach", "VFEI2_Teramantis", "VFEI2_Titantick", "VFEI2_Venomite",
+   "VFEI2_BlackEmpress", "VFEI2_BlackQueen", "AAVPE_BlackQueen",
+   "AA_Animalisk", "AA_Blizzarisk", "AA_BlizzariskClutchMother", "AA_Cinderlisk", "AA_Dunealisk",
+   "AA_DunealiskClutchMother", "AA_Feralisk", "AA_FeraliskClutchMother", "AA_Junglelisk",
+   "AA_BlackSpelopede", "AA_BlackSpider", "AA_ChemfuelMyrmidon", "AA_CrepuscularBeetle", "AA_IronhuskBeetle",
+   "AA_Ravager", "AA_Thermadon"
+  ],
+  "bird": [
+   "Ostrich", "AEXP_Moa",
+   "AA_DesertAve", "AA_FrostAve", "AA_GiantCrownedSilkie", "AA_MeadowAve", "AA_NightAve", "AA_RoyalAve"
+  ],
+  "hard": [
+   "Alligator", "Gorilla", "SeaLion", "Walrus",
+   "BotchJob_UndeadDragon",
+   "RG_ArcticDrak", "RG_Rimclaw", "RG_WoollyStegosaurus",
+   "AEXP_Crocodile", "AEXP_Kangaroo",
+   "VAEWaste_Megatardi", "VAEWaste_Pestigator", "VAEWaste_Toxiguana", "VAEWaste_Toxscorpion",
+   "AA_Agaripawn", "AA_Barbslinger", "AA_Behemoth", "AA_Bobeene", "AA_DarkVandal", "AA_DecayDrake", "AA_Erin",
+   "AA_Lockjaw", "AA_OcularNightling", "AA_Razorjack", "AA_RoughPlatedMonitor", "AA_ShadowCharger", "AA_Slurrypede",
+   "AA_Terramorph", "AA_Wildpawn"
+  ],
+  "skip": [
+   "Dryad_Carrier", "HiveQueen", "LavaSnail",
+   "BotchJob_Ghoul", "BotchJob_Skeleton", "BotchJob_UndeadColossus", "BotchJob_Wraith",
+   "AEXP_Anaconda",
+   "VPE_RockConstruct", "VPE_SteelConstruct", "VPE_SummonedSkeleton",
+   "VQEA_Splicefiend", "VQEA_Splicehulk", "VQEA_Spliceling",
+   "VRE_CompanionDryad",
+   "AG_OcularSlinger",
+   "AA_AcanthamoebaGiganteaHuge", "AA_Agaripod", "AA_AnimaColossus", "AA_Atispec", "AA_BlackSpelopede_Temporary",
+   "AA_BlackSpider_Temporary", "AA_BloodShrimp", "AA_BoulderMit", "AA_ColossalAerofleet",
+   "AA_EngorgedTentacularAberration", "AA_FrostboundBehemoth", "AA_FungalHusk", "AA_Gallatross",
+   "AA_GallatrossMoribund", "AA_GreatDevourer", "AA_Helixien", "AA_MammothWorm", "AA_MammothWorm_Temporary",
+   "AA_Mantrap", "AA_MatureFleshbeast", "AA_Metallovore", "AA_Mime", "AA_MycoidColossus", "AA_OcularOriginator",
+   "AA_OvergrownColossus", "AA_Plasmorph", "AA_RaptorShrimp", "AA_RedSpore", "AA_SandSquid", "AA_SummitCrab",
+   "AA_TarGuzzler", "AA_TeratogenicOriginator", "AA_TetraSlug", "AA_UnblinkingEye", "AA_Wildpod"
+  ]
+ }
+}
