@@ -6,6 +6,7 @@
 """
 import io, json, os, struct, sys
 from PIL import Image, ImageDraw
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # run with python -I
 from targets import load_groups
 
 HERE = os.path.dirname(os.path.abspath(__file__))

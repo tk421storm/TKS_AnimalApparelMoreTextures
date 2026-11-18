@@ -1,0 +1,14396 @@
+{
+ "AA_DesertAve": {
+  "group": "bird",
+  "slots": {
+   "Body/Flak": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   },
+   "Head/Flak": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   },
+   "Body/Plate": {
+    "donor": "Ostrich",
+    "score": 0.762,
+    "candidates": [
+     [
+      "Ostrich",
+      0.762
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "AA_FrostAve": {
+  "group": "bird",
+  "slots": {
+   "Body/Flak": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   },
+   "Head/Flak": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   },
+   "Body/Plate": {
+    "donor": "Ostrich",
+    "score": 0.747,
+    "candidates": [
+     [
+      "Ostrich",
+      0.747
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "AA_GiantCrownedSilkie": {
+  "group": "bird",
+  "slots": {
+   "Body/Flak": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   },
+   "Head/Flak": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   },
+   "Body/Plate": {
+    "donor": "Ostrich",
+    "score": 0.698,
+    "candidates": [
+     [
+      "Ostrich",
+      0.698
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   },
+   "Body/Power": {
+    "donor": "AA_MeadowAve",
+    "score": 0.682,
+    "candidates": [
+     [
+      "AA_MeadowAve",
+      0.682
+     ],
+     [
+      "AA_NightAve",
+      0.677
+     ],
+     [
+      "AA_FrostAve",
+      0.675
+     ],
+     [
+      "AA_DesertAve",
+      0.659
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "AA_MeadowAve",
+    "score": 0.682,
+    "candidates": [
+     [
+      "AA_MeadowAve",
+      0.682
+     ],
+     [
+      "AA_NightAve",
+      0.677
+     ],
+     [
+      "AA_FrostAve",
+      0.675
+     ],
+     [
+      "AA_DesertAve",
+      0.659
+     ]
+    ]
+   }
+  }
+ },
+ "AA_MeadowAve": {
+  "group": "bird",
+  "slots": {
+   "Body/Flak": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   },
+   "Head/Flak": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   },
+   "Body/Plate": {
+    "donor": "Ostrich",
+    "score": 0.774,
+    "candidates": [
+     [
+      "Ostrich",
+      0.774
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "AA_NightAve": {
+  "group": "bird",
+  "slots": {
+   "Body/Flak": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   },
+   "Head/Flak": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   },
+   "Body/Plate": {
+    "donor": "Ostrich",
+    "score": 0.756,
+    "candidates": [
+     [
+      "Ostrich",
+      0.756
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "AA_RoyalAve": {
+  "group": "bird",
+  "slots": {
+   "Body/Flak": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   },
+   "Head/Flak": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   },
+   "Body/Plate": {
+    "donor": "Ostrich",
+    "score": 0.724,
+    "candidates": [
+     [
+      "Ostrich",
+      0.724
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "AEXP_Moa": {
+  "group": "bird",
+  "slots": {
+   "Body/Flak": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   },
+   "Head/Flak": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   },
+   "Body/Plate": {
+    "donor": "Ostrich",
+    "score": 0.766,
+    "candidates": [
+     [
+      "Ostrich",
+      0.766
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   },
+   "Body/Power": {
+    "donor": "AA_MeadowAve",
+    "score": 0.684,
+    "candidates": [
+     [
+      "AA_MeadowAve",
+      0.684
+     ],
+     [
+      "AA_NightAve",
+      0.674
+     ],
+     [
+      "AA_FrostAve",
+      0.669
+     ],
+     [
+      "AA_DesertAve",
+      0.643
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "AA_MeadowAve",
+    "score": 0.684,
+    "candidates": [
+     [
+      "AA_MeadowAve",
+      0.684
+     ],
+     [
+      "AA_NightAve",
+      0.674
+     ],
+     [
+      "AA_FrostAve",
+      0.669
+     ],
+     [
+      "AA_DesertAve",
+      0.643
+     ]
+    ]
+   }
+  }
+ },
+ "Ostrich": {
+  "group": "bird",
+  "slots": {
+   "Body/Flak": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   },
+   "Head/Flak": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   },
+   "Head/Plate": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   },
+   "Body/Power": {
+    "donor": "AA_MeadowAve",
+    "score": 0.774,
+    "candidates": [
+     [
+      "AA_MeadowAve",
+      0.774
+     ],
+     [
+      "AA_DesertAve",
+      0.762
+     ],
+     [
+      "AA_NightAve",
+      0.756
+     ],
+     [
+      "AA_FrostAve",
+      0.747
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "AA_MeadowAve",
+    "score": 0.774,
+    "candidates": [
+     [
+      "AA_MeadowAve",
+      0.774
+     ],
+     [
+      "AA_DesertAve",
+      0.762
+     ],
+     [
+      "AA_NightAve",
+      0.756
+     ],
+     [
+      "AA_FrostAve",
+      0.747
+     ]
+    ]
+   }
+  }
+ },
+ "AAVPE_BlackQueen": {
+  "group": "insect",
+  "slots": {
+   "Body/Flak": {
+    "donor": "AA_Cinderlisk",
+    "score": 0.649,
+    "candidates": [
+     [
+      "AA_Cinderlisk",
+      0.649
+     ],
+     [
+      "AA_Blizzarisk",
+      0.638
+     ],
+     [
+      "AA_Dunealisk",
+      0.638
+     ],
+     [
+      "Spelopede",
+      0.589
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Spelopede",
+    "score": 0.589,
+    "candidates": [
+     [
+      "Spelopede",
+      0.589
+     ],
+     [
+      "Megascarab",
+      0.508
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Spelopede",
+    "score": 0.589,
+    "candidates": [
+     [
+      "Spelopede",
+      0.589
+     ],
+     [
+      "Megascarab",
+      0.508
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Spelopede",
+    "score": 0.589,
+    "candidates": [
+     [
+      "Spelopede",
+      0.589
+     ],
+     [
+      "Megascarab",
+      0.508
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "AA_Cinderlisk",
+    "score": 0.649,
+    "candidates": [
+     [
+      "AA_Cinderlisk",
+      0.649
+     ],
+     [
+      "AA_Blizzarisk",
+      0.638
+     ],
+     [
+      "AA_Dunealisk",
+      0.638
+     ],
+     [
+      "AA_Animalisk",
+      0.586
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "AA_Animalisk": {
+  "group": "insect",
+  "slots": {
+   "Head/Flak": {
+    "donor": "Spelopede",
+    "score": 0.677,
+    "candidates": [
+     [
+      "Spelopede",
+      0.677
+     ],
+     [
+      "Megascarab",
+      0.666
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Spelopede",
+    "score": 0.677,
+    "candidates": [
+     [
+      "Spelopede",
+      0.677
+     ],
+     [
+      "Megascarab",
+      0.666
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Spelopede",
+    "score": 0.677,
+    "candidates": [
+     [
+      "Spelopede",
+      0.677
+     ],
+     [
+      "Megascarab",
+      0.666
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "AA_BlackSpelopede": {
+  "group": "insect",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Spelopede",
+    "score": 0.889,
+    "candidates": [
+     [
+      "Spelopede",
+      0.889
+     ],
+     [
+      "AA_Animalisk",
+      0.7
+     ],
+     [
+      "AA_Feralisk",
+      0.689
+     ],
+     [
+      "AA_Junglelisk",
+      0.682
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Spelopede",
+    "score": 0.889,
+    "candidates": [
+     [
+      "Spelopede",
+      0.889
+     ],
+     [
+      "Megascarab",
+      0.644
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Spelopede",
+    "score": 0.889,
+    "candidates": [
+     [
+      "Spelopede",
+      0.889
+     ],
+     [
+      "Megascarab",
+      0.644
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Spelopede",
+    "score": 0.889,
+    "candidates": [
+     [
+      "Spelopede",
+      0.889
+     ],
+     [
+      "Megascarab",
+      0.644
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "AA_Animalisk",
+    "score": 0.7,
+    "candidates": [
+     [
+      "AA_Animalisk",
+      0.7
+     ],
+     [
+      "AA_Feralisk",
+      0.689
+     ],
+     [
+      "AA_Junglelisk",
+      0.682
+     ],
+     [
+      "AA_Dunealisk",
+      0.645
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "AA_BlackSpider": {
+  "group": "insect",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Spelopede",
+    "score": 0.764,
+    "candidates": [
+     [
+      "Spelopede",
+      0.764
+     ],
+     [
+      "AA_Dunealisk",
+      0.696
+     ],
+     [
+      "AA_Blizzarisk",
+      0.693
+     ],
+     [
+      "AA_Cinderlisk",
+      0.679
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Spelopede",
+    "score": 0.764,
+    "candidates": [
+     [
+      "Spelopede",
+      0.764
+     ],
+     [
+      "Megascarab",
+      0.649
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Spelopede",
+    "score": 0.764,
+    "candidates": [
+     [
+      "Spelopede",
+      0.764
+     ],
+     [
+      "Megascarab",
+      0.649
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Spelopede",
+    "score": 0.764,
+    "candidates": [
+     [
+      "Spelopede",
+      0.764
+     ],
+     [
+      "Megascarab",
+      0.649
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "AA_Dunealisk",
+    "score": 0.696,
+    "candidates": [
+     [
+      "AA_Dunealisk",
+      0.696
+     ],
+     [
+      "AA_Blizzarisk",
+      0.693
+     ],
+     [
+      "AA_Cinderlisk",
+      0.679
+     ],
+     [
+      "AA_Animalisk",
+      0.678
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "AA_Blizzarisk": {
+  "group": "insect",
+  "slots": {
+   "Head/Flak": {
+    "donor": "Spelopede",
+    "score": 0.612,
+    "candidates": [
+     [
+      "Spelopede",
+      0.612
+     ],
+     [
+      "Megascarab",
+      0.608
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Spelopede",
+    "score": 0.612,
+    "candidates": [
+     [
+      "Spelopede",
+      0.612
+     ],
+     [
+      "Megascarab",
+      0.608
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Spelopede",
+    "score": 0.612,
+    "candidates": [
+     [
+      "Spelopede",
+      0.612
+     ],
+     [
+      "Megascarab",
+      0.608
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "AA_BlizzariskClutchMother": {
+  "group": "insect",
+  "slots": {
+   "Body/Flak": {
+    "donor": "AA_Cinderlisk",
+    "score": 0.86,
+    "candidates": [
+     [
+      "AA_Cinderlisk",
+      0.86
+     ],
+     [
+      "AA_Dunealisk",
+      0.842
+     ],
+     [
+      "AA_Blizzarisk",
+      0.837
+     ],
+     [
+      "AA_Junglelisk",
+      0.792
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Spelopede",
+    "score": 0.58,
+    "candidates": [
+     [
+      "Spelopede",
+      0.58
+     ],
+     [
+      "Megascarab",
+      0.574
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Spelopede",
+    "score": 0.58,
+    "candidates": [
+     [
+      "Spelopede",
+      0.58
+     ],
+     [
+      "Megascarab",
+      0.574
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Spelopede",
+    "score": 0.58,
+    "candidates": [
+     [
+      "Spelopede",
+      0.58
+     ],
+     [
+      "Megascarab",
+      0.574
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "AA_Cinderlisk",
+    "score": 0.86,
+    "candidates": [
+     [
+      "AA_Cinderlisk",
+      0.86
+     ],
+     [
+      "AA_Dunealisk",
+      0.842
+     ],
+     [
+      "AA_Blizzarisk",
+      0.837
+     ],
+     [
+      "AA_Junglelisk",
+      0.792
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "AA_ChemfuelMyrmidon": {
+  "group": "insect",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Spelopede",
+    "score": 0.769,
+    "candidates": [
+     [
+      "Spelopede",
+      0.769
+     ],
+     [
+      "AA_Dunealisk",
+      0.634
+     ],
+     [
+      "AA_Animalisk",
+      0.633
+     ],
+     [
+      "AA_Cinderlisk",
+      0.632
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Spelopede",
+    "score": 0.769,
+    "candidates": [
+     [
+      "Spelopede",
+      0.769
+     ],
+     [
+      "Megascarab",
+      0.6
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Spelopede",
+    "score": 0.769,
+    "candidates": [
+     [
+      "Spelopede",
+      0.769
+     ],
+     [
+      "Megascarab",
+      0.6
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Spelopede",
+    "score": 0.769,
+    "candidates": [
+     [
+      "Spelopede",
+      0.769
+     ],
+     [
+      "Megascarab",
+      0.6
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "AA_Dunealisk",
+    "score": 0.634,
+    "candidates": [
+     [
+      "AA_Dunealisk",
+      0.634
+     ],
+     [
+      "AA_Animalisk",
+      0.633
+     ],
+     [
+      "AA_Cinderlisk",
+      0.632
+     ],
+     [
+      "AA_Blizzarisk",
+      0.627
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "AA_Cinderlisk": {
+  "group": "insect",
+  "slots": {
+   "Head/Flak": {
+    "donor": "Spelopede",
+    "score": 0.61,
+    "candidates": [
+     [
+      "Spelopede",
+      0.61
+     ],
+     [
+      "Megascarab",
+      0.6
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Spelopede",
+    "score": 0.61,
+    "candidates": [
+     [
+      "Spelopede",
+      0.61
+     ],
+     [
+      "Megascarab",
+      0.6
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Spelopede",
+    "score": 0.61,
+    "candidates": [
+     [
+      "Spelopede",
+      0.61
+     ],
+     [
+      "Megascarab",
+      0.6
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "AA_CrepuscularBeetle": {
+  "group": "insect",
+  "slots": {
+   "Body/Flak": {
+    "donor": "AA_Cinderlisk",
+    "score": 0.675,
+    "candidates": [
+     [
+      "AA_Cinderlisk",
+      0.675
+     ],
+     [
+      "Spelopede",
+      0.673
+     ],
+     [
+      "AA_Blizzarisk",
+      0.661
+     ],
+     [
+      "AA_Dunealisk",
+      0.655
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Spelopede",
+    "score": 0.673,
+    "candidates": [
+     [
+      "Spelopede",
+      0.673
+     ],
+     [
+      "Megascarab",
+      0.575
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Spelopede",
+    "score": 0.673,
+    "candidates": [
+     [
+      "Spelopede",
+      0.673
+     ],
+     [
+      "Megascarab",
+      0.575
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Spelopede",
+    "score": 0.673,
+    "candidates": [
+     [
+      "Spelopede",
+      0.673
+     ],
+     [
+      "Megascarab",
+      0.575
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "AA_Cinderlisk",
+    "score": 0.675,
+    "candidates": [
+     [
+      "AA_Cinderlisk",
+      0.675
+     ],
+     [
+      "AA_Blizzarisk",
+      0.661
+     ],
+     [
+      "AA_Dunealisk",
+      0.655
+     ],
+     [
+      "AA_Animalisk",
+      0.594
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "AA_Dunealisk": {
+  "group": "insect",
+  "slots": {
+   "Head/Flak": {
+    "donor": "Megascarab",
+    "score": 0.622,
+    "candidates": [
+     [
+      "Megascarab",
+      0.622
+     ],
+     [
+      "Spelopede",
+      0.617
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Megascarab",
+    "score": 0.622,
+    "candidates": [
+     [
+      "Megascarab",
+      0.622
+     ],
+     [
+      "Spelopede",
+      0.617
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Megascarab",
+    "score": 0.622,
+    "candidates": [
+     [
+      "Megascarab",
+      0.622
+     ],
+     [
+      "Spelopede",
+      0.617
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "AA_DunealiskClutchMother": {
+  "group": "insect",
+  "slots": {
+   "Body/Flak": {
+    "donor": "AA_Cinderlisk",
+    "score": 0.885,
+    "candidates": [
+     [
+      "AA_Cinderlisk",
+      0.885
+     ],
+     [
+      "AA_Dunealisk",
+      0.865
+     ],
+     [
+      "AA_Blizzarisk",
+      0.856
+     ],
+     [
+      "AA_Junglelisk",
+      0.809
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Spelopede",
+    "score": 0.576,
+    "candidates": [
+     [
+      "Spelopede",
+      0.576
+     ],
+     [
+      "Megascarab",
+      0.561
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Spelopede",
+    "score": 0.576,
+    "candidates": [
+     [
+      "Spelopede",
+      0.576
+     ],
+     [
+      "Megascarab",
+      0.561
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Spelopede",
+    "score": 0.576,
+    "candidates": [
+     [
+      "Spelopede",
+      0.576
+     ],
+     [
+      "Megascarab",
+      0.561
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "AA_Cinderlisk",
+    "score": 0.885,
+    "candidates": [
+     [
+      "AA_Cinderlisk",
+      0.885
+     ],
+     [
+      "AA_Dunealisk",
+      0.865
+     ],
+     [
+      "AA_Blizzarisk",
+      0.856
+     ],
+     [
+      "AA_Junglelisk",
+      0.809
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "AA_Feralisk": {
+  "group": "insect",
+  "slots": {
+   "Head/Flak": {
+    "donor": "Spelopede",
+    "score": 0.66,
+    "candidates": [
+     [
+      "Spelopede",
+      0.66
+     ],
+     [
+      "Megascarab",
+      0.652
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Spelopede",
+    "score": 0.66,
+    "candidates": [
+     [
+      "Spelopede",
+      0.66
+     ],
+     [
+      "Megascarab",
+      0.652
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Spelopede",
+    "score": 0.66,
+    "candidates": [
+     [
+      "Spelopede",
+      0.66
+     ],
+     [
+      "Megascarab",
+      0.652
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "AA_FeraliskClutchMother": {
+  "group": "insect",
+  "slots": {
+   "Body/Flak": {
+    "donor": "AA_Blizzarisk",
+    "score": 0.872,
+    "candidates": [
+     [
+      "AA_Blizzarisk",
+      0.872
+     ],
+     [
+      "AA_Cinderlisk",
+      0.871
+     ],
+     [
+      "AA_Dunealisk",
+      0.843
+     ],
+     [
+      "AA_Feralisk",
+      0.813
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Spelopede",
+    "score": 0.584,
+    "candidates": [
+     [
+      "Spelopede",
+      0.584
+     ],
+     [
+      "Megascarab",
+      0.566
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Spelopede",
+    "score": 0.584,
+    "candidates": [
+     [
+      "Spelopede",
+      0.584
+     ],
+     [
+      "Megascarab",
+      0.566
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Spelopede",
+    "score": 0.584,
+    "candidates": [
+     [
+      "Spelopede",
+      0.584
+     ],
+     [
+      "Megascarab",
+      0.566
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "AA_Blizzarisk",
+    "score": 0.872,
+    "candidates": [
+     [
+      "AA_Blizzarisk",
+      0.872
+     ],
+     [
+      "AA_Cinderlisk",
+      0.871
+     ],
+     [
+      "AA_Dunealisk",
+      0.843
+     ],
+     [
+      "AA_Feralisk",
+      0.813
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "AA_IronhuskBeetle": {
+  "group": "insect",
+  "slots": {
+   "Body/Flak": {
+    "donor": "AA_Cinderlisk",
+    "score": 0.782,
+    "candidates": [
+     [
+      "AA_Cinderlisk",
+      0.782
+     ],
+     [
+      "AA_Dunealisk",
+      0.758
+     ],
+     [
+      "AA_Blizzarisk",
+      0.755
+     ],
+     [
+      "AA_Animalisk",
+      0.71
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Megascarab",
+    "score": 0.687,
+    "candidates": [
+     [
+      "Megascarab",
+      0.687
+     ],
+     [
+      "Spelopede",
+      0.617
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Megascarab",
+    "score": 0.687,
+    "candidates": [
+     [
+      "Megascarab",
+      0.687
+     ],
+     [
+      "Spelopede",
+      0.617
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Megascarab",
+    "score": 0.687,
+    "candidates": [
+     [
+      "Megascarab",
+      0.687
+     ],
+     [
+      "Spelopede",
+      0.617
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "AA_Cinderlisk",
+    "score": 0.782,
+    "candidates": [
+     [
+      "AA_Cinderlisk",
+      0.782
+     ],
+     [
+      "AA_Dunealisk",
+      0.758
+     ],
+     [
+      "AA_Blizzarisk",
+      0.755
+     ],
+     [
+      "AA_Animalisk",
+      0.71
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "AA_Junglelisk": {
+  "group": "insect",
+  "slots": {
+   "Head/Flak": {
+    "donor": "Spelopede",
+    "score": 0.657,
+    "candidates": [
+     [
+      "Spelopede",
+      0.657
+     ],
+     [
+      "Megascarab",
+      0.653
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Spelopede",
+    "score": 0.657,
+    "candidates": [
+     [
+      "Spelopede",
+      0.657
+     ],
+     [
+      "Megascarab",
+      0.653
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Spelopede",
+    "score": 0.657,
+    "candidates": [
+     [
+      "Spelopede",
+      0.657
+     ],
+     [
+      "Megascarab",
+      0.653
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "AA_Ravager": {
+  "group": "insect",
+  "slots": {
+   "Body/Flak": {
+    "donor": "AA_Cinderlisk",
+    "score": 0.575,
+    "candidates": [
+     [
+      "AA_Cinderlisk",
+      0.575
+     ],
+     [
+      "AA_Dunealisk",
+      0.543
+     ],
+     [
+      "AA_Blizzarisk",
+      0.539
+     ],
+     [
+      "Spelopede",
+      0.526
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Spelopede",
+    "score": 0.526,
+    "candidates": [
+     [
+      "Spelopede",
+      0.526
+     ],
+     [
+      "Megascarab",
+      0.409
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Spelopede",
+    "score": 0.526,
+    "candidates": [
+     [
+      "Spelopede",
+      0.526
+     ],
+     [
+      "Megascarab",
+      0.409
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Spelopede",
+    "score": 0.526,
+    "candidates": [
+     [
+      "Spelopede",
+      0.526
+     ],
+     [
+      "Megascarab",
+      0.409
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "AA_Cinderlisk",
+    "score": 0.575,
+    "candidates": [
+     [
+      "AA_Cinderlisk",
+      0.575
+     ],
+     [
+      "AA_Dunealisk",
+      0.543
+     ],
+     [
+      "AA_Blizzarisk",
+      0.539
+     ],
+     [
+      "AA_Animalisk",
+      0.505
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "AA_Thermadon": {
+  "group": "insect",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Spelopede",
+    "score": 0.766,
+    "candidates": [
+     [
+      "Spelopede",
+      0.766
+     ],
+     [
+      "AA_Dunealisk",
+      0.646
+     ],
+     [
+      "AA_Blizzarisk",
+      0.644
+     ],
+     [
+      "AA_Cinderlisk",
+      0.642
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Spelopede",
+    "score": 0.766,
+    "candidates": [
+     [
+      "Spelopede",
+      0.766
+     ],
+     [
+      "Megascarab",
+      0.604
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Spelopede",
+    "score": 0.766,
+    "candidates": [
+     [
+      "Spelopede",
+      0.766
+     ],
+     [
+      "Megascarab",
+      0.604
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Spelopede",
+    "score": 0.766,
+    "candidates": [
+     [
+      "Spelopede",
+      0.766
+     ],
+     [
+      "Megascarab",
+      0.604
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "AA_Dunealisk",
+    "score": 0.646,
+    "candidates": [
+     [
+      "AA_Dunealisk",
+      0.646
+     ],
+     [
+      "AA_Blizzarisk",
+      0.644
+     ],
+     [
+      "AA_Cinderlisk",
+      0.642
+     ],
+     [
+      "AA_Animalisk",
+      0.635
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "Megaspider": {
+  "group": "insect",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Spelopede",
+    "score": 0.715,
+    "candidates": [
+     [
+      "Spelopede",
+      0.715
+     ],
+     [
+      "AA_Animalisk",
+      0.672
+     ],
+     [
+      "AA_Junglelisk",
+      0.652
+     ],
+     [
+      "AA_Dunealisk",
+      0.647
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Spelopede",
+    "score": 0.715,
+    "candidates": [
+     [
+      "Spelopede",
+      0.715
+     ],
+     [
+      "Megascarab",
+      0.595
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Spelopede",
+    "score": 0.715,
+    "candidates": [
+     [
+      "Spelopede",
+      0.715
+     ],
+     [
+      "Megascarab",
+      0.595
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Spelopede",
+    "score": 0.715,
+    "candidates": [
+     [
+      "Spelopede",
+      0.715
+     ],
+     [
+      "Megascarab",
+      0.595
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "AA_Animalisk",
+    "score": 0.672,
+    "candidates": [
+     [
+      "AA_Animalisk",
+      0.672
+     ],
+     [
+      "AA_Junglelisk",
+      0.652
+     ],
+     [
+      "AA_Dunealisk",
+      0.647
+     ],
+     [
+      "AA_Feralisk",
+      0.645
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "VFEI2_Acidspitter": {
+  "group": "insect",
+  "slots": {
+   "Body/Flak": {
+    "donor": "AA_Dunealisk",
+    "score": 0.79,
+    "candidates": [
+     [
+      "AA_Dunealisk",
+      0.79
+     ],
+     [
+      "AA_Blizzarisk",
+      0.781
+     ],
+     [
+      "AA_Cinderlisk",
+      0.762
+     ],
+     [
+      "AA_Animalisk",
+      0.742
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Megascarab",
+    "score": 0.649,
+    "candidates": [
+     [
+      "Megascarab",
+      0.649
+     ],
+     [
+      "Spelopede",
+      0.648
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Megascarab",
+    "score": 0.649,
+    "candidates": [
+     [
+      "Megascarab",
+      0.649
+     ],
+     [
+      "Spelopede",
+      0.648
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Megascarab",
+    "score": 0.649,
+    "candidates": [
+     [
+      "Megascarab",
+      0.649
+     ],
+     [
+      "Spelopede",
+      0.648
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "AA_Dunealisk",
+    "score": 0.79,
+    "candidates": [
+     [
+      "AA_Dunealisk",
+      0.79
+     ],
+     [
+      "AA_Blizzarisk",
+      0.781
+     ],
+     [
+      "AA_Cinderlisk",
+      0.762
+     ],
+     [
+      "AA_Animalisk",
+      0.742
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "VFEI2_BlackEmpress": {
+  "group": "insect",
+  "slots": {
+   "Body/Flak": {
+    "donor": "AA_Cinderlisk",
+    "score": 0.563,
+    "candidates": [
+     [
+      "AA_Cinderlisk",
+      0.563
+     ],
+     [
+      "AA_Blizzarisk",
+      0.538
+     ],
+     [
+      "AA_Dunealisk",
+      0.529
+     ],
+     [
+      "Spelopede",
+      0.485
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Spelopede",
+    "score": 0.485,
+    "candidates": [
+     [
+      "Spelopede",
+      0.485
+     ],
+     [
+      "Megascarab",
+      0.384
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Spelopede",
+    "score": 0.485,
+    "candidates": [
+     [
+      "Spelopede",
+      0.485
+     ],
+     [
+      "Megascarab",
+      0.384
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Spelopede",
+    "score": 0.485,
+    "candidates": [
+     [
+      "Spelopede",
+      0.485
+     ],
+     [
+      "Megascarab",
+      0.384
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "AA_Cinderlisk",
+    "score": 0.563,
+    "candidates": [
+     [
+      "AA_Cinderlisk",
+      0.563
+     ],
+     [
+      "AA_Blizzarisk",
+      0.538
+     ],
+     [
+      "AA_Dunealisk",
+      0.529
+     ],
+     [
+      "AA_Feralisk",
+      0.476
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "VFEI2_BlackQueen": {
+  "group": "insect",
+  "slots": {
+   "Body/Flak": {
+    "donor": "AA_Cinderlisk",
+    "score": 0.649,
+    "candidates": [
+     [
+      "AA_Cinderlisk",
+      0.649
+     ],
+     [
+      "AA_Blizzarisk",
+      0.638
+     ],
+     [
+      "AA_Dunealisk",
+      0.638
+     ],
+     [
+      "Spelopede",
+      0.589
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Spelopede",
+    "score": 0.589,
+    "candidates": [
+     [
+      "Spelopede",
+      0.589
+     ],
+     [
+      "Megascarab",
+      0.508
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Spelopede",
+    "score": 0.589,
+    "candidates": [
+     [
+      "Spelopede",
+      0.589
+     ],
+     [
+      "Megascarab",
+      0.508
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Spelopede",
+    "score": 0.589,
+    "candidates": [
+     [
+      "Spelopede",
+      0.589
+     ],
+     [
+      "Megascarab",
+      0.508
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "AA_Cinderlisk",
+    "score": 0.649,
+    "candidates": [
+     [
+      "AA_Cinderlisk",
+      0.649
+     ],
+     [
+      "AA_Blizzarisk",
+      0.638
+     ],
+     [
+      "AA_Dunealisk",
+      0.638
+     ],
+     [
+      "AA_Animalisk",
+      0.586
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "VFEI2_Empress": {
+  "group": "insect",
+  "slots": {
+   "Body/Flak": {
+    "donor": "AA_Dunealisk",
+    "score": 0.704,
+    "candidates": [
+     [
+      "AA_Dunealisk",
+      0.704
+     ],
+     [
+      "AA_Cinderlisk",
+      0.703
+     ],
+     [
+      "AA_Blizzarisk",
+      0.686
+     ],
+     [
+      "AA_Animalisk",
+      0.661
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Spelopede",
+    "score": 0.612,
+    "candidates": [
+     [
+      "Spelopede",
+      0.612
+     ],
+     [
+      "Megascarab",
+      0.554
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Spelopede",
+    "score": 0.612,
+    "candidates": [
+     [
+      "Spelopede",
+      0.612
+     ],
+     [
+      "Megascarab",
+      0.554
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Spelopede",
+    "score": 0.612,
+    "candidates": [
+     [
+      "Spelopede",
+      0.612
+     ],
+     [
+      "Megascarab",
+      0.554
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "AA_Dunealisk",
+    "score": 0.704,
+    "candidates": [
+     [
+      "AA_Dunealisk",
+      0.704
+     ],
+     [
+      "AA_Cinderlisk",
+      0.703
+     ],
+     [
+      "AA_Blizzarisk",
+      0.686
+     ],
+     [
+      "AA_Animalisk",
+      0.661
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "VFEI2_Fuelmite": {
+  "group": "insect",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Spelopede",
+    "score": 0.672,
+    "candidates": [
+     [
+      "Spelopede",
+      0.672
+     ],
+     [
+      "AA_Blizzarisk",
+      0.655
+     ],
+     [
+      "AA_Feralisk",
+      0.653
+     ],
+     [
+      "AA_Cinderlisk",
+      0.642
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Spelopede",
+    "score": 0.672,
+    "candidates": [
+     [
+      "Spelopede",
+      0.672
+     ],
+     [
+      "Megascarab",
+      0.565
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Spelopede",
+    "score": 0.672,
+    "candidates": [
+     [
+      "Spelopede",
+      0.672
+     ],
+     [
+      "Megascarab",
+      0.565
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Spelopede",
+    "score": 0.672,
+    "candidates": [
+     [
+      "Spelopede",
+      0.672
+     ],
+     [
+      "Megascarab",
+      0.565
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "AA_Blizzarisk",
+    "score": 0.655,
+    "candidates": [
+     [
+      "AA_Blizzarisk",
+      0.655
+     ],
+     [
+      "AA_Feralisk",
+      0.653
+     ],
+     [
+      "AA_Cinderlisk",
+      0.642
+     ],
+     [
+      "AA_Junglelisk",
+      0.641
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "VFEI2_Gigalocust": {
+  "group": "insect",
+  "slots": {
+   "Body/Flak": {
+    "donor": "AA_Dunealisk",
+    "score": 0.752,
+    "candidates": [
+     [
+      "AA_Dunealisk",
+      0.752
+     ],
+     [
+      "AA_Blizzarisk",
+      0.751
+     ],
+     [
+      "AA_Cinderlisk",
+      0.738
+     ],
+     [
+      "AA_Feralisk",
+      0.69
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Spelopede",
+    "score": 0.577,
+    "candidates": [
+     [
+      "Spelopede",
+      0.577
+     ],
+     [
+      "Megascarab",
+      0.502
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Spelopede",
+    "score": 0.577,
+    "candidates": [
+     [
+      "Spelopede",
+      0.577
+     ],
+     [
+      "Megascarab",
+      0.502
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Spelopede",
+    "score": 0.577,
+    "candidates": [
+     [
+      "Spelopede",
+      0.577
+     ],
+     [
+      "Megascarab",
+      0.502
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "AA_Dunealisk",
+    "score": 0.752,
+    "candidates": [
+     [
+      "AA_Dunealisk",
+      0.752
+     ],
+     [
+      "AA_Blizzarisk",
+      0.751
+     ],
+     [
+      "AA_Cinderlisk",
+      0.738
+     ],
+     [
+      "AA_Feralisk",
+      0.69
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "VFEI2_Gigamite": {
+  "group": "insect",
+  "slots": {
+   "Body/Flak": {
+    "donor": "AA_Cinderlisk",
+    "score": 0.746,
+    "candidates": [
+     [
+      "AA_Cinderlisk",
+      0.746
+     ],
+     [
+      "AA_Dunealisk",
+      0.736
+     ],
+     [
+      "AA_Blizzarisk",
+      0.729
+     ],
+     [
+      "AA_Animalisk",
+      0.695
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Spelopede",
+    "score": 0.589,
+    "candidates": [
+     [
+      "Spelopede",
+      0.589
+     ],
+     [
+      "Megascarab",
+      0.54
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Spelopede",
+    "score": 0.589,
+    "candidates": [
+     [
+      "Spelopede",
+      0.589
+     ],
+     [
+      "Megascarab",
+      0.54
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Spelopede",
+    "score": 0.589,
+    "candidates": [
+     [
+      "Spelopede",
+      0.589
+     ],
+     [
+      "Megascarab",
+      0.54
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "AA_Cinderlisk",
+    "score": 0.746,
+    "candidates": [
+     [
+      "AA_Cinderlisk",
+      0.746
+     ],
+     [
+      "AA_Dunealisk",
+      0.736
+     ],
+     [
+      "AA_Blizzarisk",
+      0.729
+     ],
+     [
+      "AA_Animalisk",
+      0.695
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "VFEI2_Hellbeetle": {
+  "group": "insect",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Spelopede",
+    "score": 0.743,
+    "candidates": [
+     [
+      "Spelopede",
+      0.743
+     ],
+     [
+      "AA_Animalisk",
+      0.679
+     ],
+     [
+      "AA_Junglelisk",
+      0.662
+     ],
+     [
+      "AA_Feralisk",
+      0.652
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Spelopede",
+    "score": 0.743,
+    "candidates": [
+     [
+      "Spelopede",
+      0.743
+     ],
+     [
+      "Megascarab",
+      0.602
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Spelopede",
+    "score": 0.743,
+    "candidates": [
+     [
+      "Spelopede",
+      0.743
+     ],
+     [
+      "Megascarab",
+      0.602
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Spelopede",
+    "score": 0.743,
+    "candidates": [
+     [
+      "Spelopede",
+      0.743
+     ],
+     [
+      "Megascarab",
+      0.602
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "AA_Animalisk",
+    "score": 0.679,
+    "candidates": [
+     [
+      "AA_Animalisk",
+      0.679
+     ],
+     [
+      "AA_Junglelisk",
+      0.662
+     ],
+     [
+      "AA_Feralisk",
+      0.652
+     ],
+     [
+      "AA_Dunealisk",
+      0.651
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "VFEI2_Ironclad": {
+  "group": "insect",
+  "slots": {
+   "Body/Flak": {
+    "donor": "AA_Cinderlisk",
+    "score": 0.747,
+    "candidates": [
+     [
+      "AA_Cinderlisk",
+      0.747
+     ],
+     [
+      "AA_Blizzarisk",
+      0.722
+     ],
+     [
+      "AA_Dunealisk",
+      0.708
+     ],
+     [
+      "AA_Feralisk",
+      0.666
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Spelopede",
+    "score": 0.604,
+    "candidates": [
+     [
+      "Spelopede",
+      0.604
+     ],
+     [
+      "Megascarab",
+      0.495
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Spelopede",
+    "score": 0.604,
+    "candidates": [
+     [
+      "Spelopede",
+      0.604
+     ],
+     [
+      "Megascarab",
+      0.495
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Spelopede",
+    "score": 0.604,
+    "candidates": [
+     [
+      "Spelopede",
+      0.604
+     ],
+     [
+      "Megascarab",
+      0.495
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "AA_Cinderlisk",
+    "score": 0.747,
+    "candidates": [
+     [
+      "AA_Cinderlisk",
+      0.747
+     ],
+     [
+      "AA_Blizzarisk",
+      0.722
+     ],
+     [
+      "AA_Dunealisk",
+      0.708
+     ],
+     [
+      "AA_Feralisk",
+      0.666
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "VFEI2_Megapede": {
+  "group": "insect",
+  "slots": {
+   "Body/Flak": {
+    "donor": "AA_Blizzarisk",
+    "score": 0.769,
+    "candidates": [
+     [
+      "AA_Blizzarisk",
+      0.769
+     ],
+     [
+      "AA_Cinderlisk",
+      0.764
+     ],
+     [
+      "AA_Dunealisk",
+      0.751
+     ],
+     [
+      "AA_Animalisk",
+      0.73
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Spelopede",
+    "score": 0.693,
+    "candidates": [
+     [
+      "Spelopede",
+      0.693
+     ],
+     [
+      "Megascarab",
+      0.615
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Spelopede",
+    "score": 0.693,
+    "candidates": [
+     [
+      "Spelopede",
+      0.693
+     ],
+     [
+      "Megascarab",
+      0.615
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Spelopede",
+    "score": 0.693,
+    "candidates": [
+     [
+      "Spelopede",
+      0.693
+     ],
+     [
+      "Megascarab",
+      0.615
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "AA_Blizzarisk",
+    "score": 0.769,
+    "candidates": [
+     [
+      "AA_Blizzarisk",
+      0.769
+     ],
+     [
+      "AA_Cinderlisk",
+      0.764
+     ],
+     [
+      "AA_Dunealisk",
+      0.751
+     ],
+     [
+      "AA_Animalisk",
+      0.73
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "VFEI2_Megawasp": {
+  "group": "insect",
+  "slots": {
+   "Body/Flak": {
+    "donor": "AA_Animalisk",
+    "score": 0.715,
+    "candidates": [
+     [
+      "AA_Animalisk",
+      0.715
+     ],
+     [
+      "AA_Dunealisk",
+      0.708
+     ],
+     [
+      "AA_Junglelisk",
+      0.698
+     ],
+     [
+      "AA_Blizzarisk",
+      0.692
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Spelopede",
+    "score": 0.633,
+    "candidates": [
+     [
+      "Spelopede",
+      0.633
+     ],
+     [
+      "Megascarab",
+      0.601
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Spelopede",
+    "score": 0.633,
+    "candidates": [
+     [
+      "Spelopede",
+      0.633
+     ],
+     [
+      "Megascarab",
+      0.601
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Spelopede",
+    "score": 0.633,
+    "candidates": [
+     [
+      "Spelopede",
+      0.633
+     ],
+     [
+      "Megascarab",
+      0.601
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "AA_Animalisk",
+    "score": 0.715,
+    "candidates": [
+     [
+      "AA_Animalisk",
+      0.715
+     ],
+     [
+      "AA_Dunealisk",
+      0.708
+     ],
+     [
+      "AA_Junglelisk",
+      0.698
+     ],
+     [
+      "AA_Blizzarisk",
+      0.692
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "VFEI2_Patriarch": {
+  "group": "insect",
+  "slots": {
+   "Body/Flak": {
+    "donor": "AA_Cinderlisk",
+    "score": 0.766,
+    "candidates": [
+     [
+      "AA_Cinderlisk",
+      0.766
+     ],
+     [
+      "AA_Blizzarisk",
+      0.728
+     ],
+     [
+      "AA_Dunealisk",
+      0.718
+     ],
+     [
+      "AA_Feralisk",
+      0.679
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Spelopede",
+    "score": 0.59,
+    "candidates": [
+     [
+      "Spelopede",
+      0.59
+     ],
+     [
+      "Megascarab",
+      0.514
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Spelopede",
+    "score": 0.59,
+    "candidates": [
+     [
+      "Spelopede",
+      0.59
+     ],
+     [
+      "Megascarab",
+      0.514
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Spelopede",
+    "score": 0.59,
+    "candidates": [
+     [
+      "Spelopede",
+      0.59
+     ],
+     [
+      "Megascarab",
+      0.514
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "AA_Cinderlisk",
+    "score": 0.766,
+    "candidates": [
+     [
+      "AA_Cinderlisk",
+      0.766
+     ],
+     [
+      "AA_Blizzarisk",
+      0.728
+     ],
+     [
+      "AA_Dunealisk",
+      0.718
+     ],
+     [
+      "AA_Feralisk",
+      0.679
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "VFEI2_Queen": {
+  "group": "insect",
+  "slots": {
+   "Body/Flak": {
+    "donor": "AA_Cinderlisk",
+    "score": 0.647,
+    "candidates": [
+     [
+      "AA_Cinderlisk",
+      0.647
+     ],
+     [
+      "AA_Dunealisk",
+      0.629
+     ],
+     [
+      "AA_Blizzarisk",
+      0.624
+     ],
+     [
+      "Spelopede",
+      0.593
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Spelopede",
+    "score": 0.593,
+    "candidates": [
+     [
+      "Spelopede",
+      0.593
+     ],
+     [
+      "Megascarab",
+      0.501
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Spelopede",
+    "score": 0.593,
+    "candidates": [
+     [
+      "Spelopede",
+      0.593
+     ],
+     [
+      "Megascarab",
+      0.501
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Spelopede",
+    "score": 0.593,
+    "candidates": [
+     [
+      "Spelopede",
+      0.593
+     ],
+     [
+      "Megascarab",
+      0.501
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "AA_Cinderlisk",
+    "score": 0.647,
+    "candidates": [
+     [
+      "AA_Cinderlisk",
+      0.647
+     ],
+     [
+      "AA_Dunealisk",
+      0.629
+     ],
+     [
+      "AA_Blizzarisk",
+      0.624
+     ],
+     [
+      "AA_Animalisk",
+      0.583
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "VFEI2_RoyalMegaspider": {
+  "group": "insect",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Spelopede",
+    "score": 0.727,
+    "candidates": [
+     [
+      "Spelopede",
+      0.727
+     ],
+     [
+      "AA_Blizzarisk",
+      0.699
+     ],
+     [
+      "AA_Cinderlisk",
+      0.698
+     ],
+     [
+      "AA_Dunealisk",
+      0.695
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Spelopede",
+    "score": 0.727,
+    "candidates": [
+     [
+      "Spelopede",
+      0.727
+     ],
+     [
+      "Megascarab",
+      0.56
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Spelopede",
+    "score": 0.727,
+    "candidates": [
+     [
+      "Spelopede",
+      0.727
+     ],
+     [
+      "Megascarab",
+      0.56
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Spelopede",
+    "score": 0.727,
+    "candidates": [
+     [
+      "Spelopede",
+      0.727
+     ],
+     [
+      "Megascarab",
+      0.56
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "AA_Blizzarisk",
+    "score": 0.699,
+    "candidates": [
+     [
+      "AA_Blizzarisk",
+      0.699
+     ],
+     [
+      "AA_Cinderlisk",
+      0.698
+     ],
+     [
+      "AA_Dunealisk",
+      0.695
+     ],
+     [
+      "AA_Animalisk",
+      0.68
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "VFEI2_RoyalSpelopede": {
+  "group": "insect",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Spelopede",
+    "score": 0.864,
+    "candidates": [
+     [
+      "Spelopede",
+      0.864
+     ],
+     [
+      "AA_Animalisk",
+      0.679
+     ],
+     [
+      "AA_Feralisk",
+      0.673
+     ],
+     [
+      "AA_Junglelisk",
+      0.665
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Spelopede",
+    "score": 0.864,
+    "candidates": [
+     [
+      "Spelopede",
+      0.864
+     ],
+     [
+      "Megascarab",
+      0.632
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Spelopede",
+    "score": 0.864,
+    "candidates": [
+     [
+      "Spelopede",
+      0.864
+     ],
+     [
+      "Megascarab",
+      0.632
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Spelopede",
+    "score": 0.864,
+    "candidates": [
+     [
+      "Spelopede",
+      0.864
+     ],
+     [
+      "Megascarab",
+      0.632
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "AA_Animalisk",
+    "score": 0.679,
+    "candidates": [
+     [
+      "AA_Animalisk",
+      0.679
+     ],
+     [
+      "AA_Feralisk",
+      0.673
+     ],
+     [
+      "AA_Junglelisk",
+      0.665
+     ],
+     [
+      "AA_Dunealisk",
+      0.657
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "VFEI2_Silverfish": {
+  "group": "insect",
+  "slots": {
+   "Body/Flak": {
+    "donor": "AA_Cinderlisk",
+    "score": 0.635,
+    "candidates": [
+     [
+      "AA_Cinderlisk",
+      0.635
+     ],
+     [
+      "AA_Dunealisk",
+      0.626
+     ],
+     [
+      "AA_Blizzarisk",
+      0.619
+     ],
+     [
+      "AA_Feralisk",
+      0.588
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Spelopede",
+    "score": 0.481,
+    "candidates": [
+     [
+      "Spelopede",
+      0.481
+     ],
+     [
+      "Megascarab",
+      0.449
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Spelopede",
+    "score": 0.481,
+    "candidates": [
+     [
+      "Spelopede",
+      0.481
+     ],
+     [
+      "Megascarab",
+      0.449
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Spelopede",
+    "score": 0.481,
+    "candidates": [
+     [
+      "Spelopede",
+      0.481
+     ],
+     [
+      "Megascarab",
+      0.449
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "AA_Cinderlisk",
+    "score": 0.635,
+    "candidates": [
+     [
+      "AA_Cinderlisk",
+      0.635
+     ],
+     [
+      "AA_Dunealisk",
+      0.626
+     ],
+     [
+      "AA_Blizzarisk",
+      0.619
+     ],
+     [
+      "AA_Feralisk",
+      0.588
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "VFEI2_Tankroach": {
+  "group": "insect",
+  "slots": {
+   "Body/Flak": {
+    "donor": "AA_Blizzarisk",
+    "score": 0.773,
+    "candidates": [
+     [
+      "AA_Blizzarisk",
+      0.773
+     ],
+     [
+      "AA_Cinderlisk",
+      0.77
+     ],
+     [
+      "AA_Dunealisk",
+      0.754
+     ],
+     [
+      "AA_Feralisk",
+      0.734
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Spelopede",
+    "score": 0.668,
+    "candidates": [
+     [
+      "Spelopede",
+      0.668
+     ],
+     [
+      "Megascarab",
+      0.584
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Spelopede",
+    "score": 0.668,
+    "candidates": [
+     [
+      "Spelopede",
+      0.668
+     ],
+     [
+      "Megascarab",
+      0.584
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Spelopede",
+    "score": 0.668,
+    "candidates": [
+     [
+      "Spelopede",
+      0.668
+     ],
+     [
+      "Megascarab",
+      0.584
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "AA_Blizzarisk",
+    "score": 0.773,
+    "candidates": [
+     [
+      "AA_Blizzarisk",
+      0.773
+     ],
+     [
+      "AA_Cinderlisk",
+      0.77
+     ],
+     [
+      "AA_Dunealisk",
+      0.754
+     ],
+     [
+      "AA_Feralisk",
+      0.734
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "VFEI2_Teramantis": {
+  "group": "insect",
+  "slots": {
+   "Body/Flak": {
+    "donor": "AA_Blizzarisk",
+    "score": 0.652,
+    "candidates": [
+     [
+      "AA_Blizzarisk",
+      0.652
+     ],
+     [
+      "AA_Cinderlisk",
+      0.65
+     ],
+     [
+      "AA_Dunealisk",
+      0.647
+     ],
+     [
+      "AA_Animalisk",
+      0.591
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Spelopede",
+    "score": 0.59,
+    "candidates": [
+     [
+      "Spelopede",
+      0.59
+     ],
+     [
+      "Megascarab",
+      0.535
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Spelopede",
+    "score": 0.59,
+    "candidates": [
+     [
+      "Spelopede",
+      0.59
+     ],
+     [
+      "Megascarab",
+      0.535
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Spelopede",
+    "score": 0.59,
+    "candidates": [
+     [
+      "Spelopede",
+      0.59
+     ],
+     [
+      "Megascarab",
+      0.535
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "AA_Blizzarisk",
+    "score": 0.652,
+    "candidates": [
+     [
+      "AA_Blizzarisk",
+      0.652
+     ],
+     [
+      "AA_Cinderlisk",
+      0.65
+     ],
+     [
+      "AA_Dunealisk",
+      0.647
+     ],
+     [
+      "AA_Animalisk",
+      0.591
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "VFEI2_Titantick": {
+  "group": "insect",
+  "slots": {
+   "Body/Flak": {
+    "donor": "AA_Cinderlisk",
+    "score": 0.788,
+    "candidates": [
+     [
+      "AA_Cinderlisk",
+      0.788
+     ],
+     [
+      "AA_Blizzarisk",
+      0.763
+     ],
+     [
+      "AA_Dunealisk",
+      0.763
+     ],
+     [
+      "AA_Feralisk",
+      0.705
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Spelopede",
+    "score": 0.601,
+    "candidates": [
+     [
+      "Spelopede",
+      0.601
+     ],
+     [
+      "Megascarab",
+      0.597
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Spelopede",
+    "score": 0.601,
+    "candidates": [
+     [
+      "Spelopede",
+      0.601
+     ],
+     [
+      "Megascarab",
+      0.597
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Spelopede",
+    "score": 0.601,
+    "candidates": [
+     [
+      "Spelopede",
+      0.601
+     ],
+     [
+      "Megascarab",
+      0.597
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "AA_Cinderlisk",
+    "score": 0.788,
+    "candidates": [
+     [
+      "AA_Cinderlisk",
+      0.788
+     ],
+     [
+      "AA_Blizzarisk",
+      0.763
+     ],
+     [
+      "AA_Dunealisk",
+      0.763
+     ],
+     [
+      "AA_Feralisk",
+      0.705
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "VFEI2_Venomite": {
+  "group": "insect",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Spelopede",
+    "score": 0.771,
+    "candidates": [
+     [
+      "Spelopede",
+      0.771
+     ],
+     [
+      "AA_Animalisk",
+      0.695
+     ],
+     [
+      "AA_Junglelisk",
+      0.676
+     ],
+     [
+      "AA_Feralisk",
+      0.67
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Spelopede",
+    "score": 0.771,
+    "candidates": [
+     [
+      "Spelopede",
+      0.771
+     ],
+     [
+      "Megascarab",
+      0.606
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Spelopede",
+    "score": 0.771,
+    "candidates": [
+     [
+      "Spelopede",
+      0.771
+     ],
+     [
+      "Megascarab",
+      0.606
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Spelopede",
+    "score": 0.771,
+    "candidates": [
+     [
+      "Spelopede",
+      0.771
+     ],
+     [
+      "Megascarab",
+      0.606
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "AA_Animalisk",
+    "score": 0.695,
+    "candidates": [
+     [
+      "AA_Animalisk",
+      0.695
+     ],
+     [
+      "AA_Junglelisk",
+      0.676
+     ],
+     [
+      "AA_Feralisk",
+      0.67
+     ],
+     [
+      "AA_Dunealisk",
+      0.668
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": null,
+    "score": null,
+    "candidates": []
+   }
+  }
+ },
+ "AA_ArcticLion": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "LabradorRetriever",
+    "score": 0.72,
+    "candidates": [
+     [
+      "LabradorRetriever",
+      0.72
+     ],
+     [
+      "Lynx",
+      0.675
+     ],
+     [
+      "Husky",
+      0.652
+     ],
+     [
+      "Cougar",
+      0.632
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.632,
+    "candidates": [
+     [
+      "Cougar",
+      0.632
+     ],
+     [
+      "Panther",
+      0.632
+     ],
+     [
+      "Alpaca",
+      0.573
+     ],
+     [
+      "Fox_Fennec",
+      0.572
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Cat_Scimitar",
+    "score": 0.78,
+    "candidates": [
+     [
+      "Cat_Scimitar",
+      0.78
+     ],
+     [
+      "Bear_Grizzly",
+      0.76
+     ],
+     [
+      "Warg",
+      0.752
+     ],
+     [
+      "Megasloth",
+      0.751
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Cat_Scimitar",
+    "score": 0.78,
+    "candidates": [
+     [
+      "Cat_Scimitar",
+      0.78
+     ],
+     [
+      "Bear_Grizzly",
+      0.76
+     ],
+     [
+      "Warg",
+      0.752
+     ],
+     [
+      "Megasloth",
+      0.751
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Bear_Grizzly",
+    "score": 0.76,
+    "candidates": [
+     [
+      "Bear_Grizzly",
+      0.76
+     ],
+     [
+      "Warg",
+      0.752
+     ],
+     [
+      "Megasloth",
+      0.751
+     ],
+     [
+      "Bear_Polar",
+      0.738
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Bear_Grizzly",
+    "score": 0.76,
+    "candidates": [
+     [
+      "Bear_Grizzly",
+      0.76
+     ],
+     [
+      "Warg",
+      0.752
+     ],
+     [
+      "Megasloth",
+      0.751
+     ],
+     [
+      "Bear_Polar",
+      0.738
+     ]
+    ]
+   }
+  }
+ },
+ "AA_ChameleonYak": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Alpaca",
+    "score": 0.663,
+    "candidates": [
+     [
+      "Alpaca",
+      0.663
+     ],
+     [
+      "Husky",
+      0.646
+     ],
+     [
+      "Cougar",
+      0.611
+     ],
+     [
+      "Panther",
+      0.611
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Alpaca",
+    "score": 0.663,
+    "candidates": [
+     [
+      "Alpaca",
+      0.663
+     ],
+     [
+      "Cougar",
+      0.611
+     ],
+     [
+      "Panther",
+      0.611
+     ],
+     [
+      "Fox_Arctic",
+      0.555
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Bear_Grizzly",
+    "score": 0.871,
+    "candidates": [
+     [
+      "Bear_Grizzly",
+      0.871
+     ],
+     [
+      "Rhinoceros",
+      0.853
+     ],
+     [
+      "Bear_Polar",
+      0.832
+     ],
+     [
+      "Horse",
+      0.815
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Bear_Grizzly",
+    "score": 0.871,
+    "candidates": [
+     [
+      "Bear_Grizzly",
+      0.871
+     ],
+     [
+      "Rhinoceros",
+      0.853
+     ],
+     [
+      "Bear_Polar",
+      0.832
+     ],
+     [
+      "Horse",
+      0.815
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Hippo",
+    "score": 0.878,
+    "candidates": [
+     [
+      "Hippo",
+      0.878
+     ],
+     [
+      "Bear_Grizzly",
+      0.871
+     ],
+     [
+      "Rhinoceros",
+      0.853
+     ],
+     [
+      "Bear_Polar",
+      0.832
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Hippo",
+    "score": 0.878,
+    "candidates": [
+     [
+      "Hippo",
+      0.878
+     ],
+     [
+      "Bear_Grizzly",
+      0.871
+     ],
+     [
+      "Rhinoceros",
+      0.853
+     ],
+     [
+      "Bear_Polar",
+      0.832
+     ]
+    ]
+   }
+  }
+ },
+ "AA_Darkbeast": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Lynx",
+    "score": 0.67,
+    "candidates": [
+     [
+      "Lynx",
+      0.67
+     ],
+     [
+      "LabradorRetriever",
+      0.66
+     ],
+     [
+      "Cougar",
+      0.655
+     ],
+     [
+      "Panther",
+      0.655
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.655,
+    "candidates": [
+     [
+      "Cougar",
+      0.655
+     ],
+     [
+      "Panther",
+      0.655
+     ],
+     [
+      "Alpaca",
+      0.621
+     ],
+     [
+      "Fox_Arctic",
+      0.57
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Cat_Scimitar",
+    "score": 0.785,
+    "candidates": [
+     [
+      "Cat_Scimitar",
+      0.785
+     ],
+     [
+      "Warg",
+      0.752
+     ],
+     [
+      "Bear_Polar",
+      0.684
+     ],
+     [
+      "Rhinoceros",
+      0.676
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Cat_Scimitar",
+    "score": 0.785,
+    "candidates": [
+     [
+      "Cat_Scimitar",
+      0.785
+     ],
+     [
+      "Warg",
+      0.752
+     ],
+     [
+      "Bear_Polar",
+      0.684
+     ],
+     [
+      "Rhinoceros",
+      0.676
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Warg",
+    "score": 0.752,
+    "candidates": [
+     [
+      "Warg",
+      0.752
+     ],
+     [
+      "Bear_Polar",
+      0.684
+     ],
+     [
+      "Capybara",
+      0.681
+     ],
+     [
+      "Rhinoceros",
+      0.676
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Warg",
+    "score": 0.752,
+    "candidates": [
+     [
+      "Warg",
+      0.752
+     ],
+     [
+      "Bear_Polar",
+      0.684
+     ],
+     [
+      "Capybara",
+      0.681
+     ],
+     [
+      "Rhinoceros",
+      0.676
+     ]
+    ]
+   }
+  }
+ },
+ "AA_DuskProwler": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Cougar",
+    "score": 0.711,
+    "candidates": [
+     [
+      "Cougar",
+      0.711
+     ],
+     [
+      "Panther",
+      0.711
+     ],
+     [
+      "Lynx",
+      0.697
+     ],
+     [
+      "Husky",
+      0.688
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.711,
+    "candidates": [
+     [
+      "Cougar",
+      0.711
+     ],
+     [
+      "Panther",
+      0.711
+     ],
+     [
+      "Fox_Arctic",
+      0.659
+     ],
+     [
+      "Fox_Red",
+      0.647
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Wolf_Timber",
+    "score": 0.713,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.713
+     ],
+     [
+      "Cougar",
+      0.711
+     ],
+     [
+      "Panther",
+      0.711
+     ],
+     [
+      "Wolf_Arctic",
+      0.709
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Wolf_Timber",
+    "score": 0.713,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.713
+     ],
+     [
+      "Cougar",
+      0.711
+     ],
+     [
+      "Panther",
+      0.711
+     ],
+     [
+      "Wolf_Arctic",
+      0.709
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Wolf_Timber",
+    "score": 0.713,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.713
+     ],
+     [
+      "Warg",
+      0.696
+     ],
+     [
+      "Husky",
+      0.688
+     ],
+     [
+      "Alligator",
+      0.677
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Wolf_Timber",
+    "score": 0.713,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.713
+     ],
+     [
+      "Warg",
+      0.696
+     ],
+     [
+      "Husky",
+      0.688
+     ],
+     [
+      "Alligator",
+      0.677
+     ]
+    ]
+   }
+  }
+ },
+ "AA_FrostLynx": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Fox_Red",
+    "score": 0.735,
+    "candidates": [
+     [
+      "Fox_Red",
+      0.735
+     ],
+     [
+      "Fox_Arctic",
+      0.733
+     ],
+     [
+      "Cougar",
+      0.725
+     ],
+     [
+      "Panther",
+      0.725
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Fox_Red",
+    "score": 0.735,
+    "candidates": [
+     [
+      "Fox_Red",
+      0.735
+     ],
+     [
+      "Fox_Arctic",
+      0.733
+     ],
+     [
+      "Cougar",
+      0.725
+     ],
+     [
+      "Panther",
+      0.725
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Fox_Red",
+    "score": 0.735,
+    "candidates": [
+     [
+      "Fox_Red",
+      0.735
+     ],
+     [
+      "Fox_Arctic",
+      0.733
+     ],
+     [
+      "Cougar",
+      0.725
+     ],
+     [
+      "Panther",
+      0.725
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Fox_Red",
+    "score": 0.735,
+    "candidates": [
+     [
+      "Fox_Red",
+      0.735
+     ],
+     [
+      "Fox_Arctic",
+      0.733
+     ],
+     [
+      "Cougar",
+      0.725
+     ],
+     [
+      "Panther",
+      0.725
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Fox_Red",
+    "score": 0.735,
+    "candidates": [
+     [
+      "Fox_Red",
+      0.735
+     ],
+     [
+      "Fox_Arctic",
+      0.733
+     ],
+     [
+      "Wolf_Timber",
+      0.713
+     ],
+     [
+      "Fox_Fennec",
+      0.712
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Fox_Red",
+    "score": 0.735,
+    "candidates": [
+     [
+      "Fox_Red",
+      0.735
+     ],
+     [
+      "Fox_Arctic",
+      0.733
+     ],
+     [
+      "Wolf_Timber",
+      0.713
+     ],
+     [
+      "Fox_Fennec",
+      0.712
+     ]
+    ]
+   }
+  }
+ },
+ "AA_Frostling": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Cougar",
+    "score": 0.812,
+    "candidates": [
+     [
+      "Cougar",
+      0.812
+     ],
+     [
+      "Panther",
+      0.812
+     ],
+     [
+      "Lynx",
+      0.802
+     ],
+     [
+      "LabradorRetriever",
+      0.78
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.812,
+    "candidates": [
+     [
+      "Cougar",
+      0.812
+     ],
+     [
+      "Panther",
+      0.812
+     ],
+     [
+      "Fox_Arctic",
+      0.715
+     ],
+     [
+      "Fox_Red",
+      0.711
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Cat_Scimitar",
+    "score": 0.875,
+    "candidates": [
+     [
+      "Cat_Scimitar",
+      0.875
+     ],
+     [
+      "Warg",
+      0.821
+     ],
+     [
+      "Cougar",
+      0.812
+     ],
+     [
+      "Panther",
+      0.812
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Cat_Scimitar",
+    "score": 0.875,
+    "candidates": [
+     [
+      "Cat_Scimitar",
+      0.875
+     ],
+     [
+      "Warg",
+      0.821
+     ],
+     [
+      "Cougar",
+      0.812
+     ],
+     [
+      "Panther",
+      0.812
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Warg",
+    "score": 0.821,
+    "candidates": [
+     [
+      "Warg",
+      0.821
+     ],
+     [
+      "Wolf_Timber",
+      0.805
+     ],
+     [
+      "Husky",
+      0.758
+     ],
+     [
+      "Megasloth",
+      0.757
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Warg",
+    "score": 0.821,
+    "candidates": [
+     [
+      "Warg",
+      0.821
+     ],
+     [
+      "Wolf_Timber",
+      0.805
+     ],
+     [
+      "Husky",
+      0.758
+     ],
+     [
+      "Megasloth",
+      0.757
+     ]
+    ]
+   }
+  }
+ },
+ "AA_Genix": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Lynx",
+    "score": 0.725,
+    "candidates": [
+     [
+      "Lynx",
+      0.725
+     ],
+     [
+      "Husky",
+      0.712
+     ],
+     [
+      "Fox_Fennec",
+      0.677
+     ],
+     [
+      "LabradorRetriever",
+      0.673
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Fox_Fennec",
+    "score": 0.677,
+    "candidates": [
+     [
+      "Fox_Fennec",
+      0.677
+     ],
+     [
+      "Fox_Red",
+      0.664
+     ],
+     [
+      "Fox_Arctic",
+      0.661
+     ],
+     [
+      "Cougar",
+      0.65
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Wolf_Timber",
+    "score": 0.734,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.734
+     ],
+     [
+      "Wolf_Arctic",
+      0.734
+     ],
+     [
+      "Lynx",
+      0.725
+     ],
+     [
+      "Cat_Scimitar",
+      0.722
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Wolf_Timber",
+    "score": 0.734,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.734
+     ],
+     [
+      "Wolf_Arctic",
+      0.734
+     ],
+     [
+      "Lynx",
+      0.725
+     ],
+     [
+      "Cat_Scimitar",
+      0.722
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Wolf_Timber",
+    "score": 0.734,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.734
+     ],
+     [
+      "Husky",
+      0.712
+     ],
+     [
+      "Fox_Fennec",
+      0.677
+     ],
+     [
+      "Warg",
+      0.67
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Wolf_Timber",
+    "score": 0.734,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.734
+     ],
+     [
+      "Husky",
+      0.712
+     ],
+     [
+      "Fox_Fennec",
+      0.677
+     ],
+     [
+      "Warg",
+      0.67
+     ]
+    ]
+   }
+  }
+ },
+ "AA_Gigantelope": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Alpaca",
+    "score": 0.72,
+    "candidates": [
+     [
+      "Alpaca",
+      0.72
+     ],
+     [
+      "Husky",
+      0.615
+     ],
+     [
+      "LabradorRetriever",
+      0.597
+     ],
+     [
+      "Lynx",
+      0.595
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Alpaca",
+    "score": 0.72,
+    "candidates": [
+     [
+      "Alpaca",
+      0.72
+     ],
+     [
+      "Cougar",
+      0.581
+     ],
+     [
+      "Panther",
+      0.581
+     ],
+     [
+      "Fox_Red",
+      0.529
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Horse",
+    "score": 0.742,
+    "candidates": [
+     [
+      "Horse",
+      0.742
+     ],
+     [
+      "Alpaca",
+      0.72
+     ],
+     [
+      "Cat_Scimitar",
+      0.716
+     ],
+     [
+      "Bear_Grizzly",
+      0.689
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Horse",
+    "score": 0.742,
+    "candidates": [
+     [
+      "Horse",
+      0.742
+     ],
+     [
+      "Alpaca",
+      0.72
+     ],
+     [
+      "Cat_Scimitar",
+      0.716
+     ],
+     [
+      "Bear_Grizzly",
+      0.689
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Boomalope",
+    "score": 0.725,
+    "candidates": [
+     [
+      "Boomalope",
+      0.725
+     ],
+     [
+      "Alpaca",
+      0.72
+     ],
+     [
+      "Cow",
+      0.719
+     ],
+     [
+      "Dromedary",
+      0.694
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Boomalope",
+    "score": 0.725,
+    "candidates": [
+     [
+      "Boomalope",
+      0.725
+     ],
+     [
+      "Alpaca",
+      0.72
+     ],
+     [
+      "Cow",
+      0.719
+     ],
+     [
+      "Dromedary",
+      0.694
+     ]
+    ]
+   }
+  }
+ },
+ "AA_Groundrunner": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Husky",
+    "score": 0.686,
+    "candidates": [
+     [
+      "Husky",
+      0.686
+     ],
+     [
+      "LabradorRetriever",
+      0.661
+     ],
+     [
+      "Cougar",
+      0.653
+     ],
+     [
+      "Panther",
+      0.653
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.653,
+    "candidates": [
+     [
+      "Cougar",
+      0.653
+     ],
+     [
+      "Panther",
+      0.653
+     ],
+     [
+      "Alpaca",
+      0.644
+     ],
+     [
+      "Fox_Arctic",
+      0.604
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Bear_Grizzly",
+    "score": 0.82,
+    "candidates": [
+     [
+      "Bear_Grizzly",
+      0.82
+     ],
+     [
+      "Rhinoceros",
+      0.812
+     ],
+     [
+      "Bear_Polar",
+      0.765
+     ],
+     [
+      "Cat_Scimitar",
+      0.75
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Bear_Grizzly",
+    "score": 0.82,
+    "candidates": [
+     [
+      "Bear_Grizzly",
+      0.82
+     ],
+     [
+      "Rhinoceros",
+      0.812
+     ],
+     [
+      "Bear_Polar",
+      0.765
+     ],
+     [
+      "Cat_Scimitar",
+      0.75
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Bear_Grizzly",
+    "score": 0.82,
+    "candidates": [
+     [
+      "Bear_Grizzly",
+      0.82
+     ],
+     [
+      "Rhinoceros",
+      0.812
+     ],
+     [
+      "Dromedary",
+      0.766
+     ],
+     [
+      "Bear_Polar",
+      0.765
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Bear_Grizzly",
+    "score": 0.82,
+    "candidates": [
+     [
+      "Bear_Grizzly",
+      0.82
+     ],
+     [
+      "Rhinoceros",
+      0.812
+     ],
+     [
+      "Dromedary",
+      0.766
+     ],
+     [
+      "Bear_Polar",
+      0.765
+     ]
+    ]
+   }
+  }
+ },
+ "AA_NightMule": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Lynx",
+    "score": 0.662,
+    "candidates": [
+     [
+      "Lynx",
+      0.662
+     ],
+     [
+      "Cougar",
+      0.641
+     ],
+     [
+      "Panther",
+      0.641
+     ],
+     [
+      "LabradorRetriever",
+      0.616
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.641,
+    "candidates": [
+     [
+      "Cougar",
+      0.641
+     ],
+     [
+      "Panther",
+      0.641
+     ],
+     [
+      "Fox_Arctic",
+      0.572
+     ],
+     [
+      "Alpaca",
+      0.571
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Warg",
+    "score": 0.713,
+    "candidates": [
+     [
+      "Warg",
+      0.713
+     ],
+     [
+      "Megasloth",
+      0.694
+     ],
+     [
+      "Cat_Scimitar",
+      0.68
+     ],
+     [
+      "Wolf_Timber",
+      0.668
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Warg",
+    "score": 0.713,
+    "candidates": [
+     [
+      "Warg",
+      0.713
+     ],
+     [
+      "Megasloth",
+      0.694
+     ],
+     [
+      "Cat_Scimitar",
+      0.68
+     ],
+     [
+      "Wolf_Timber",
+      0.668
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Warg",
+    "score": 0.713,
+    "candidates": [
+     [
+      "Warg",
+      0.713
+     ],
+     [
+      "Megasloth",
+      0.694
+     ],
+     [
+      "Wolf_Timber",
+      0.668
+     ],
+     [
+      "Thrumbo",
+      0.664
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Warg",
+    "score": 0.713,
+    "candidates": [
+     [
+      "Warg",
+      0.713
+     ],
+     [
+      "Megasloth",
+      0.694
+     ],
+     [
+      "Wolf_Timber",
+      0.668
+     ],
+     [
+      "Thrumbo",
+      0.664
+     ]
+    ]
+   }
+  }
+ },
+ "AA_NightRam": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Cougar",
+    "score": 0.706,
+    "candidates": [
+     [
+      "Cougar",
+      0.706
+     ],
+     [
+      "Panther",
+      0.706
+     ],
+     [
+      "Husky",
+      0.649
+     ],
+     [
+      "Fox_Fennec",
+      0.647
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.706,
+    "candidates": [
+     [
+      "Cougar",
+      0.706
+     ],
+     [
+      "Panther",
+      0.706
+     ],
+     [
+      "Fox_Fennec",
+      0.647
+     ],
+     [
+      "Fox_Red",
+      0.641
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Horse",
+    "score": 0.731,
+    "candidates": [
+     [
+      "Horse",
+      0.731
+     ],
+     [
+      "Cougar",
+      0.706
+     ],
+     [
+      "Panther",
+      0.706
+     ],
+     [
+      "Wolf_Timber",
+      0.706
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Horse",
+    "score": 0.731,
+    "candidates": [
+     [
+      "Horse",
+      0.731
+     ],
+     [
+      "Cougar",
+      0.706
+     ],
+     [
+      "Panther",
+      0.706
+     ],
+     [
+      "Wolf_Timber",
+      0.706
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Wolf_Timber",
+    "score": 0.706,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.706
+     ],
+     [
+      "Megasloth",
+      0.702
+     ],
+     [
+      "Cow",
+      0.683
+     ],
+     [
+      "Bear_Grizzly",
+      0.672
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Wolf_Timber",
+    "score": 0.706,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.706
+     ],
+     [
+      "Megasloth",
+      0.702
+     ],
+     [
+      "Cow",
+      0.683
+     ],
+     [
+      "Bear_Grizzly",
+      0.672
+     ]
+    ]
+   }
+  }
+ },
+ "AA_Nightling": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "LabradorRetriever",
+    "score": 0.765,
+    "candidates": [
+     [
+      "LabradorRetriever",
+      0.765
+     ],
+     [
+      "Cougar",
+      0.739
+     ],
+     [
+      "Panther",
+      0.739
+     ],
+     [
+      "Lynx",
+      0.732
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.739,
+    "candidates": [
+     [
+      "Cougar",
+      0.739
+     ],
+     [
+      "Panther",
+      0.739
+     ],
+     [
+      "Alpaca",
+      0.654
+     ],
+     [
+      "Fox_Fennec",
+      0.618
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Warg",
+    "score": 0.84,
+    "candidates": [
+     [
+      "Warg",
+      0.84
+     ],
+     [
+      "LabradorRetriever",
+      0.765
+     ],
+     [
+      "Cat_Scimitar",
+      0.763
+     ],
+     [
+      "Wolf_Arctic",
+      0.75
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Warg",
+    "score": 0.84,
+    "candidates": [
+     [
+      "Warg",
+      0.84
+     ],
+     [
+      "Cat_Scimitar",
+      0.763
+     ],
+     [
+      "Wolf_Arctic",
+      0.75
+     ],
+     [
+      "Wolf_Timber",
+      0.749
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Warg",
+    "score": 0.84,
+    "candidates": [
+     [
+      "Warg",
+      0.84
+     ],
+     [
+      "Wolf_Timber",
+      0.749
+     ],
+     [
+      "Husky",
+      0.707
+     ],
+     [
+      "Megasloth",
+      0.678
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Warg",
+    "score": 0.84,
+    "candidates": [
+     [
+      "Warg",
+      0.84
+     ],
+     [
+      "Wolf_Timber",
+      0.749
+     ],
+     [
+      "Husky",
+      0.707
+     ],
+     [
+      "Megasloth",
+      0.678
+     ]
+    ]
+   }
+  }
+ },
+ "AA_Radyak": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Alpaca",
+    "score": 0.721,
+    "candidates": [
+     [
+      "Alpaca",
+      0.721
+     ],
+     [
+      "Cougar",
+      0.703
+     ],
+     [
+      "Panther",
+      0.703
+     ],
+     [
+      "Husky",
+      0.686
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Alpaca",
+    "score": 0.721,
+    "candidates": [
+     [
+      "Alpaca",
+      0.721
+     ],
+     [
+      "Cougar",
+      0.703
+     ],
+     [
+      "Panther",
+      0.703
+     ],
+     [
+      "Fox_Arctic",
+      0.637
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Horse",
+    "score": 0.865,
+    "candidates": [
+     [
+      "Horse",
+      0.865
+     ],
+     [
+      "Bear_Grizzly",
+      0.736
+     ],
+     [
+      "Cat_Scimitar",
+      0.727
+     ],
+     [
+      "Alpaca",
+      0.721
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Horse",
+    "score": 0.865,
+    "candidates": [
+     [
+      "Horse",
+      0.865
+     ],
+     [
+      "Bear_Grizzly",
+      0.736
+     ],
+     [
+      "Cat_Scimitar",
+      0.727
+     ],
+     [
+      "Alpaca",
+      0.721
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Cow",
+    "score": 0.823,
+    "candidates": [
+     [
+      "Cow",
+      0.823
+     ],
+     [
+      "Hippo",
+      0.746
+     ],
+     [
+      "Bear_Grizzly",
+      0.736
+     ],
+     [
+      "Dromedary",
+      0.728
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Cow",
+    "score": 0.823,
+    "candidates": [
+     [
+      "Cow",
+      0.823
+     ],
+     [
+      "Hippo",
+      0.746
+     ],
+     [
+      "Bear_Grizzly",
+      0.736
+     ],
+     [
+      "Dromedary",
+      0.728
+     ]
+    ]
+   }
+  }
+ },
+ "AA_RayHound": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Lynx",
+    "score": 0.603,
+    "candidates": [
+     [
+      "Lynx",
+      0.603
+     ],
+     [
+      "Cougar",
+      0.599
+     ],
+     [
+      "Panther",
+      0.599
+     ],
+     [
+      "Alpaca",
+      0.587
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.599,
+    "candidates": [
+     [
+      "Cougar",
+      0.599
+     ],
+     [
+      "Panther",
+      0.599
+     ],
+     [
+      "Alpaca",
+      0.587
+     ],
+     [
+      "Fox_Fennec",
+      0.573
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Wolf_Timber",
+    "score": 0.623,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.623
+     ],
+     [
+      "Wolf_Arctic",
+      0.623
+     ],
+     [
+      "Cat_Scimitar",
+      0.612
+     ],
+     [
+      "Lynx",
+      0.603
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Wolf_Timber",
+    "score": 0.623,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.623
+     ],
+     [
+      "Wolf_Arctic",
+      0.623
+     ],
+     [
+      "Cat_Scimitar",
+      0.612
+     ],
+     [
+      "Lynx",
+      0.603
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Wolf_Timber",
+    "score": 0.623,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.623
+     ],
+     [
+      "Warg",
+      0.6
+     ],
+     [
+      "Alpaca",
+      0.587
+     ],
+     [
+      "Husky",
+      0.573
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Wolf_Timber",
+    "score": 0.623,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.623
+     ],
+     [
+      "Warg",
+      0.6
+     ],
+     [
+      "Alpaca",
+      0.587
+     ],
+     [
+      "Husky",
+      0.573
+     ]
+    ]
+   }
+  }
+ },
+ "AA_RipperHound": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Cougar",
+    "score": 0.707,
+    "candidates": [
+     [
+      "Cougar",
+      0.707
+     ],
+     [
+      "Panther",
+      0.707
+     ],
+     [
+      "Lynx",
+      0.681
+     ],
+     [
+      "LabradorRetriever",
+      0.673
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.707,
+    "candidates": [
+     [
+      "Cougar",
+      0.707
+     ],
+     [
+      "Panther",
+      0.707
+     ],
+     [
+      "Alpaca",
+      0.643
+     ],
+     [
+      "Fox_Arctic",
+      0.634
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Cat_Scimitar",
+    "score": 0.791,
+    "candidates": [
+     [
+      "Cat_Scimitar",
+      0.791
+     ],
+     [
+      "Bear_Polar",
+      0.744
+     ],
+     [
+      "Bear_Grizzly",
+      0.743
+     ],
+     [
+      "Megasloth",
+      0.734
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Cat_Scimitar",
+    "score": 0.791,
+    "candidates": [
+     [
+      "Cat_Scimitar",
+      0.791
+     ],
+     [
+      "Bear_Polar",
+      0.744
+     ],
+     [
+      "Bear_Grizzly",
+      0.743
+     ],
+     [
+      "Megasloth",
+      0.734
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Bear_Polar",
+    "score": 0.744,
+    "candidates": [
+     [
+      "Bear_Polar",
+      0.744
+     ],
+     [
+      "Bear_Grizzly",
+      0.743
+     ],
+     [
+      "Dromedary",
+      0.736
+     ],
+     [
+      "Megasloth",
+      0.734
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Bear_Polar",
+    "score": 0.744,
+    "candidates": [
+     [
+      "Bear_Polar",
+      0.744
+     ],
+     [
+      "Bear_Grizzly",
+      0.743
+     ],
+     [
+      "Dromedary",
+      0.736
+     ],
+     [
+      "Megasloth",
+      0.734
+     ]
+    ]
+   }
+  }
+ },
+ "AA_SandLion": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Lynx",
+    "score": 0.767,
+    "candidates": [
+     [
+      "Lynx",
+      0.767
+     ],
+     [
+      "Husky",
+      0.757
+     ],
+     [
+      "Cougar",
+      0.743
+     ],
+     [
+      "Panther",
+      0.743
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.743,
+    "candidates": [
+     [
+      "Cougar",
+      0.743
+     ],
+     [
+      "Panther",
+      0.743
+     ],
+     [
+      "Fox_Arctic",
+      0.672
+     ],
+     [
+      "Fox_Red",
+      0.666
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Cat_Scimitar",
+    "score": 0.781,
+    "candidates": [
+     [
+      "Cat_Scimitar",
+      0.781
+     ],
+     [
+      "Wolf_Timber",
+      0.769
+     ],
+     [
+      "Lynx",
+      0.767
+     ],
+     [
+      "Wolf_Arctic",
+      0.767
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Cat_Scimitar",
+    "score": 0.781,
+    "candidates": [
+     [
+      "Cat_Scimitar",
+      0.781
+     ],
+     [
+      "Wolf_Timber",
+      0.769
+     ],
+     [
+      "Lynx",
+      0.767
+     ],
+     [
+      "Wolf_Arctic",
+      0.767
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Wolf_Timber",
+    "score": 0.769,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.769
+     ],
+     [
+      "Husky",
+      0.757
+     ],
+     [
+      "Megasloth",
+      0.734
+     ],
+     [
+      "Warg",
+      0.728
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Wolf_Timber",
+    "score": 0.769,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.769
+     ],
+     [
+      "Husky",
+      0.757
+     ],
+     [
+      "Megasloth",
+      0.734
+     ],
+     [
+      "Warg",
+      0.728
+     ]
+    ]
+   }
+  }
+ },
+ "AA_SandProwler": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Cougar",
+    "score": 0.754,
+    "candidates": [
+     [
+      "Cougar",
+      0.754
+     ],
+     [
+      "Panther",
+      0.754
+     ],
+     [
+      "Lynx",
+      0.732
+     ],
+     [
+      "LabradorRetriever",
+      0.717
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.754,
+    "candidates": [
+     [
+      "Cougar",
+      0.754
+     ],
+     [
+      "Panther",
+      0.754
+     ],
+     [
+      "Fox_Arctic",
+      0.686
+     ],
+     [
+      "Fox_Red",
+      0.678
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Wolf_Timber",
+    "score": 0.794,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.794
+     ],
+     [
+      "Wolf_Arctic",
+      0.793
+     ],
+     [
+      "Warg",
+      0.776
+     ],
+     [
+      "Cat_Scimitar",
+      0.756
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Wolf_Timber",
+    "score": 0.794,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.794
+     ],
+     [
+      "Wolf_Arctic",
+      0.793
+     ],
+     [
+      "Warg",
+      0.776
+     ],
+     [
+      "Cat_Scimitar",
+      0.756
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Wolf_Timber",
+    "score": 0.794,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.794
+     ],
+     [
+      "Warg",
+      0.776
+     ],
+     [
+      "Megasloth",
+      0.735
+     ],
+     [
+      "Husky",
+      0.713
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Wolf_Timber",
+    "score": 0.794,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.794
+     ],
+     [
+      "Warg",
+      0.776
+     ],
+     [
+      "Megasloth",
+      0.735
+     ],
+     [
+      "Husky",
+      0.713
+     ]
+    ]
+   }
+  }
+ },
+ "AA_SpinedGow": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Lynx",
+    "score": 0.684,
+    "candidates": [
+     [
+      "Lynx",
+      0.684
+     ],
+     [
+      "Husky",
+      0.678
+     ],
+     [
+      "Alpaca",
+      0.678
+     ],
+     [
+      "LabradorRetriever",
+      0.646
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Alpaca",
+    "score": 0.678,
+    "candidates": [
+     [
+      "Alpaca",
+      0.678
+     ],
+     [
+      "Cougar",
+      0.637
+     ],
+     [
+      "Panther",
+      0.637
+     ],
+     [
+      "Fox_Arctic",
+      0.56
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Horse",
+    "score": 0.779,
+    "candidates": [
+     [
+      "Horse",
+      0.779
+     ],
+     [
+      "Thrumbo",
+      0.714
+     ],
+     [
+      "Cat_Scimitar",
+      0.708
+     ],
+     [
+      "Bear_Grizzly",
+      0.701
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Horse",
+    "score": 0.779,
+    "candidates": [
+     [
+      "Horse",
+      0.779
+     ],
+     [
+      "Thrumbo",
+      0.714
+     ],
+     [
+      "Cat_Scimitar",
+      0.708
+     ],
+     [
+      "Bear_Grizzly",
+      0.701
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Cow",
+    "score": 0.716,
+    "candidates": [
+     [
+      "Cow",
+      0.716
+     ],
+     [
+      "Thrumbo",
+      0.714
+     ],
+     [
+      "Hippo",
+      0.71
+     ],
+     [
+      "Bear_Grizzly",
+      0.701
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Cow",
+    "score": 0.716,
+    "candidates": [
+     [
+      "Cow",
+      0.716
+     ],
+     [
+      "Thrumbo",
+      0.714
+     ],
+     [
+      "Hippo",
+      0.71
+     ],
+     [
+      "Bear_Grizzly",
+      0.701
+     ]
+    ]
+   }
+  }
+ },
+ "AA_Thunderbeast": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Lynx",
+    "score": 0.671,
+    "candidates": [
+     [
+      "Lynx",
+      0.671
+     ],
+     [
+      "LabradorRetriever",
+      0.66
+     ],
+     [
+      "Cougar",
+      0.656
+     ],
+     [
+      "Panther",
+      0.656
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.656,
+    "candidates": [
+     [
+      "Cougar",
+      0.656
+     ],
+     [
+      "Panther",
+      0.656
+     ],
+     [
+      "Alpaca",
+      0.627
+     ],
+     [
+      "Fox_Arctic",
+      0.572
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Cat_Scimitar",
+    "score": 0.785,
+    "candidates": [
+     [
+      "Cat_Scimitar",
+      0.785
+     ],
+     [
+      "Warg",
+      0.748
+     ],
+     [
+      "Bear_Polar",
+      0.674
+     ],
+     [
+      "Wolf_Arctic",
+      0.673
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Cat_Scimitar",
+    "score": 0.785,
+    "candidates": [
+     [
+      "Cat_Scimitar",
+      0.785
+     ],
+     [
+      "Warg",
+      0.748
+     ],
+     [
+      "Bear_Polar",
+      0.674
+     ],
+     [
+      "Wolf_Arctic",
+      0.673
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Warg",
+    "score": 0.748,
+    "candidates": [
+     [
+      "Warg",
+      0.748
+     ],
+     [
+      "Bear_Polar",
+      0.674
+     ],
+     [
+      "Capybara",
+      0.672
+     ],
+     [
+      "Wolf_Timber",
+      0.672
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Warg",
+    "score": 0.748,
+    "candidates": [
+     [
+      "Warg",
+      0.748
+     ],
+     [
+      "Bear_Polar",
+      0.674
+     ],
+     [
+      "Capybara",
+      0.672
+     ],
+     [
+      "Wolf_Timber",
+      0.672
+     ]
+    ]
+   }
+  }
+ },
+ "AA_Thunderox": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Alpaca",
+    "score": 0.724,
+    "candidates": [
+     [
+      "Alpaca",
+      0.724
+     ],
+     [
+      "LabradorRetriever",
+      0.666
+     ],
+     [
+      "Lynx",
+      0.661
+     ],
+     [
+      "Husky",
+      0.655
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Alpaca",
+    "score": 0.724,
+    "candidates": [
+     [
+      "Alpaca",
+      0.724
+     ],
+     [
+      "Cougar",
+      0.631
+     ],
+     [
+      "Panther",
+      0.631
+     ],
+     [
+      "Fox_Arctic",
+      0.578
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Horse",
+    "score": 0.825,
+    "candidates": [
+     [
+      "Horse",
+      0.825
+     ],
+     [
+      "Cat_Scimitar",
+      0.787
+     ],
+     [
+      "Megasloth",
+      0.764
+     ],
+     [
+      "Bear_Grizzly",
+      0.761
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Horse",
+    "score": 0.825,
+    "candidates": [
+     [
+      "Horse",
+      0.825
+     ],
+     [
+      "Cat_Scimitar",
+      0.787
+     ],
+     [
+      "Megasloth",
+      0.764
+     ],
+     [
+      "Bear_Grizzly",
+      0.761
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Cow",
+    "score": 0.819,
+    "candidates": [
+     [
+      "Cow",
+      0.819
+     ],
+     [
+      "Dromedary",
+      0.776
+     ],
+     [
+      "Boomalope",
+      0.765
+     ],
+     [
+      "Megasloth",
+      0.764
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Cow",
+    "score": 0.819,
+    "candidates": [
+     [
+      "Cow",
+      0.819
+     ],
+     [
+      "Dromedary",
+      0.776
+     ],
+     [
+      "Boomalope",
+      0.765
+     ],
+     [
+      "Megasloth",
+      0.764
+     ]
+    ]
+   }
+  }
+ },
+ "AA_WindBeast": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "LabradorRetriever",
+    "score": 0.694,
+    "candidates": [
+     [
+      "LabradorRetriever",
+      0.694
+     ],
+     [
+      "Lynx",
+      0.687
+     ],
+     [
+      "Husky",
+      0.67
+     ],
+     [
+      "Cougar",
+      0.664
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.664,
+    "candidates": [
+     [
+      "Cougar",
+      0.664
+     ],
+     [
+      "Panther",
+      0.664
+     ],
+     [
+      "Alpaca",
+      0.643
+     ],
+     [
+      "Fox_Arctic",
+      0.575
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Cat_Scimitar",
+    "score": 0.785,
+    "candidates": [
+     [
+      "Cat_Scimitar",
+      0.785
+     ],
+     [
+      "Warg",
+      0.727
+     ],
+     [
+      "Rhinoceros",
+      0.72
+     ],
+     [
+      "Bear_Grizzly",
+      0.715
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Cat_Scimitar",
+    "score": 0.785,
+    "candidates": [
+     [
+      "Cat_Scimitar",
+      0.785
+     ],
+     [
+      "Warg",
+      0.727
+     ],
+     [
+      "Rhinoceros",
+      0.72
+     ],
+     [
+      "Bear_Grizzly",
+      0.715
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Warg",
+    "score": 0.727,
+    "candidates": [
+     [
+      "Warg",
+      0.727
+     ],
+     [
+      "Rhinoceros",
+      0.72
+     ],
+     [
+      "Bear_Grizzly",
+      0.715
+     ],
+     [
+      "Megasloth",
+      0.709
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Warg",
+    "score": 0.727,
+    "candidates": [
+     [
+      "Warg",
+      0.727
+     ],
+     [
+      "Rhinoceros",
+      0.72
+     ],
+     [
+      "Bear_Grizzly",
+      0.715
+     ],
+     [
+      "Megasloth",
+      0.709
+     ]
+    ]
+   }
+  }
+ },
+ "AEXP_AfricanWildDog": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Husky",
+    "score": 0.805,
+    "candidates": [
+     [
+      "Husky",
+      0.805
+     ],
+     [
+      "Cougar",
+      0.794
+     ],
+     [
+      "Panther",
+      0.794
+     ],
+     [
+      "Fox_Fennec",
+      0.79
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.794,
+    "candidates": [
+     [
+      "Cougar",
+      0.794
+     ],
+     [
+      "Panther",
+      0.794
+     ],
+     [
+      "Fox_Fennec",
+      0.79
+     ],
+     [
+      "Fox_Red",
+      0.781
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Wolf_Timber",
+    "score": 0.806,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.806
+     ],
+     [
+      "Husky",
+      0.805
+     ],
+     [
+      "Wolf_Arctic",
+      0.805
+     ],
+     [
+      "Cougar",
+      0.794
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Wolf_Timber",
+    "score": 0.806,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.806
+     ],
+     [
+      "Wolf_Arctic",
+      0.805
+     ],
+     [
+      "Cougar",
+      0.794
+     ],
+     [
+      "Panther",
+      0.794
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Wolf_Timber",
+    "score": 0.806,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.806
+     ],
+     [
+      "Husky",
+      0.805
+     ],
+     [
+      "Fox_Fennec",
+      0.79
+     ],
+     [
+      "Fox_Red",
+      0.781
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Wolf_Timber",
+    "score": 0.806,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.806
+     ],
+     [
+      "Husky",
+      0.805
+     ],
+     [
+      "Fox_Fennec",
+      0.79
+     ],
+     [
+      "Fox_Red",
+      0.781
+     ]
+    ]
+   }
+  }
+ },
+ "AEXP_BlackBear": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Husky",
+    "score": 0.655,
+    "candidates": [
+     [
+      "Husky",
+      0.655
+     ],
+     [
+      "Cougar",
+      0.654
+     ],
+     [
+      "Panther",
+      0.654
+     ],
+     [
+      "LabradorRetriever",
+      0.638
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.654,
+    "candidates": [
+     [
+      "Cougar",
+      0.654
+     ],
+     [
+      "Panther",
+      0.654
+     ],
+     [
+      "Alpaca",
+      0.614
+     ],
+     [
+      "Fox_Arctic",
+      0.583
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Bear_Polar",
+    "score": 0.991,
+    "candidates": [
+     [
+      "Bear_Polar",
+      0.991
+     ],
+     [
+      "Bear_Grizzly",
+      0.907
+     ],
+     [
+      "Rhinoceros",
+      0.795
+     ],
+     [
+      "Mastodon",
+      0.788
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Bear_Polar",
+    "score": 0.991,
+    "candidates": [
+     [
+      "Bear_Polar",
+      0.991
+     ],
+     [
+      "Bear_Grizzly",
+      0.907
+     ],
+     [
+      "Rhinoceros",
+      0.795
+     ],
+     [
+      "Mastodon",
+      0.788
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Bear_Polar",
+    "score": 0.991,
+    "candidates": [
+     [
+      "Bear_Polar",
+      0.991
+     ],
+     [
+      "Bear_Grizzly",
+      0.907
+     ],
+     [
+      "Capybara",
+      0.886
+     ],
+     [
+      "Rhinoceros",
+      0.795
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Bear_Polar",
+    "score": 0.991,
+    "candidates": [
+     [
+      "Bear_Polar",
+      0.991
+     ],
+     [
+      "Bear_Grizzly",
+      0.907
+     ],
+     [
+      "Capybara",
+      0.886
+     ],
+     [
+      "Rhinoceros",
+      0.795
+     ]
+    ]
+   }
+  }
+ },
+ "AEXP_BlackRhino": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Husky",
+    "score": 0.609,
+    "candidates": [
+     [
+      "Husky",
+      0.609
+     ],
+     [
+      "Cougar",
+      0.607
+     ],
+     [
+      "Panther",
+      0.607
+     ],
+     [
+      "Lynx",
+      0.598
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.607,
+    "candidates": [
+     [
+      "Cougar",
+      0.607
+     ],
+     [
+      "Panther",
+      0.607
+     ],
+     [
+      "Alpaca",
+      0.564
+     ],
+     [
+      "Fox_Arctic",
+      0.537
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Rhinoceros",
+    "score": 0.981,
+    "candidates": [
+     [
+      "Rhinoceros",
+      0.981
+     ],
+     [
+      "Bear_Grizzly",
+      0.848
+     ],
+     [
+      "Bear_Polar",
+      0.83
+     ],
+     [
+      "Mastodon",
+      0.798
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Rhinoceros",
+    "score": 0.981,
+    "candidates": [
+     [
+      "Rhinoceros",
+      0.981
+     ],
+     [
+      "Bear_Grizzly",
+      0.848
+     ],
+     [
+      "Bear_Polar",
+      0.83
+     ],
+     [
+      "Mastodon",
+      0.798
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Rhinoceros",
+    "score": 0.981,
+    "candidates": [
+     [
+      "Rhinoceros",
+      0.981
+     ],
+     [
+      "Hippo",
+      0.86
+     ],
+     [
+      "Bear_Grizzly",
+      0.848
+     ],
+     [
+      "Bear_Polar",
+      0.83
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Rhinoceros",
+    "score": 0.981,
+    "candidates": [
+     [
+      "Rhinoceros",
+      0.981
+     ],
+     [
+      "Hippo",
+      0.86
+     ],
+     [
+      "Bear_Grizzly",
+      0.848
+     ],
+     [
+      "Bear_Polar",
+      0.83
+     ]
+    ]
+   }
+  }
+ },
+ "AEXP_Camel": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Husky",
+    "score": 0.689,
+    "candidates": [
+     [
+      "Husky",
+      0.689
+     ],
+     [
+      "LabradorRetriever",
+      0.663
+     ],
+     [
+      "Alpaca",
+      0.663
+     ],
+     [
+      "Lynx",
+      0.656
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Alpaca",
+    "score": 0.663,
+    "candidates": [
+     [
+      "Alpaca",
+      0.663
+     ],
+     [
+      "Cougar",
+      0.647
+     ],
+     [
+      "Panther",
+      0.647
+     ],
+     [
+      "Fox_Arctic",
+      0.601
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Bear_Grizzly",
+    "score": 0.8,
+    "candidates": [
+     [
+      "Bear_Grizzly",
+      0.8
+     ],
+     [
+      "Bear_Polar",
+      0.774
+     ],
+     [
+      "Horse",
+      0.769
+     ],
+     [
+      "Cat_Scimitar",
+      0.747
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Bear_Grizzly",
+    "score": 0.8,
+    "candidates": [
+     [
+      "Bear_Grizzly",
+      0.8
+     ],
+     [
+      "Bear_Polar",
+      0.774
+     ],
+     [
+      "Horse",
+      0.769
+     ],
+     [
+      "Cat_Scimitar",
+      0.747
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Dromedary",
+    "score": 0.853,
+    "candidates": [
+     [
+      "Dromedary",
+      0.853
+     ],
+     [
+      "Boomalope",
+      0.81
+     ],
+     [
+      "Bear_Grizzly",
+      0.8
+     ],
+     [
+      "Bear_Polar",
+      0.774
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Dromedary",
+    "score": 0.853,
+    "candidates": [
+     [
+      "Dromedary",
+      0.853
+     ],
+     [
+      "Boomalope",
+      0.81
+     ],
+     [
+      "Bear_Grizzly",
+      0.8
+     ],
+     [
+      "Bear_Polar",
+      0.774
+     ]
+    ]
+   }
+  }
+ },
+ "AEXP_CatMaineCoon": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Husky",
+    "score": 0.887,
+    "candidates": [
+     [
+      "Husky",
+      0.887
+     ],
+     [
+      "Lynx",
+      0.813
+     ],
+     [
+      "Cougar",
+      0.786
+     ],
+     [
+      "Panther",
+      0.786
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.786,
+    "candidates": [
+     [
+      "Cougar",
+      0.786
+     ],
+     [
+      "Panther",
+      0.786
+     ],
+     [
+      "Fox_Fennec",
+      0.768
+     ],
+     [
+      "Fox_Red",
+      0.759
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Husky",
+    "score": 0.887,
+    "candidates": [
+     [
+      "Husky",
+      0.887
+     ],
+     [
+      "Wolf_Timber",
+      0.828
+     ],
+     [
+      "Wolf_Arctic",
+      0.823
+     ],
+     [
+      "Lynx",
+      0.813
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Wolf_Timber",
+    "score": 0.828,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.828
+     ],
+     [
+      "Wolf_Arctic",
+      0.823
+     ],
+     [
+      "Lynx",
+      0.813
+     ],
+     [
+      "Cougar",
+      0.786
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Husky",
+    "score": 0.887,
+    "candidates": [
+     [
+      "Husky",
+      0.887
+     ],
+     [
+      "Wolf_Timber",
+      0.828
+     ],
+     [
+      "Fox_Fennec",
+      0.768
+     ],
+     [
+      "Fox_Red",
+      0.759
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Husky",
+    "score": 0.887,
+    "candidates": [
+     [
+      "Husky",
+      0.887
+     ],
+     [
+      "Wolf_Timber",
+      0.828
+     ],
+     [
+      "Fox_Fennec",
+      0.768
+     ],
+     [
+      "Fox_Red",
+      0.759
+     ]
+    ]
+   }
+  }
+ },
+ "AEXP_Cheetah": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Cougar",
+    "score": 0.955,
+    "candidates": [
+     [
+      "Cougar",
+      0.955
+     ],
+     [
+      "Panther",
+      0.955
+     ],
+     [
+      "LabradorRetriever",
+      0.796
+     ],
+     [
+      "Lynx",
+      0.792
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.955,
+    "candidates": [
+     [
+      "Cougar",
+      0.955
+     ],
+     [
+      "Panther",
+      0.955
+     ],
+     [
+      "Fox_Arctic",
+      0.766
+     ],
+     [
+      "Fox_Red",
+      0.755
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Cougar",
+    "score": 0.955,
+    "candidates": [
+     [
+      "Cougar",
+      0.955
+     ],
+     [
+      "Panther",
+      0.955
+     ],
+     [
+      "Wolf_Timber",
+      0.85
+     ],
+     [
+      "Wolf_Arctic",
+      0.848
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Cougar",
+    "score": 0.955,
+    "candidates": [
+     [
+      "Cougar",
+      0.955
+     ],
+     [
+      "Panther",
+      0.955
+     ],
+     [
+      "Wolf_Timber",
+      0.85
+     ],
+     [
+      "Wolf_Arctic",
+      0.848
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Wolf_Timber",
+    "score": 0.85,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.85
+     ],
+     [
+      "Husky",
+      0.79
+     ],
+     [
+      "Fox_Arctic",
+      0.766
+     ],
+     [
+      "Fox_Red",
+      0.755
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Wolf_Timber",
+    "score": 0.85,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.85
+     ],
+     [
+      "Husky",
+      0.79
+     ],
+     [
+      "Fox_Arctic",
+      0.766
+     ],
+     [
+      "Fox_Red",
+      0.755
+     ]
+    ]
+   }
+  }
+ },
+ "AEXP_GermanShepherd": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "LabradorRetriever",
+    "score": 0.819,
+    "candidates": [
+     [
+      "LabradorRetriever",
+      0.819
+     ],
+     [
+      "Cougar",
+      0.816
+     ],
+     [
+      "Panther",
+      0.816
+     ],
+     [
+      "Lynx",
+      0.801
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.816,
+    "candidates": [
+     [
+      "Cougar",
+      0.816
+     ],
+     [
+      "Panther",
+      0.816
+     ],
+     [
+      "Fox_Fennec",
+      0.772
+     ],
+     [
+      "Fox_Red",
+      0.763
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Wolf_Timber",
+    "score": 0.894,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.894
+     ],
+     [
+      "Wolf_Arctic",
+      0.893
+     ],
+     [
+      "LabradorRetriever",
+      0.819
+     ],
+     [
+      "Cougar",
+      0.816
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Wolf_Timber",
+    "score": 0.894,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.894
+     ],
+     [
+      "Wolf_Arctic",
+      0.893
+     ],
+     [
+      "Cougar",
+      0.816
+     ],
+     [
+      "Panther",
+      0.816
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Wolf_Timber",
+    "score": 0.894,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.894
+     ],
+     [
+      "Husky",
+      0.794
+     ],
+     [
+      "Fox_Fennec",
+      0.772
+     ],
+     [
+      "Fox_Red",
+      0.763
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Wolf_Timber",
+    "score": 0.894,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.894
+     ],
+     [
+      "Husky",
+      0.794
+     ],
+     [
+      "Fox_Fennec",
+      0.772
+     ],
+     [
+      "Fox_Red",
+      0.763
+     ]
+    ]
+   }
+  }
+ },
+ "AEXP_Giraffe": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Alpaca",
+    "score": 0.692,
+    "candidates": [
+     [
+      "Alpaca",
+      0.692
+     ],
+     [
+      "Husky",
+      0.554
+     ],
+     [
+      "Cougar",
+      0.523
+     ],
+     [
+      "Panther",
+      0.523
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Alpaca",
+    "score": 0.692,
+    "candidates": [
+     [
+      "Alpaca",
+      0.692
+     ],
+     [
+      "Cougar",
+      0.523
+     ],
+     [
+      "Panther",
+      0.523
+     ],
+     [
+      "Fox_Red",
+      0.517
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Thrumbo",
+    "score": 0.721,
+    "candidates": [
+     [
+      "Thrumbo",
+      0.721
+     ],
+     [
+      "Horse",
+      0.719
+     ],
+     [
+      "Alpaca",
+      0.692
+     ],
+     [
+      "Megasloth",
+      0.563
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Thrumbo",
+    "score": 0.721,
+    "candidates": [
+     [
+      "Thrumbo",
+      0.721
+     ],
+     [
+      "Horse",
+      0.719
+     ],
+     [
+      "Alpaca",
+      0.692
+     ],
+     [
+      "Megasloth",
+      0.563
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Thrumbo",
+    "score": 0.721,
+    "candidates": [
+     [
+      "Thrumbo",
+      0.721
+     ],
+     [
+      "AlphaThrumbo",
+      0.708
+     ],
+     [
+      "Alpaca",
+      0.692
+     ],
+     [
+      "Cow",
+      0.613
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Thrumbo",
+    "score": 0.721,
+    "candidates": [
+     [
+      "Thrumbo",
+      0.721
+     ],
+     [
+      "AlphaThrumbo",
+      0.708
+     ],
+     [
+      "Alpaca",
+      0.692
+     ],
+     [
+      "Cow",
+      0.613
+     ]
+    ]
+   }
+  }
+ },
+ "AEXP_GreatDane": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Husky",
+    "score": 0.776,
+    "candidates": [
+     [
+      "Husky",
+      0.776
+     ],
+     [
+      "Fox_Red",
+      0.744
+     ],
+     [
+      "Fox_Arctic",
+      0.737
+     ],
+     [
+      "Cougar",
+      0.73
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Fox_Red",
+    "score": 0.744,
+    "candidates": [
+     [
+      "Fox_Red",
+      0.744
+     ],
+     [
+      "Fox_Arctic",
+      0.737
+     ],
+     [
+      "Cougar",
+      0.73
+     ],
+     [
+      "Panther",
+      0.73
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Husky",
+    "score": 0.776,
+    "candidates": [
+     [
+      "Husky",
+      0.776
+     ],
+     [
+      "Wolf_Timber",
+      0.773
+     ],
+     [
+      "Wolf_Arctic",
+      0.772
+     ],
+     [
+      "Fox_Red",
+      0.744
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Wolf_Timber",
+    "score": 0.773,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.773
+     ],
+     [
+      "Wolf_Arctic",
+      0.772
+     ],
+     [
+      "Fox_Red",
+      0.744
+     ],
+     [
+      "Fox_Arctic",
+      0.737
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Husky",
+    "score": 0.776,
+    "candidates": [
+     [
+      "Husky",
+      0.776
+     ],
+     [
+      "Wolf_Timber",
+      0.773
+     ],
+     [
+      "Fox_Red",
+      0.744
+     ],
+     [
+      "Fox_Arctic",
+      0.737
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Husky",
+    "score": 0.776,
+    "candidates": [
+     [
+      "Husky",
+      0.776
+     ],
+     [
+      "Wolf_Timber",
+      0.773
+     ],
+     [
+      "Fox_Red",
+      0.744
+     ],
+     [
+      "Fox_Arctic",
+      0.737
+     ]
+    ]
+   }
+  }
+ },
+ "AEXP_IndianElephant": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "LabradorRetriever",
+    "score": 0.645,
+    "candidates": [
+     [
+      "LabradorRetriever",
+      0.645
+     ],
+     [
+      "Lynx",
+      0.607
+     ],
+     [
+      "Husky",
+      0.595
+     ],
+     [
+      "Cougar",
+      0.594
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.594,
+    "candidates": [
+     [
+      "Cougar",
+      0.594
+     ],
+     [
+      "Panther",
+      0.594
+     ],
+     [
+      "Alpaca",
+      0.548
+     ],
+     [
+      "Fox_Red",
+      0.49
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Elephant",
+    "score": 0.928,
+    "candidates": [
+     [
+      "Elephant",
+      0.928
+     ],
+     [
+      "Mastodon",
+      0.833
+     ],
+     [
+      "Bear_Grizzly",
+      0.792
+     ],
+     [
+      "Megasloth",
+      0.78
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Elephant",
+    "score": 0.928,
+    "candidates": [
+     [
+      "Elephant",
+      0.928
+     ],
+     [
+      "Mastodon",
+      0.833
+     ],
+     [
+      "Bear_Grizzly",
+      0.792
+     ],
+     [
+      "Megasloth",
+      0.78
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Elephant",
+    "score": 0.928,
+    "candidates": [
+     [
+      "Elephant",
+      0.928
+     ],
+     [
+      "Bear_Grizzly",
+      0.792
+     ],
+     [
+      "Hippo",
+      0.79
+     ],
+     [
+      "Megasloth",
+      0.78
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Elephant",
+    "score": 0.928,
+    "candidates": [
+     [
+      "Elephant",
+      0.928
+     ],
+     [
+      "Bear_Grizzly",
+      0.792
+     ],
+     [
+      "Hippo",
+      0.79
+     ],
+     [
+      "Megasloth",
+      0.78
+     ]
+    ]
+   }
+  }
+ },
+ "AEXP_Jaguar": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Cougar",
+    "score": 0.879,
+    "candidates": [
+     [
+      "Cougar",
+      0.879
+     ],
+     [
+      "Panther",
+      0.879
+     ],
+     [
+      "LabradorRetriever",
+      0.823
+     ],
+     [
+      "Husky",
+      0.814
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.879,
+    "candidates": [
+     [
+      "Cougar",
+      0.879
+     ],
+     [
+      "Panther",
+      0.879
+     ],
+     [
+      "Fox_Arctic",
+      0.756
+     ],
+     [
+      "Fox_Red",
+      0.745
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Cougar",
+    "score": 0.879,
+    "candidates": [
+     [
+      "Cougar",
+      0.879
+     ],
+     [
+      "Panther",
+      0.879
+     ],
+     [
+      "Wolf_Timber",
+      0.875
+     ],
+     [
+      "Wolf_Arctic",
+      0.872
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Cougar",
+    "score": 0.879,
+    "candidates": [
+     [
+      "Cougar",
+      0.879
+     ],
+     [
+      "Panther",
+      0.879
+     ],
+     [
+      "Wolf_Timber",
+      0.875
+     ],
+     [
+      "Wolf_Arctic",
+      0.872
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Wolf_Timber",
+    "score": 0.875,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.875
+     ],
+     [
+      "Husky",
+      0.814
+     ],
+     [
+      "Fox_Arctic",
+      0.756
+     ],
+     [
+      "Fox_Red",
+      0.745
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Wolf_Timber",
+    "score": 0.875,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.875
+     ],
+     [
+      "Husky",
+      0.814
+     ],
+     [
+      "Fox_Arctic",
+      0.756
+     ],
+     [
+      "Fox_Red",
+      0.745
+     ]
+    ]
+   }
+  }
+ },
+ "AEXP_Lion": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Cougar",
+    "score": 0.82,
+    "candidates": [
+     [
+      "Cougar",
+      0.82
+     ],
+     [
+      "Panther",
+      0.82
+     ],
+     [
+      "LabradorRetriever",
+      0.762
+     ],
+     [
+      "Lynx",
+      0.738
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.82,
+    "candidates": [
+     [
+      "Cougar",
+      0.82
+     ],
+     [
+      "Panther",
+      0.82
+     ],
+     [
+      "Fox_Arctic",
+      0.696
+     ],
+     [
+      "Fox_Fennec",
+      0.695
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Cougar",
+    "score": 0.82,
+    "candidates": [
+     [
+      "Cougar",
+      0.82
+     ],
+     [
+      "Panther",
+      0.82
+     ],
+     [
+      "Wolf_Timber",
+      0.809
+     ],
+     [
+      "Wolf_Arctic",
+      0.807
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Cougar",
+    "score": 0.82,
+    "candidates": [
+     [
+      "Cougar",
+      0.82
+     ],
+     [
+      "Panther",
+      0.82
+     ],
+     [
+      "Wolf_Timber",
+      0.809
+     ],
+     [
+      "Wolf_Arctic",
+      0.807
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Wolf_Timber",
+    "score": 0.809,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.809
+     ],
+     [
+      "Megasloth",
+      0.79
+     ],
+     [
+      "Warg",
+      0.768
+     ],
+     [
+      "Husky",
+      0.727
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Wolf_Timber",
+    "score": 0.809,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.809
+     ],
+     [
+      "Megasloth",
+      0.79
+     ],
+     [
+      "Warg",
+      0.768
+     ],
+     [
+      "Husky",
+      0.727
+     ]
+    ]
+   }
+  }
+ },
+ "AEXP_MegaWolverine": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Cougar",
+    "score": 0.694,
+    "candidates": [
+     [
+      "Cougar",
+      0.694
+     ],
+     [
+      "Panther",
+      0.694
+     ],
+     [
+      "LabradorRetriever",
+      0.687
+     ],
+     [
+      "Lynx",
+      0.664
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.694,
+    "candidates": [
+     [
+      "Cougar",
+      0.694
+     ],
+     [
+      "Panther",
+      0.694
+     ],
+     [
+      "Fox_Arctic",
+      0.604
+     ],
+     [
+      "Alpaca",
+      0.597
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Cat_Scimitar",
+    "score": 0.807,
+    "candidates": [
+     [
+      "Cat_Scimitar",
+      0.807
+     ],
+     [
+      "Megasloth",
+      0.796
+     ],
+     [
+      "Bear_Polar",
+      0.773
+     ],
+     [
+      "Mastodon",
+      0.772
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Cat_Scimitar",
+    "score": 0.807,
+    "candidates": [
+     [
+      "Cat_Scimitar",
+      0.807
+     ],
+     [
+      "Megasloth",
+      0.796
+     ],
+     [
+      "Bear_Polar",
+      0.773
+     ],
+     [
+      "Mastodon",
+      0.772
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Megasloth",
+    "score": 0.796,
+    "candidates": [
+     [
+      "Megasloth",
+      0.796
+     ],
+     [
+      "Bear_Polar",
+      0.773
+     ],
+     [
+      "Bear_Grizzly",
+      0.746
+     ],
+     [
+      "Rhinoceros",
+      0.737
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Megasloth",
+    "score": 0.796,
+    "candidates": [
+     [
+      "Megasloth",
+      0.796
+     ],
+     [
+      "Bear_Polar",
+      0.773
+     ],
+     [
+      "Bear_Grizzly",
+      0.746
+     ],
+     [
+      "Rhinoceros",
+      0.737
+     ]
+    ]
+   }
+  }
+ },
+ "AEXP_Quagga": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Alpaca",
+    "score": 0.78,
+    "candidates": [
+     [
+      "Alpaca",
+      0.78
+     ],
+     [
+      "Cougar",
+      0.729
+     ],
+     [
+      "Panther",
+      0.729
+     ],
+     [
+      "Lynx",
+      0.717
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Alpaca",
+    "score": 0.78,
+    "candidates": [
+     [
+      "Alpaca",
+      0.78
+     ],
+     [
+      "Cougar",
+      0.729
+     ],
+     [
+      "Panther",
+      0.729
+     ],
+     [
+      "Fox_Arctic",
+      0.687
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Horse",
+    "score": 0.926,
+    "candidates": [
+     [
+      "Horse",
+      0.926
+     ],
+     [
+      "Alpaca",
+      0.78
+     ],
+     [
+      "Bear_Polar",
+      0.765
+     ],
+     [
+      "Cat_Scimitar",
+      0.762
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Horse",
+    "score": 0.926,
+    "candidates": [
+     [
+      "Horse",
+      0.926
+     ],
+     [
+      "Alpaca",
+      0.78
+     ],
+     [
+      "Bear_Polar",
+      0.765
+     ],
+     [
+      "Cat_Scimitar",
+      0.762
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Cow",
+    "score": 0.855,
+    "candidates": [
+     [
+      "Cow",
+      0.855
+     ],
+     [
+      "Alpaca",
+      0.78
+     ],
+     [
+      "Boomalope",
+      0.776
+     ],
+     [
+      "Dromedary",
+      0.769
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Cow",
+    "score": 0.855,
+    "candidates": [
+     [
+      "Cow",
+      0.855
+     ],
+     [
+      "Alpaca",
+      0.78
+     ],
+     [
+      "Boomalope",
+      0.776
+     ],
+     [
+      "Dromedary",
+      0.769
+     ]
+    ]
+   }
+  }
+ },
+ "AEXP_Tapir": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "LabradorRetriever",
+    "score": 0.753,
+    "candidates": [
+     [
+      "LabradorRetriever",
+      0.753
+     ],
+     [
+      "Husky",
+      0.728
+     ],
+     [
+      "Lynx",
+      0.727
+     ],
+     [
+      "Alpaca",
+      0.726
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Alpaca",
+    "score": 0.726,
+    "candidates": [
+     [
+      "Alpaca",
+      0.726
+     ],
+     [
+      "Cougar",
+      0.692
+     ],
+     [
+      "Panther",
+      0.692
+     ],
+     [
+      "Fox_Arctic",
+      0.65
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "WildBoar",
+    "score": 0.834,
+    "candidates": [
+     [
+      "WildBoar",
+      0.834
+     ],
+     [
+      "Cat_Scimitar",
+      0.768
+     ],
+     [
+      "LabradorRetriever",
+      0.753
+     ],
+     [
+      "Bear_Grizzly",
+      0.739
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "WildBoar",
+    "score": 0.834,
+    "candidates": [
+     [
+      "WildBoar",
+      0.834
+     ],
+     [
+      "Cat_Scimitar",
+      0.768
+     ],
+     [
+      "Bear_Grizzly",
+      0.739
+     ],
+     [
+      "Horse",
+      0.738
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Cow",
+    "score": 0.818,
+    "candidates": [
+     [
+      "Cow",
+      0.818
+     ],
+     [
+      "Capybara",
+      0.803
+     ],
+     [
+      "Boomrat",
+      0.787
+     ],
+     [
+      "Hippo",
+      0.777
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Cow",
+    "score": 0.818,
+    "candidates": [
+     [
+      "Cow",
+      0.818
+     ],
+     [
+      "Capybara",
+      0.803
+     ],
+     [
+      "Boomrat",
+      0.787
+     ],
+     [
+      "Hippo",
+      0.777
+     ]
+    ]
+   }
+  }
+ },
+ "AEXP_Thylacine": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Cougar",
+    "score": 0.805,
+    "candidates": [
+     [
+      "Cougar",
+      0.805
+     ],
+     [
+      "Panther",
+      0.805
+     ],
+     [
+      "Fox_Arctic",
+      0.792
+     ],
+     [
+      "Fox_Red",
+      0.78
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.805,
+    "candidates": [
+     [
+      "Cougar",
+      0.805
+     ],
+     [
+      "Panther",
+      0.805
+     ],
+     [
+      "Fox_Arctic",
+      0.792
+     ],
+     [
+      "Fox_Red",
+      0.78
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Wolf_Timber",
+    "score": 0.827,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.827
+     ],
+     [
+      "Wolf_Arctic",
+      0.823
+     ],
+     [
+      "Cougar",
+      0.805
+     ],
+     [
+      "Panther",
+      0.805
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Wolf_Timber",
+    "score": 0.827,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.827
+     ],
+     [
+      "Wolf_Arctic",
+      0.823
+     ],
+     [
+      "Cougar",
+      0.805
+     ],
+     [
+      "Panther",
+      0.805
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Wolf_Timber",
+    "score": 0.827,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.827
+     ],
+     [
+      "Fox_Arctic",
+      0.792
+     ],
+     [
+      "Fox_Red",
+      0.78
+     ],
+     [
+      "Fox_Fennec",
+      0.756
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Wolf_Timber",
+    "score": 0.827,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.827
+     ],
+     [
+      "Fox_Arctic",
+      0.792
+     ],
+     [
+      "Fox_Red",
+      0.78
+     ],
+     [
+      "Fox_Fennec",
+      0.756
+     ]
+    ]
+   }
+  }
+ },
+ "AEXP_WelshTerrier": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "LabradorRetriever",
+    "score": 0.84,
+    "candidates": [
+     [
+      "LabradorRetriever",
+      0.84
+     ],
+     [
+      "Husky",
+      0.84
+     ],
+     [
+      "Lynx",
+      0.787
+     ],
+     [
+      "Cougar",
+      0.772
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.772,
+    "candidates": [
+     [
+      "Cougar",
+      0.772
+     ],
+     [
+      "Panther",
+      0.772
+     ],
+     [
+      "Fox_Arctic",
+      0.75
+     ],
+     [
+      "Fox_Red",
+      0.743
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Wolf_Timber",
+    "score": 0.865,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.865
+     ],
+     [
+      "Wolf_Arctic",
+      0.865
+     ],
+     [
+      "LabradorRetriever",
+      0.84
+     ],
+     [
+      "Husky",
+      0.84
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Wolf_Timber",
+    "score": 0.865,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.865
+     ],
+     [
+      "Wolf_Arctic",
+      0.865
+     ],
+     [
+      "Lynx",
+      0.787
+     ],
+     [
+      "Cat_Scimitar",
+      0.779
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Wolf_Timber",
+    "score": 0.865,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.865
+     ],
+     [
+      "Husky",
+      0.84
+     ],
+     [
+      "Fox_Arctic",
+      0.75
+     ],
+     [
+      "Fox_Red",
+      0.743
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Wolf_Timber",
+    "score": 0.865,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.865
+     ],
+     [
+      "Husky",
+      0.84
+     ],
+     [
+      "Fox_Arctic",
+      0.75
+     ],
+     [
+      "Fox_Red",
+      0.743
+     ]
+    ]
+   }
+  }
+ },
+ "AEXP_Wildebeest": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Alpaca",
+    "score": 0.654,
+    "candidates": [
+     [
+      "Alpaca",
+      0.654
+     ],
+     [
+      "Lynx",
+      0.623
+     ],
+     [
+      "LabradorRetriever",
+      0.613
+     ],
+     [
+      "Husky",
+      0.603
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Alpaca",
+    "score": 0.654,
+    "candidates": [
+     [
+      "Alpaca",
+      0.654
+     ],
+     [
+      "Cougar",
+      0.571
+     ],
+     [
+      "Panther",
+      0.571
+     ],
+     [
+      "Fox_Red",
+      0.555
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Horse",
+    "score": 0.761,
+    "candidates": [
+     [
+      "Horse",
+      0.761
+     ],
+     [
+      "Bear_Grizzly",
+      0.738
+     ],
+     [
+      "Megasloth",
+      0.705
+     ],
+     [
+      "Bear_Polar",
+      0.703
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Horse",
+    "score": 0.761,
+    "candidates": [
+     [
+      "Horse",
+      0.761
+     ],
+     [
+      "Bear_Grizzly",
+      0.738
+     ],
+     [
+      "Megasloth",
+      0.705
+     ],
+     [
+      "Bear_Polar",
+      0.703
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Cow",
+    "score": 0.807,
+    "candidates": [
+     [
+      "Cow",
+      0.807
+     ],
+     [
+      "Hippo",
+      0.769
+     ],
+     [
+      "Boomalope",
+      0.741
+     ],
+     [
+      "Bear_Grizzly",
+      0.738
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Cow",
+    "score": 0.807,
+    "candidates": [
+     [
+      "Cow",
+      0.807
+     ],
+     [
+      "Hippo",
+      0.769
+     ],
+     [
+      "Boomalope",
+      0.741
+     ],
+     [
+      "Bear_Grizzly",
+      0.738
+     ]
+    ]
+   }
+  }
+ },
+ "AEXP_Zebra": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Alpaca",
+    "score": 0.756,
+    "candidates": [
+     [
+      "Alpaca",
+      0.756
+     ],
+     [
+      "Husky",
+      0.726
+     ],
+     [
+      "Cougar",
+      0.714
+     ],
+     [
+      "Panther",
+      0.714
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Alpaca",
+    "score": 0.756,
+    "candidates": [
+     [
+      "Alpaca",
+      0.756
+     ],
+     [
+      "Cougar",
+      0.714
+     ],
+     [
+      "Panther",
+      0.714
+     ],
+     [
+      "Fox_Arctic",
+      0.68
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Horse",
+    "score": 0.96,
+    "candidates": [
+     [
+      "Horse",
+      0.96
+     ],
+     [
+      "Alpaca",
+      0.756
+     ],
+     [
+      "Bear_Grizzly",
+      0.738
+     ],
+     [
+      "Husky",
+      0.726
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Horse",
+    "score": 0.96,
+    "candidates": [
+     [
+      "Horse",
+      0.96
+     ],
+     [
+      "Alpaca",
+      0.756
+     ],
+     [
+      "Bear_Grizzly",
+      0.738
+     ],
+     [
+      "Wolf_Timber",
+      0.715
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Cow",
+    "score": 0.817,
+    "candidates": [
+     [
+      "Cow",
+      0.817
+     ],
+     [
+      "Dromedary",
+      0.76
+     ],
+     [
+      "Alpaca",
+      0.756
+     ],
+     [
+      "Boomalope",
+      0.752
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Cow",
+    "score": 0.817,
+    "candidates": [
+     [
+      "Cow",
+      0.817
+     ],
+     [
+      "Dromedary",
+      0.76
+     ],
+     [
+      "Alpaca",
+      0.756
+     ],
+     [
+      "Boomalope",
+      0.752
+     ]
+    ]
+   }
+  }
+ },
+ "AlphaThrumbo": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Alpaca",
+    "score": 0.653,
+    "candidates": [
+     [
+      "Alpaca",
+      0.653
+     ],
+     [
+      "Husky",
+      0.59
+     ],
+     [
+      "Lynx",
+      0.555
+     ],
+     [
+      "LabradorRetriever",
+      0.547
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Alpaca",
+    "score": 0.653,
+    "candidates": [
+     [
+      "Alpaca",
+      0.653
+     ],
+     [
+      "Cougar",
+      0.541
+     ],
+     [
+      "Panther",
+      0.541
+     ],
+     [
+      "Fox_Fennec",
+      0.517
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Thrumbo",
+    "score": 0.875,
+    "candidates": [
+     [
+      "Thrumbo",
+      0.875
+     ],
+     [
+      "Horse",
+      0.67
+     ],
+     [
+      "Megasloth",
+      0.655
+     ],
+     [
+      "Alpaca",
+      0.653
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Thrumbo",
+    "score": 0.875,
+    "candidates": [
+     [
+      "Thrumbo",
+      0.875
+     ],
+     [
+      "Horse",
+      0.67
+     ],
+     [
+      "Megasloth",
+      0.655
+     ],
+     [
+      "Alpaca",
+      0.653
+     ]
+    ]
+   }
+  }
+ },
+ "Bear_Grizzly": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Husky",
+    "score": 0.66,
+    "candidates": [
+     [
+      "Husky",
+      0.66
+     ],
+     [
+      "Cougar",
+      0.644
+     ],
+     [
+      "Panther",
+      0.644
+     ],
+     [
+      "LabradorRetriever",
+      0.638
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.644,
+    "candidates": [
+     [
+      "Cougar",
+      0.644
+     ],
+     [
+      "Panther",
+      0.644
+     ],
+     [
+      "Alpaca",
+      0.606
+     ],
+     [
+      "Fox_Arctic",
+      0.564
+     ]
+    ]
+   }
+  }
+ },
+ "Bear_Polar": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Cougar",
+    "score": 0.646,
+    "candidates": [
+     [
+      "Cougar",
+      0.646
+     ],
+     [
+      "Panther",
+      0.646
+     ],
+     [
+      "Husky",
+      0.64
+     ],
+     [
+      "LabradorRetriever",
+      0.62
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.646,
+    "candidates": [
+     [
+      "Cougar",
+      0.646
+     ],
+     [
+      "Panther",
+      0.646
+     ],
+     [
+      "Alpaca",
+      0.597
+     ],
+     [
+      "Fox_Arctic",
+      0.571
+     ]
+    ]
+   }
+  }
+ },
+ "Bison": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Alpaca",
+    "score": 0.654,
+    "candidates": [
+     [
+      "Alpaca",
+      0.654
+     ],
+     [
+      "Husky",
+      0.62
+     ],
+     [
+      "Cougar",
+      0.587
+     ],
+     [
+      "Panther",
+      0.587
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Alpaca",
+    "score": 0.654,
+    "candidates": [
+     [
+      "Alpaca",
+      0.654
+     ],
+     [
+      "Cougar",
+      0.587
+     ],
+     [
+      "Panther",
+      0.587
+     ],
+     [
+      "Fox_Arctic",
+      0.531
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Rhinoceros",
+    "score": 0.885,
+    "candidates": [
+     [
+      "Rhinoceros",
+      0.885
+     ],
+     [
+      "Bear_Grizzly",
+      0.844
+     ],
+     [
+      "Horse",
+      0.789
+     ],
+     [
+      "Bear_Polar",
+      0.788
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Rhinoceros",
+    "score": 0.885,
+    "candidates": [
+     [
+      "Rhinoceros",
+      0.885
+     ],
+     [
+      "Bear_Grizzly",
+      0.844
+     ],
+     [
+      "Horse",
+      0.789
+     ],
+     [
+      "Bear_Polar",
+      0.788
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Rhinoceros",
+    "score": 0.885,
+    "candidates": [
+     [
+      "Rhinoceros",
+      0.885
+     ],
+     [
+      "Hippo",
+      0.871
+     ],
+     [
+      "Bear_Grizzly",
+      0.844
+     ],
+     [
+      "Bear_Polar",
+      0.788
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Rhinoceros",
+    "score": 0.885,
+    "candidates": [
+     [
+      "Rhinoceros",
+      0.885
+     ],
+     [
+      "Hippo",
+      0.871
+     ],
+     [
+      "Bear_Grizzly",
+      0.844
+     ],
+     [
+      "Bear_Polar",
+      0.788
+     ]
+    ]
+   }
+  }
+ },
+ "BogHound": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "LabradorRetriever",
+    "score": 0.823,
+    "candidates": [
+     [
+      "LabradorRetriever",
+      0.823
+     ],
+     [
+      "Lynx",
+      0.791
+     ],
+     [
+      "Husky",
+      0.782
+     ],
+     [
+      "Cougar",
+      0.754
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.754,
+    "candidates": [
+     [
+      "Cougar",
+      0.754
+     ],
+     [
+      "Panther",
+      0.754
+     ],
+     [
+      "Alpaca",
+      0.695
+     ],
+     [
+      "Fox_Arctic",
+      0.694
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Cat_Scimitar",
+    "score": 0.867,
+    "candidates": [
+     [
+      "Cat_Scimitar",
+      0.867
+     ],
+     [
+      "Warg",
+      0.841
+     ],
+     [
+      "LabradorRetriever",
+      0.823
+     ],
+     [
+      "Wolf_Arctic",
+      0.823
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Cat_Scimitar",
+    "score": 0.867,
+    "candidates": [
+     [
+      "Cat_Scimitar",
+      0.867
+     ],
+     [
+      "Warg",
+      0.841
+     ],
+     [
+      "Wolf_Arctic",
+      0.823
+     ],
+     [
+      "Wolf_Timber",
+      0.82
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Warg",
+    "score": 0.841,
+    "candidates": [
+     [
+      "Warg",
+      0.841
+     ],
+     [
+      "Wolf_Timber",
+      0.82
+     ],
+     [
+      "Husky",
+      0.782
+     ],
+     [
+      "Chinchilla",
+      0.745
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Warg",
+    "score": 0.841,
+    "candidates": [
+     [
+      "Warg",
+      0.841
+     ],
+     [
+      "Wolf_Timber",
+      0.82
+     ],
+     [
+      "Husky",
+      0.782
+     ],
+     [
+      "Chinchilla",
+      0.745
+     ]
+    ]
+   }
+  }
+ },
+ "Boomalope": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Alpaca",
+    "score": 0.7,
+    "candidates": [
+     [
+      "Alpaca",
+      0.7
+     ],
+     [
+      "Husky",
+      0.651
+     ],
+     [
+      "LabradorRetriever",
+      0.649
+     ],
+     [
+      "Cougar",
+      0.632
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Alpaca",
+    "score": 0.7,
+    "candidates": [
+     [
+      "Alpaca",
+      0.7
+     ],
+     [
+      "Cougar",
+      0.632
+     ],
+     [
+      "Panther",
+      0.632
+     ],
+     [
+      "Fox_Arctic",
+      0.576
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Horse",
+    "score": 0.775,
+    "candidates": [
+     [
+      "Horse",
+      0.775
+     ],
+     [
+      "Bear_Grizzly",
+      0.72
+     ],
+     [
+      "Bear_Polar",
+      0.707
+     ],
+     [
+      "Alpaca",
+      0.7
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Horse",
+    "score": 0.775,
+    "candidates": [
+     [
+      "Horse",
+      0.775
+     ],
+     [
+      "Bear_Grizzly",
+      0.72
+     ],
+     [
+      "Bear_Polar",
+      0.707
+     ],
+     [
+      "Alpaca",
+      0.7
+     ]
+    ]
+   }
+  }
+ },
+ "BotchJob_UndeadHorse": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Alpaca",
+    "score": 0.769,
+    "candidates": [
+     [
+      "Alpaca",
+      0.769
+     ],
+     [
+      "Husky",
+      0.725
+     ],
+     [
+      "Cougar",
+      0.7
+     ],
+     [
+      "Panther",
+      0.7
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Alpaca",
+    "score": 0.769,
+    "candidates": [
+     [
+      "Alpaca",
+      0.769
+     ],
+     [
+      "Cougar",
+      0.7
+     ],
+     [
+      "Panther",
+      0.7
+     ],
+     [
+      "Fox_Arctic",
+      0.639
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Horse",
+    "score": 0.93,
+    "candidates": [
+     [
+      "Horse",
+      0.93
+     ],
+     [
+      "Alpaca",
+      0.769
+     ],
+     [
+      "Bear_Grizzly",
+      0.748
+     ],
+     [
+      "Cat_Scimitar",
+      0.73
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Horse",
+    "score": 0.93,
+    "candidates": [
+     [
+      "Horse",
+      0.93
+     ],
+     [
+      "Alpaca",
+      0.769
+     ],
+     [
+      "Bear_Grizzly",
+      0.748
+     ],
+     [
+      "Cat_Scimitar",
+      0.73
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Cow",
+    "score": 0.829,
+    "candidates": [
+     [
+      "Cow",
+      0.829
+     ],
+     [
+      "Boomalope",
+      0.772
+     ],
+     [
+      "Alpaca",
+      0.769
+     ],
+     [
+      "Bear_Grizzly",
+      0.748
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Cow",
+    "score": 0.829,
+    "candidates": [
+     [
+      "Cow",
+      0.829
+     ],
+     [
+      "Boomalope",
+      0.772
+     ],
+     [
+      "Alpaca",
+      0.769
+     ],
+     [
+      "Bear_Grizzly",
+      0.748
+     ]
+    ]
+   }
+  }
+ },
+ "BotchJob_UndeadWarg": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "LabradorRetriever",
+    "score": 0.731,
+    "candidates": [
+     [
+      "LabradorRetriever",
+      0.731
+     ],
+     [
+      "Cougar",
+      0.73
+     ],
+     [
+      "Panther",
+      0.73
+     ],
+     [
+      "Lynx",
+      0.717
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.73,
+    "candidates": [
+     [
+      "Cougar",
+      0.73
+     ],
+     [
+      "Panther",
+      0.73
+     ],
+     [
+      "Fox_Arctic",
+      0.623
+     ],
+     [
+      "Fox_Red",
+      0.619
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Warg",
+    "score": 0.933,
+    "candidates": [
+     [
+      "Warg",
+      0.933
+     ],
+     [
+      "Cat_Scimitar",
+      0.849
+     ],
+     [
+      "Wolf_Arctic",
+      0.736
+     ],
+     [
+      "Wolf_Timber",
+      0.734
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Warg",
+    "score": 0.933,
+    "candidates": [
+     [
+      "Warg",
+      0.933
+     ],
+     [
+      "Cat_Scimitar",
+      0.849
+     ],
+     [
+      "Wolf_Arctic",
+      0.736
+     ],
+     [
+      "Wolf_Timber",
+      0.734
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Warg",
+    "score": 0.933,
+    "candidates": [
+     [
+      "Warg",
+      0.933
+     ],
+     [
+      "Wolf_Timber",
+      0.734
+     ],
+     [
+      "Megasloth",
+      0.73
+     ],
+     [
+      "Dromedary",
+      0.723
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Warg",
+    "score": 0.933,
+    "candidates": [
+     [
+      "Warg",
+      0.933
+     ],
+     [
+      "Wolf_Timber",
+      0.734
+     ],
+     [
+      "Megasloth",
+      0.73
+     ],
+     [
+      "Dromedary",
+      0.723
+     ]
+    ]
+   }
+  }
+ },
+ "Caribou": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Alpaca",
+    "score": 0.682,
+    "candidates": [
+     [
+      "Alpaca",
+      0.682
+     ],
+     [
+      "LabradorRetriever",
+      0.564
+     ],
+     [
+      "Lynx",
+      0.562
+     ],
+     [
+      "Husky",
+      0.544
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Alpaca",
+    "score": 0.682,
+    "candidates": [
+     [
+      "Alpaca",
+      0.682
+     ],
+     [
+      "Cougar",
+      0.514
+     ],
+     [
+      "Panther",
+      0.514
+     ],
+     [
+      "Fox_Fennec",
+      0.505
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Alpaca",
+    "score": 0.682,
+    "candidates": [
+     [
+      "Alpaca",
+      0.682
+     ],
+     [
+      "Horse",
+      0.572
+     ],
+     [
+      "LabradorRetriever",
+      0.564
+     ],
+     [
+      "Lynx",
+      0.562
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Alpaca",
+    "score": 0.682,
+    "candidates": [
+     [
+      "Alpaca",
+      0.682
+     ],
+     [
+      "Horse",
+      0.572
+     ],
+     [
+      "Lynx",
+      0.562
+     ],
+     [
+      "Cat_Scimitar",
+      0.556
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Alpaca",
+    "score": 0.682,
+    "candidates": [
+     [
+      "Alpaca",
+      0.682
+     ],
+     [
+      "Cow",
+      0.596
+     ],
+     [
+      "Boomalope",
+      0.587
+     ],
+     [
+      "Warg",
+      0.554
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Alpaca",
+    "score": 0.682,
+    "candidates": [
+     [
+      "Alpaca",
+      0.682
+     ],
+     [
+      "Cow",
+      0.596
+     ],
+     [
+      "Boomalope",
+      0.587
+     ],
+     [
+      "Warg",
+      0.554
+     ]
+    ]
+   }
+  }
+ },
+ "Cat_Scimitar": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Lynx",
+    "score": 0.808,
+    "candidates": [
+     [
+      "Lynx",
+      0.808
+     ],
+     [
+      "LabradorRetriever",
+      0.805
+     ],
+     [
+      "Cougar",
+      0.769
+     ],
+     [
+      "Panther",
+      0.769
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.769,
+    "candidates": [
+     [
+      "Cougar",
+      0.769
+     ],
+     [
+      "Panther",
+      0.769
+     ],
+     [
+      "Alpaca",
+      0.698
+     ],
+     [
+      "Fox_Arctic",
+      0.685
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Warg",
+    "score": 0.844,
+    "candidates": [
+     [
+      "Warg",
+      0.844
+     ],
+     [
+      "Wolf_Timber",
+      0.818
+     ],
+     [
+      "Megasloth",
+      0.77
+     ],
+     [
+      "Capybara",
+      0.754
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Warg",
+    "score": 0.844,
+    "candidates": [
+     [
+      "Warg",
+      0.844
+     ],
+     [
+      "Wolf_Timber",
+      0.818
+     ],
+     [
+      "Megasloth",
+      0.77
+     ],
+     [
+      "Capybara",
+      0.754
+     ]
+    ]
+   }
+  }
+ },
+ "Cougar": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Power": {
+    "donor": "Wolf_Timber",
+    "score": 0.84,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.84
+     ],
+     [
+      "Husky",
+      0.779
+     ],
+     [
+      "Fox_Arctic",
+      0.772
+     ],
+     [
+      "Fox_Red",
+      0.761
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Wolf_Timber",
+    "score": 0.84,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.84
+     ],
+     [
+      "Husky",
+      0.779
+     ],
+     [
+      "Fox_Arctic",
+      0.772
+     ],
+     [
+      "Fox_Red",
+      0.761
+     ]
+    ]
+   }
+  }
+ },
+ "Cow": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Alpaca",
+    "score": 0.713,
+    "candidates": [
+     [
+      "Alpaca",
+      0.713
+     ],
+     [
+      "Lynx",
+      0.676
+     ],
+     [
+      "LabradorRetriever",
+      0.674
+     ],
+     [
+      "Husky",
+      0.66
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Alpaca",
+    "score": 0.713,
+    "candidates": [
+     [
+      "Alpaca",
+      0.713
+     ],
+     [
+      "Cougar",
+      0.65
+     ],
+     [
+      "Panther",
+      0.65
+     ],
+     [
+      "Fox_Arctic",
+      0.622
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Horse",
+    "score": 0.854,
+    "candidates": [
+     [
+      "Horse",
+      0.854
+     ],
+     [
+      "Bear_Grizzly",
+      0.742
+     ],
+     [
+      "Bear_Polar",
+      0.741
+     ],
+     [
+      "Mastodon",
+      0.731
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Horse",
+    "score": 0.854,
+    "candidates": [
+     [
+      "Horse",
+      0.854
+     ],
+     [
+      "Bear_Grizzly",
+      0.742
+     ],
+     [
+      "Bear_Polar",
+      0.741
+     ],
+     [
+      "Mastodon",
+      0.731
+     ]
+    ]
+   }
+  }
+ },
+ "Deer": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Alpaca",
+    "score": 0.776,
+    "candidates": [
+     [
+      "Alpaca",
+      0.776
+     ],
+     [
+      "Husky",
+      0.642
+     ],
+     [
+      "Lynx",
+      0.626
+     ],
+     [
+      "LabradorRetriever",
+      0.622
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Alpaca",
+    "score": 0.776,
+    "candidates": [
+     [
+      "Alpaca",
+      0.776
+     ],
+     [
+      "Fox_Fennec",
+      0.606
+     ],
+     [
+      "Cougar",
+      0.6
+     ],
+     [
+      "Panther",
+      0.6
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Alpaca",
+    "score": 0.776,
+    "candidates": [
+     [
+      "Alpaca",
+      0.776
+     ],
+     [
+      "Horse",
+      0.716
+     ],
+     [
+      "Husky",
+      0.642
+     ],
+     [
+      "Cat_Scimitar",
+      0.64
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Alpaca",
+    "score": 0.776,
+    "candidates": [
+     [
+      "Alpaca",
+      0.776
+     ],
+     [
+      "Horse",
+      0.716
+     ],
+     [
+      "Cat_Scimitar",
+      0.64
+     ],
+     [
+      "Wolf_Timber",
+      0.633
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Alpaca",
+    "score": 0.776,
+    "candidates": [
+     [
+      "Alpaca",
+      0.776
+     ],
+     [
+      "Boomalope",
+      0.705
+     ],
+     [
+      "Cow",
+      0.69
+     ],
+     [
+      "Husky",
+      0.642
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Alpaca",
+    "score": 0.776,
+    "candidates": [
+     [
+      "Alpaca",
+      0.776
+     ],
+     [
+      "Boomalope",
+      0.705
+     ],
+     [
+      "Cow",
+      0.69
+     ],
+     [
+      "Husky",
+      0.642
+     ]
+    ]
+   }
+  }
+ },
+ "Donkey": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Alpaca",
+    "score": 0.808,
+    "candidates": [
+     [
+      "Alpaca",
+      0.808
+     ],
+     [
+      "Husky",
+      0.725
+     ],
+     [
+      "Lynx",
+      0.703
+     ],
+     [
+      "Cougar",
+      0.702
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Alpaca",
+    "score": 0.808,
+    "candidates": [
+     [
+      "Alpaca",
+      0.808
+     ],
+     [
+      "Cougar",
+      0.702
+     ],
+     [
+      "Panther",
+      0.702
+     ],
+     [
+      "Fox_Arctic",
+      0.653
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Horse",
+    "score": 0.861,
+    "candidates": [
+     [
+      "Horse",
+      0.861
+     ],
+     [
+      "Alpaca",
+      0.808
+     ],
+     [
+      "Cat_Scimitar",
+      0.746
+     ],
+     [
+      "Husky",
+      0.725
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Horse",
+    "score": 0.861,
+    "candidates": [
+     [
+      "Horse",
+      0.861
+     ],
+     [
+      "Alpaca",
+      0.808
+     ],
+     [
+      "Cat_Scimitar",
+      0.746
+     ],
+     [
+      "Wolf_Timber",
+      0.711
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Alpaca",
+    "score": 0.808,
+    "candidates": [
+     [
+      "Alpaca",
+      0.808
+     ],
+     [
+      "Cow",
+      0.792
+     ],
+     [
+      "Boomalope",
+      0.739
+     ],
+     [
+      "Dromedary",
+      0.726
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Alpaca",
+    "score": 0.808,
+    "candidates": [
+     [
+      "Alpaca",
+      0.808
+     ],
+     [
+      "Cow",
+      0.792
+     ],
+     [
+      "Boomalope",
+      0.739
+     ],
+     [
+      "Dromedary",
+      0.726
+     ]
+    ]
+   }
+  }
+ },
+ "Dromedary": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Alpaca",
+    "score": 0.677,
+    "candidates": [
+     [
+      "Alpaca",
+      0.677
+     ],
+     [
+      "LabradorRetriever",
+      0.672
+     ],
+     [
+      "Husky",
+      0.65
+     ],
+     [
+      "Cougar",
+      0.643
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Alpaca",
+    "score": 0.677,
+    "candidates": [
+     [
+      "Alpaca",
+      0.677
+     ],
+     [
+      "Cougar",
+      0.643
+     ],
+     [
+      "Panther",
+      0.643
+     ],
+     [
+      "Fox_Arctic",
+      0.58
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Bear_Grizzly",
+    "score": 0.778,
+    "candidates": [
+     [
+      "Bear_Grizzly",
+      0.778
+     ],
+     [
+      "Horse",
+      0.778
+     ],
+     [
+      "Bear_Polar",
+      0.759
+     ],
+     [
+      "Cat_Scimitar",
+      0.741
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Bear_Grizzly",
+    "score": 0.778,
+    "candidates": [
+     [
+      "Bear_Grizzly",
+      0.778
+     ],
+     [
+      "Horse",
+      0.778
+     ],
+     [
+      "Bear_Polar",
+      0.759
+     ],
+     [
+      "Cat_Scimitar",
+      0.741
+     ]
+    ]
+   }
+  }
+ },
+ "Elephant": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "LabradorRetriever",
+    "score": 0.603,
+    "candidates": [
+     [
+      "LabradorRetriever",
+      0.603
+     ],
+     [
+      "Cougar",
+      0.559
+     ],
+     [
+      "Panther",
+      0.559
+     ],
+     [
+      "Lynx",
+      0.559
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.559,
+    "candidates": [
+     [
+      "Cougar",
+      0.559
+     ],
+     [
+      "Panther",
+      0.559
+     ],
+     [
+      "Alpaca",
+      0.5
+     ],
+     [
+      "Fox_Fennec",
+      0.472
+     ]
+    ]
+   }
+  }
+ },
+ "Elk": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Alpaca",
+    "score": 0.676,
+    "candidates": [
+     [
+      "Alpaca",
+      0.676
+     ],
+     [
+      "LabradorRetriever",
+      0.596
+     ],
+     [
+      "Husky",
+      0.587
+     ],
+     [
+      "Lynx",
+      0.579
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Alpaca",
+    "score": 0.676,
+    "candidates": [
+     [
+      "Alpaca",
+      0.676
+     ],
+     [
+      "Fox_Fennec",
+      0.558
+     ],
+     [
+      "Cougar",
+      0.547
+     ],
+     [
+      "Panther",
+      0.547
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Horse",
+    "score": 0.728,
+    "candidates": [
+     [
+      "Horse",
+      0.728
+     ],
+     [
+      "Bear_Grizzly",
+      0.692
+     ],
+     [
+      "Alpaca",
+      0.676
+     ],
+     [
+      "Megasloth",
+      0.671
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Horse",
+    "score": 0.728,
+    "candidates": [
+     [
+      "Horse",
+      0.728
+     ],
+     [
+      "Bear_Grizzly",
+      0.692
+     ],
+     [
+      "Alpaca",
+      0.676
+     ],
+     [
+      "Megasloth",
+      0.671
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Cow",
+    "score": 0.761,
+    "candidates": [
+     [
+      "Cow",
+      0.761
+     ],
+     [
+      "Dromedary",
+      0.716
+     ],
+     [
+      "Hippo",
+      0.711
+     ],
+     [
+      "Boomalope",
+      0.701
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Cow",
+    "score": 0.761,
+    "candidates": [
+     [
+      "Cow",
+      0.761
+     ],
+     [
+      "Dromedary",
+      0.716
+     ],
+     [
+      "Hippo",
+      0.711
+     ],
+     [
+      "Boomalope",
+      0.701
+     ]
+    ]
+   }
+  }
+ },
+ "Hippo": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Husky",
+    "score": 0.592,
+    "candidates": [
+     [
+      "Husky",
+      0.592
+     ],
+     [
+      "LabradorRetriever",
+      0.581
+     ],
+     [
+      "Alpaca",
+      0.578
+     ],
+     [
+      "Cougar",
+      0.565
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Alpaca",
+    "score": 0.578,
+    "candidates": [
+     [
+      "Alpaca",
+      0.578
+     ],
+     [
+      "Cougar",
+      0.565
+     ],
+     [
+      "Panther",
+      0.565
+     ],
+     [
+      "Fox_Red",
+      0.502
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Rhinoceros",
+    "score": 0.847,
+    "candidates": [
+     [
+      "Rhinoceros",
+      0.847
+     ],
+     [
+      "Bear_Grizzly",
+      0.813
+     ],
+     [
+      "Elephant",
+      0.788
+     ],
+     [
+      "Bear_Polar",
+      0.779
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Rhinoceros",
+    "score": 0.847,
+    "candidates": [
+     [
+      "Rhinoceros",
+      0.847
+     ],
+     [
+      "Bear_Grizzly",
+      0.813
+     ],
+     [
+      "Elephant",
+      0.788
+     ],
+     [
+      "Bear_Polar",
+      0.779
+     ]
+    ]
+   }
+  }
+ },
+ "Horse": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Alpaca",
+    "score": 0.786,
+    "candidates": [
+     [
+      "Alpaca",
+      0.786
+     ],
+     [
+      "Husky",
+      0.73
+     ],
+     [
+      "Cougar",
+      0.7
+     ],
+     [
+      "Panther",
+      0.7
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Alpaca",
+    "score": 0.786,
+    "candidates": [
+     [
+      "Alpaca",
+      0.786
+     ],
+     [
+      "Cougar",
+      0.7
+     ],
+     [
+      "Panther",
+      0.7
+     ],
+     [
+      "Fox_Arctic",
+      0.658
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Cow",
+    "score": 0.854,
+    "candidates": [
+     [
+      "Cow",
+      0.854
+     ],
+     [
+      "Alpaca",
+      0.786
+     ],
+     [
+      "Dromedary",
+      0.778
+     ],
+     [
+      "Boomalope",
+      0.775
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Cow",
+    "score": 0.854,
+    "candidates": [
+     [
+      "Cow",
+      0.854
+     ],
+     [
+      "Alpaca",
+      0.786
+     ],
+     [
+      "Dromedary",
+      0.778
+     ],
+     [
+      "Boomalope",
+      0.775
+     ]
+    ]
+   }
+  }
+ },
+ "Husky": {
+  "group": "quadruped",
+  "slots": {
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.779,
+    "candidates": [
+     [
+      "Cougar",
+      0.779
+     ],
+     [
+      "Panther",
+      0.779
+     ],
+     [
+      "Fox_Red",
+      0.764
+     ],
+     [
+      "Fox_Arctic",
+      0.763
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Wolf_Timber",
+    "score": 0.851,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.851
+     ],
+     [
+      "Wolf_Arctic",
+      0.847
+     ],
+     [
+      "Lynx",
+      0.815
+     ],
+     [
+      "Cougar",
+      0.779
+     ]
+    ]
+   }
+  }
+ },
+ "Ibex": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Alpaca",
+    "score": 0.795,
+    "candidates": [
+     [
+      "Alpaca",
+      0.795
+     ],
+     [
+      "Husky",
+      0.695
+     ],
+     [
+      "Lynx",
+      0.691
+     ],
+     [
+      "LabradorRetriever",
+      0.685
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Alpaca",
+    "score": 0.795,
+    "candidates": [
+     [
+      "Alpaca",
+      0.795
+     ],
+     [
+      "Cougar",
+      0.65
+     ],
+     [
+      "Panther",
+      0.65
+     ],
+     [
+      "Fox_Fennec",
+      0.615
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Alpaca",
+    "score": 0.795,
+    "candidates": [
+     [
+      "Alpaca",
+      0.795
+     ],
+     [
+      "Horse",
+      0.711
+     ],
+     [
+      "Husky",
+      0.695
+     ],
+     [
+      "Lynx",
+      0.691
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Alpaca",
+    "score": 0.795,
+    "candidates": [
+     [
+      "Alpaca",
+      0.795
+     ],
+     [
+      "Horse",
+      0.711
+     ],
+     [
+      "Lynx",
+      0.691
+     ],
+     [
+      "Wolf_Arctic",
+      0.686
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Alpaca",
+    "score": 0.795,
+    "candidates": [
+     [
+      "Alpaca",
+      0.795
+     ],
+     [
+      "Husky",
+      0.695
+     ],
+     [
+      "Boomalope",
+      0.692
+     ],
+     [
+      "Cow",
+      0.69
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Alpaca",
+    "score": 0.795,
+    "candidates": [
+     [
+      "Alpaca",
+      0.795
+     ],
+     [
+      "Husky",
+      0.695
+     ],
+     [
+      "Boomalope",
+      0.692
+     ],
+     [
+      "Cow",
+      0.69
+     ]
+    ]
+   }
+  }
+ },
+ "Mastodon": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Husky",
+    "score": 0.583,
+    "candidates": [
+     [
+      "Husky",
+      0.583
+     ],
+     [
+      "LabradorRetriever",
+      0.577
+     ],
+     [
+      "Cougar",
+      0.575
+     ],
+     [
+      "Panther",
+      0.575
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.575,
+    "candidates": [
+     [
+      "Cougar",
+      0.575
+     ],
+     [
+      "Panther",
+      0.575
+     ],
+     [
+      "Alpaca",
+      0.547
+     ],
+     [
+      "Fox_Arctic",
+      0.502
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Elephant",
+    "score": 0.817,
+    "candidates": [
+     [
+      "Elephant",
+      0.817
+     ],
+     [
+      "Bear_Polar",
+      0.793
+     ],
+     [
+      "Megasloth",
+      0.78
+     ],
+     [
+      "Rhinoceros",
+      0.777
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Elephant",
+    "score": 0.817,
+    "candidates": [
+     [
+      "Elephant",
+      0.817
+     ],
+     [
+      "Bear_Polar",
+      0.793
+     ],
+     [
+      "Megasloth",
+      0.78
+     ],
+     [
+      "Rhinoceros",
+      0.777
+     ]
+    ]
+   }
+  }
+ },
+ "Megasloth": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Cougar",
+    "score": 0.696,
+    "candidates": [
+     [
+      "Cougar",
+      0.696
+     ],
+     [
+      "Panther",
+      0.696
+     ],
+     [
+      "LabradorRetriever",
+      0.662
+     ],
+     [
+      "Lynx",
+      0.654
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.696,
+    "candidates": [
+     [
+      "Cougar",
+      0.696
+     ],
+     [
+      "Panther",
+      0.696
+     ],
+     [
+      "Fox_Arctic",
+      0.597
+     ],
+     [
+      "Fox_Red",
+      0.591
+     ]
+    ]
+   }
+  }
+ },
+ "Moose": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Alpaca",
+    "score": 0.5,
+    "candidates": [
+     [
+      "Alpaca",
+      0.5
+     ],
+     [
+      "LabradorRetriever",
+      0.493
+     ],
+     [
+      "Lynx",
+      0.489
+     ],
+     [
+      "Cougar",
+      0.47
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Alpaca",
+    "score": 0.5,
+    "candidates": [
+     [
+      "Alpaca",
+      0.5
+     ],
+     [
+      "Cougar",
+      0.47
+     ],
+     [
+      "Panther",
+      0.47
+     ],
+     [
+      "Fox_Fennec",
+      0.435
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Elephant",
+    "score": 0.662,
+    "candidates": [
+     [
+      "Elephant",
+      0.662
+     ],
+     [
+      "Rhinoceros",
+      0.657
+     ],
+     [
+      "Bear_Grizzly",
+      0.639
+     ],
+     [
+      "Megasloth",
+      0.626
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Elephant",
+    "score": 0.662,
+    "candidates": [
+     [
+      "Elephant",
+      0.662
+     ],
+     [
+      "Rhinoceros",
+      0.657
+     ],
+     [
+      "Bear_Grizzly",
+      0.639
+     ],
+     [
+      "Megasloth",
+      0.626
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Hippo",
+    "score": 0.73,
+    "candidates": [
+     [
+      "Hippo",
+      0.73
+     ],
+     [
+      "Cow",
+      0.68
+     ],
+     [
+      "Elephant",
+      0.662
+     ],
+     [
+      "Rhinoceros",
+      0.657
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Hippo",
+    "score": 0.73,
+    "candidates": [
+     [
+      "Hippo",
+      0.73
+     ],
+     [
+      "Cow",
+      0.68
+     ],
+     [
+      "Elephant",
+      0.662
+     ],
+     [
+      "Rhinoceros",
+      0.657
+     ]
+    ]
+   }
+  }
+ },
+ "Muffalo": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Alpaca",
+    "score": 0.655,
+    "candidates": [
+     [
+      "Alpaca",
+      0.655
+     ],
+     [
+      "Husky",
+      0.601
+     ],
+     [
+      "Lynx",
+      0.577
+     ],
+     [
+      "LabradorRetriever",
+      0.572
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Alpaca",
+    "score": 0.655,
+    "candidates": [
+     [
+      "Alpaca",
+      0.655
+     ],
+     [
+      "Cougar",
+      0.562
+     ],
+     [
+      "Panther",
+      0.562
+     ],
+     [
+      "Fox_Arctic",
+      0.514
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Rhinoceros",
+    "score": 0.854,
+    "candidates": [
+     [
+      "Rhinoceros",
+      0.854
+     ],
+     [
+      "Bear_Grizzly",
+      0.799
+     ],
+     [
+      "Horse",
+      0.762
+     ],
+     [
+      "Bear_Polar",
+      0.756
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Rhinoceros",
+    "score": 0.854,
+    "candidates": [
+     [
+      "Rhinoceros",
+      0.854
+     ],
+     [
+      "Bear_Grizzly",
+      0.799
+     ],
+     [
+      "Horse",
+      0.762
+     ],
+     [
+      "Bear_Polar",
+      0.756
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Rhinoceros",
+    "score": 0.854,
+    "candidates": [
+     [
+      "Rhinoceros",
+      0.854
+     ],
+     [
+      "Hippo",
+      0.838
+     ],
+     [
+      "Bear_Grizzly",
+      0.799
+     ],
+     [
+      "Bear_Polar",
+      0.756
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Rhinoceros",
+    "score": 0.854,
+    "candidates": [
+     [
+      "Rhinoceros",
+      0.854
+     ],
+     [
+      "Hippo",
+      0.838
+     ],
+     [
+      "Bear_Grizzly",
+      0.799
+     ],
+     [
+      "Bear_Polar",
+      0.756
+     ]
+    ]
+   }
+  }
+ },
+ "Muskox": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Alpaca",
+    "score": 0.65,
+    "candidates": [
+     [
+      "Alpaca",
+      0.65
+     ],
+     [
+      "Husky",
+      0.624
+     ],
+     [
+      "LabradorRetriever",
+      0.599
+     ],
+     [
+      "Cougar",
+      0.593
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Alpaca",
+    "score": 0.65,
+    "candidates": [
+     [
+      "Alpaca",
+      0.65
+     ],
+     [
+      "Cougar",
+      0.593
+     ],
+     [
+      "Panther",
+      0.593
+     ],
+     [
+      "Fox_Arctic",
+      0.527
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Bear_Grizzly",
+    "score": 0.857,
+    "candidates": [
+     [
+      "Bear_Grizzly",
+      0.857
+     ],
+     [
+      "Bear_Polar",
+      0.827
+     ],
+     [
+      "Rhinoceros",
+      0.818
+     ],
+     [
+      "Mastodon",
+      0.794
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Bear_Grizzly",
+    "score": 0.857,
+    "candidates": [
+     [
+      "Bear_Grizzly",
+      0.857
+     ],
+     [
+      "Bear_Polar",
+      0.827
+     ],
+     [
+      "Rhinoceros",
+      0.818
+     ],
+     [
+      "Mastodon",
+      0.794
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Hippo",
+    "score": 0.884,
+    "candidates": [
+     [
+      "Hippo",
+      0.884
+     ],
+     [
+      "Bear_Grizzly",
+      0.857
+     ],
+     [
+      "Bear_Polar",
+      0.827
+     ],
+     [
+      "Rhinoceros",
+      0.818
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Hippo",
+    "score": 0.884,
+    "candidates": [
+     [
+      "Hippo",
+      0.884
+     ],
+     [
+      "Bear_Grizzly",
+      0.857
+     ],
+     [
+      "Bear_Polar",
+      0.827
+     ],
+     [
+      "Rhinoceros",
+      0.818
+     ]
+    ]
+   }
+  }
+ },
+ "Panda": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Husky",
+    "score": 0.677,
+    "candidates": [
+     [
+      "Husky",
+      0.677
+     ],
+     [
+      "Cougar",
+      0.653
+     ],
+     [
+      "Panther",
+      0.653
+     ],
+     [
+      "LabradorRetriever",
+      0.646
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.653,
+    "candidates": [
+     [
+      "Cougar",
+      0.653
+     ],
+     [
+      "Panther",
+      0.653
+     ],
+     [
+      "Alpaca",
+      0.635
+     ],
+     [
+      "Fox_Arctic",
+      0.58
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Bear_Polar",
+    "score": 0.93,
+    "candidates": [
+     [
+      "Bear_Polar",
+      0.93
+     ],
+     [
+      "Bear_Grizzly",
+      0.904
+     ],
+     [
+      "Rhinoceros",
+      0.797
+     ],
+     [
+      "WildBoar",
+      0.794
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Bear_Polar",
+    "score": 0.93,
+    "candidates": [
+     [
+      "Bear_Polar",
+      0.93
+     ],
+     [
+      "Bear_Grizzly",
+      0.904
+     ],
+     [
+      "Rhinoceros",
+      0.797
+     ],
+     [
+      "WildBoar",
+      0.794
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Bear_Polar",
+    "score": 0.93,
+    "candidates": [
+     [
+      "Bear_Polar",
+      0.93
+     ],
+     [
+      "Bear_Grizzly",
+      0.904
+     ],
+     [
+      "Capybara",
+      0.865
+     ],
+     [
+      "Rhinoceros",
+      0.797
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Bear_Polar",
+    "score": 0.93,
+    "candidates": [
+     [
+      "Bear_Polar",
+      0.93
+     ],
+     [
+      "Bear_Grizzly",
+      0.904
+     ],
+     [
+      "Capybara",
+      0.865
+     ],
+     [
+      "Rhinoceros",
+      0.797
+     ]
+    ]
+   }
+  }
+ },
+ "Panther": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Power": {
+    "donor": "Wolf_Timber",
+    "score": 0.84,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.84
+     ],
+     [
+      "Husky",
+      0.779
+     ],
+     [
+      "Fox_Arctic",
+      0.772
+     ],
+     [
+      "Fox_Red",
+      0.761
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Wolf_Timber",
+    "score": 0.84,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.84
+     ],
+     [
+      "Husky",
+      0.779
+     ],
+     [
+      "Fox_Arctic",
+      0.772
+     ],
+     [
+      "Fox_Red",
+      0.761
+     ]
+    ]
+   }
+  }
+ },
+ "Pig": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "LabradorRetriever",
+    "score": 0.693,
+    "candidates": [
+     [
+      "LabradorRetriever",
+      0.693
+     ],
+     [
+      "Alpaca",
+      0.686
+     ],
+     [
+      "Cougar",
+      0.677
+     ],
+     [
+      "Panther",
+      0.677
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Alpaca",
+    "score": 0.686,
+    "candidates": [
+     [
+      "Alpaca",
+      0.686
+     ],
+     [
+      "Cougar",
+      0.677
+     ],
+     [
+      "Panther",
+      0.677
+     ],
+     [
+      "Fox_Arctic",
+      0.606
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Bear_Polar",
+    "score": 0.808,
+    "candidates": [
+     [
+      "Bear_Polar",
+      0.808
+     ],
+     [
+      "Bear_Grizzly",
+      0.806
+     ],
+     [
+      "WildBoar",
+      0.803
+     ],
+     [
+      "Mastodon",
+      0.802
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Bear_Polar",
+    "score": 0.808,
+    "candidates": [
+     [
+      "Bear_Polar",
+      0.808
+     ],
+     [
+      "Bear_Grizzly",
+      0.806
+     ],
+     [
+      "WildBoar",
+      0.803
+     ],
+     [
+      "Mastodon",
+      0.802
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Cow",
+    "score": 0.867,
+    "candidates": [
+     [
+      "Cow",
+      0.867
+     ],
+     [
+      "Hippo",
+      0.839
+     ],
+     [
+      "Bear_Polar",
+      0.808
+     ],
+     [
+      "Bear_Grizzly",
+      0.806
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Cow",
+    "score": 0.867,
+    "candidates": [
+     [
+      "Cow",
+      0.867
+     ],
+     [
+      "Hippo",
+      0.839
+     ],
+     [
+      "Bear_Polar",
+      0.808
+     ],
+     [
+      "Bear_Grizzly",
+      0.806
+     ]
+    ]
+   }
+  }
+ },
+ "RG_Hemolope": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Alpaca",
+    "score": 0.701,
+    "candidates": [
+     [
+      "Alpaca",
+      0.701
+     ],
+     [
+      "Husky",
+      0.653
+     ],
+     [
+      "LabradorRetriever",
+      0.648
+     ],
+     [
+      "Cougar",
+      0.633
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Alpaca",
+    "score": 0.701,
+    "candidates": [
+     [
+      "Alpaca",
+      0.701
+     ],
+     [
+      "Cougar",
+      0.633
+     ],
+     [
+      "Panther",
+      0.633
+     ],
+     [
+      "Fox_Arctic",
+      0.578
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Horse",
+    "score": 0.776,
+    "candidates": [
+     [
+      "Horse",
+      0.776
+     ],
+     [
+      "Bear_Grizzly",
+      0.72
+     ],
+     [
+      "Bear_Polar",
+      0.708
+     ],
+     [
+      "Alpaca",
+      0.701
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Horse",
+    "score": 0.776,
+    "candidates": [
+     [
+      "Horse",
+      0.776
+     ],
+     [
+      "Bear_Grizzly",
+      0.72
+     ],
+     [
+      "Bear_Polar",
+      0.708
+     ],
+     [
+      "Alpaca",
+      0.701
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Boomalope",
+    "score": 1.044,
+    "candidates": [
+     [
+      "Boomalope",
+      1.044
+     ],
+     [
+      "Dromedary",
+      0.8
+     ],
+     [
+      "Cow",
+      0.798
+     ],
+     [
+      "Bear_Grizzly",
+      0.72
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Boomalope",
+    "score": 1.044,
+    "candidates": [
+     [
+      "Boomalope",
+      1.044
+     ],
+     [
+      "Dromedary",
+      0.8
+     ],
+     [
+      "Cow",
+      0.798
+     ],
+     [
+      "Bear_Grizzly",
+      0.72
+     ]
+    ]
+   }
+  }
+ },
+ "RG_Neutrolope": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Alpaca",
+    "score": 0.701,
+    "candidates": [
+     [
+      "Alpaca",
+      0.701
+     ],
+     [
+      "Husky",
+      0.653
+     ],
+     [
+      "LabradorRetriever",
+      0.648
+     ],
+     [
+      "Cougar",
+      0.633
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Alpaca",
+    "score": 0.701,
+    "candidates": [
+     [
+      "Alpaca",
+      0.701
+     ],
+     [
+      "Cougar",
+      0.633
+     ],
+     [
+      "Panther",
+      0.633
+     ],
+     [
+      "Fox_Arctic",
+      0.578
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Horse",
+    "score": 0.776,
+    "candidates": [
+     [
+      "Horse",
+      0.776
+     ],
+     [
+      "Bear_Grizzly",
+      0.72
+     ],
+     [
+      "Bear_Polar",
+      0.708
+     ],
+     [
+      "Alpaca",
+      0.701
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Horse",
+    "score": 0.776,
+    "candidates": [
+     [
+      "Horse",
+      0.776
+     ],
+     [
+      "Bear_Grizzly",
+      0.72
+     ],
+     [
+      "Bear_Polar",
+      0.708
+     ],
+     [
+      "Alpaca",
+      0.701
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Boomalope",
+    "score": 1.044,
+    "candidates": [
+     [
+      "Boomalope",
+      1.044
+     ],
+     [
+      "Dromedary",
+      0.8
+     ],
+     [
+      "Cow",
+      0.798
+     ],
+     [
+      "Bear_Grizzly",
+      0.72
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Boomalope",
+    "score": 1.044,
+    "candidates": [
+     [
+      "Boomalope",
+      1.044
+     ],
+     [
+      "Dromedary",
+      0.8
+     ],
+     [
+      "Cow",
+      0.798
+     ],
+     [
+      "Bear_Grizzly",
+      0.72
+     ]
+    ]
+   }
+  }
+ },
+ "RG_Synthetion": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Alpaca",
+    "score": 0.836,
+    "candidates": [
+     [
+      "Alpaca",
+      0.836
+     ],
+     [
+      "Husky",
+      0.795
+     ],
+     [
+      "LabradorRetriever",
+      0.735
+     ],
+     [
+      "Cougar",
+      0.728
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Alpaca",
+    "score": 0.836,
+    "candidates": [
+     [
+      "Alpaca",
+      0.836
+     ],
+     [
+      "Cougar",
+      0.728
+     ],
+     [
+      "Panther",
+      0.728
+     ],
+     [
+      "Fox_Red",
+      0.689
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Horse",
+    "score": 0.867,
+    "candidates": [
+     [
+      "Horse",
+      0.867
+     ],
+     [
+      "Alpaca",
+      0.836
+     ],
+     [
+      "Husky",
+      0.795
+     ],
+     [
+      "Wolf_Timber",
+      0.751
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Horse",
+    "score": 0.867,
+    "candidates": [
+     [
+      "Horse",
+      0.867
+     ],
+     [
+      "Alpaca",
+      0.836
+     ],
+     [
+      "Wolf_Timber",
+      0.751
+     ],
+     [
+      "Wolf_Arctic",
+      0.748
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Alpaca",
+    "score": 0.836,
+    "candidates": [
+     [
+      "Alpaca",
+      0.836
+     ],
+     [
+      "Husky",
+      0.795
+     ],
+     [
+      "Cow",
+      0.766
+     ],
+     [
+      "Wolf_Timber",
+      0.751
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Alpaca",
+    "score": 0.836,
+    "candidates": [
+     [
+      "Alpaca",
+      0.836
+     ],
+     [
+      "Husky",
+      0.795
+     ],
+     [
+      "Cow",
+      0.766
+     ],
+     [
+      "Wolf_Timber",
+      0.751
+     ]
+    ]
+   }
+  }
+ },
+ "RK_KingHamster": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Alpaca",
+    "score": 0.653,
+    "candidates": [
+     [
+      "Alpaca",
+      0.653
+     ],
+     [
+      "Lynx",
+      0.63
+     ],
+     [
+      "Cougar",
+      0.62
+     ],
+     [
+      "Panther",
+      0.62
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Alpaca",
+    "score": 0.653,
+    "candidates": [
+     [
+      "Alpaca",
+      0.653
+     ],
+     [
+      "Cougar",
+      0.62
+     ],
+     [
+      "Panther",
+      0.62
+     ],
+     [
+      "Fox_Red",
+      0.577
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Rhinoceros",
+    "score": 0.824,
+    "candidates": [
+     [
+      "Rhinoceros",
+      0.824
+     ],
+     [
+      "WildBoar",
+      0.819
+     ],
+     [
+      "Bear_Grizzly",
+      0.818
+     ],
+     [
+      "Bear_Polar",
+      0.809
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Rhinoceros",
+    "score": 0.824,
+    "candidates": [
+     [
+      "Rhinoceros",
+      0.824
+     ],
+     [
+      "WildBoar",
+      0.819
+     ],
+     [
+      "Bear_Grizzly",
+      0.818
+     ],
+     [
+      "Bear_Polar",
+      0.809
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Hippo",
+    "score": 0.895,
+    "candidates": [
+     [
+      "Hippo",
+      0.895
+     ],
+     [
+      "Rhinoceros",
+      0.824
+     ],
+     [
+      "Bear_Grizzly",
+      0.818
+     ],
+     [
+      "Bear_Polar",
+      0.809
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Hippo",
+    "score": 0.895,
+    "candidates": [
+     [
+      "Hippo",
+      0.895
+     ],
+     [
+      "Rhinoceros",
+      0.824
+     ],
+     [
+      "Bear_Grizzly",
+      0.818
+     ],
+     [
+      "Bear_Polar",
+      0.809
+     ]
+    ]
+   }
+  }
+ },
+ "Rhinoceros": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Husky",
+    "score": 0.598,
+    "candidates": [
+     [
+      "Husky",
+      0.598
+     ],
+     [
+      "Cougar",
+      0.589
+     ],
+     [
+      "Panther",
+      0.589
+     ],
+     [
+      "Lynx",
+      0.588
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.589,
+    "candidates": [
+     [
+      "Cougar",
+      0.589
+     ],
+     [
+      "Panther",
+      0.589
+     ],
+     [
+      "Alpaca",
+      0.561
+     ],
+     [
+      "Fox_Arctic",
+      0.519
+     ]
+    ]
+   }
+  }
+ },
+ "Thrumbo": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Alpaca",
+    "score": 0.666,
+    "candidates": [
+     [
+      "Alpaca",
+      0.666
+     ],
+     [
+      "Husky",
+      0.584
+     ],
+     [
+      "Lynx",
+      0.569
+     ],
+     [
+      "LabradorRetriever",
+      0.548
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Alpaca",
+    "score": 0.666,
+    "candidates": [
+     [
+      "Alpaca",
+      0.666
+     ],
+     [
+      "Cougar",
+      0.521
+     ],
+     [
+      "Panther",
+      0.521
+     ],
+     [
+      "Fox_Fennec",
+      0.508
+     ]
+    ]
+   }
+  }
+ },
+ "Tiger": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Cougar",
+    "score": 0.906,
+    "candidates": [
+     [
+      "Cougar",
+      0.906
+     ],
+     [
+      "Panther",
+      0.906
+     ],
+     [
+      "Husky",
+      0.78
+     ],
+     [
+      "LabradorRetriever",
+      0.774
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.906,
+    "candidates": [
+     [
+      "Cougar",
+      0.906
+     ],
+     [
+      "Panther",
+      0.906
+     ],
+     [
+      "Fox_Arctic",
+      0.771
+     ],
+     [
+      "Fox_Red",
+      0.758
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Cougar",
+    "score": 0.906,
+    "candidates": [
+     [
+      "Cougar",
+      0.906
+     ],
+     [
+      "Panther",
+      0.906
+     ],
+     [
+      "Wolf_Timber",
+      0.834
+     ],
+     [
+      "Cat_Scimitar",
+      0.832
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Cougar",
+    "score": 0.906,
+    "candidates": [
+     [
+      "Cougar",
+      0.906
+     ],
+     [
+      "Panther",
+      0.906
+     ],
+     [
+      "Wolf_Timber",
+      0.834
+     ],
+     [
+      "Cat_Scimitar",
+      0.832
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Wolf_Timber",
+    "score": 0.834,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.834
+     ],
+     [
+      "Husky",
+      0.78
+     ],
+     [
+      "Fox_Arctic",
+      0.771
+     ],
+     [
+      "Warg",
+      0.766
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Wolf_Timber",
+    "score": 0.834,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.834
+     ],
+     [
+      "Husky",
+      0.78
+     ],
+     [
+      "Fox_Arctic",
+      0.771
+     ],
+     [
+      "Warg",
+      0.766
+     ]
+    ]
+   }
+  }
+ },
+ "Toxalope": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "LabradorRetriever",
+    "score": 0.722,
+    "candidates": [
+     [
+      "LabradorRetriever",
+      0.722
+     ],
+     [
+      "Husky",
+      0.698
+     ],
+     [
+      "Cougar",
+      0.679
+     ],
+     [
+      "Panther",
+      0.679
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.679,
+    "candidates": [
+     [
+      "Cougar",
+      0.679
+     ],
+     [
+      "Panther",
+      0.679
+     ],
+     [
+      "Alpaca",
+      0.667
+     ],
+     [
+      "Fox_Arctic",
+      0.598
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Bear_Grizzly",
+    "score": 0.786,
+    "candidates": [
+     [
+      "Bear_Grizzly",
+      0.786
+     ],
+     [
+      "Cat_Scimitar",
+      0.782
+     ],
+     [
+      "Bear_Polar",
+      0.772
+     ],
+     [
+      "WildBoar",
+      0.737
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Bear_Grizzly",
+    "score": 0.786,
+    "candidates": [
+     [
+      "Bear_Grizzly",
+      0.786
+     ],
+     [
+      "Cat_Scimitar",
+      0.782
+     ],
+     [
+      "Bear_Polar",
+      0.772
+     ],
+     [
+      "WildBoar",
+      0.737
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Boomalope",
+    "score": 0.83,
+    "candidates": [
+     [
+      "Boomalope",
+      0.83
+     ],
+     [
+      "Dromedary",
+      0.809
+     ],
+     [
+      "Capybara",
+      0.804
+     ],
+     [
+      "Bear_Grizzly",
+      0.786
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Boomalope",
+    "score": 0.83,
+    "candidates": [
+     [
+      "Boomalope",
+      0.83
+     ],
+     [
+      "Dromedary",
+      0.809
+     ],
+     [
+      "Capybara",
+      0.804
+     ],
+     [
+      "Bear_Grizzly",
+      0.786
+     ]
+    ]
+   }
+  }
+ },
+ "VAEWaste_Toxbear": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Husky",
+    "score": 0.62,
+    "candidates": [
+     [
+      "Husky",
+      0.62
+     ],
+     [
+      "Cougar",
+      0.596
+     ],
+     [
+      "Panther",
+      0.596
+     ],
+     [
+      "Lynx",
+      0.591
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.596,
+    "candidates": [
+     [
+      "Cougar",
+      0.596
+     ],
+     [
+      "Panther",
+      0.596
+     ],
+     [
+      "Alpaca",
+      0.585
+     ],
+     [
+      "Fox_Arctic",
+      0.518
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Bear_Grizzly",
+    "score": 0.896,
+    "candidates": [
+     [
+      "Bear_Grizzly",
+      0.896
+     ],
+     [
+      "Bear_Polar",
+      0.854
+     ],
+     [
+      "Rhinoceros",
+      0.823
+     ],
+     [
+      "Mastodon",
+      0.82
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Bear_Grizzly",
+    "score": 0.896,
+    "candidates": [
+     [
+      "Bear_Grizzly",
+      0.896
+     ],
+     [
+      "Bear_Polar",
+      0.854
+     ],
+     [
+      "Rhinoceros",
+      0.823
+     ],
+     [
+      "Mastodon",
+      0.82
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Bear_Grizzly",
+    "score": 0.896,
+    "candidates": [
+     [
+      "Bear_Grizzly",
+      0.896
+     ],
+     [
+      "Bear_Polar",
+      0.854
+     ],
+     [
+      "Rhinoceros",
+      0.823
+     ],
+     [
+      "Megasloth",
+      0.808
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Bear_Grizzly",
+    "score": 0.896,
+    "candidates": [
+     [
+      "Bear_Grizzly",
+      0.896
+     ],
+     [
+      "Bear_Polar",
+      0.854
+     ],
+     [
+      "Rhinoceros",
+      0.823
+     ],
+     [
+      "Megasloth",
+      0.808
+     ]
+    ]
+   }
+  }
+ },
+ "VAEWaste_Toxlion": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "LabradorRetriever",
+    "score": 0.794,
+    "candidates": [
+     [
+      "LabradorRetriever",
+      0.794
+     ],
+     [
+      "Lynx",
+      0.79
+     ],
+     [
+      "Cougar",
+      0.778
+     ],
+     [
+      "Panther",
+      0.778
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.778,
+    "candidates": [
+     [
+      "Cougar",
+      0.778
+     ],
+     [
+      "Panther",
+      0.778
+     ],
+     [
+      "Alpaca",
+      0.702
+     ],
+     [
+      "Fox_Fennec",
+      0.695
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Cat_Scimitar",
+    "score": 0.849,
+    "candidates": [
+     [
+      "Cat_Scimitar",
+      0.849
+     ],
+     [
+      "Wolf_Timber",
+      0.813
+     ],
+     [
+      "Wolf_Arctic",
+      0.808
+     ],
+     [
+      "LabradorRetriever",
+      0.794
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Cat_Scimitar",
+    "score": 0.849,
+    "candidates": [
+     [
+      "Cat_Scimitar",
+      0.849
+     ],
+     [
+      "Wolf_Timber",
+      0.813
+     ],
+     [
+      "Wolf_Arctic",
+      0.808
+     ],
+     [
+      "Megasloth",
+      0.792
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Wolf_Timber",
+    "score": 0.813,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.813
+     ],
+     [
+      "Megasloth",
+      0.792
+     ],
+     [
+      "Warg",
+      0.784
+     ],
+     [
+      "Husky",
+      0.767
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Wolf_Timber",
+    "score": 0.813,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      0.813
+     ],
+     [
+      "Megasloth",
+      0.792
+     ],
+     [
+      "Warg",
+      0.784
+     ],
+     [
+      "Husky",
+      0.767
+     ]
+    ]
+   }
+  }
+ },
+ "VAEWaste_Wasteboar": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Husky",
+    "score": 0.677,
+    "candidates": [
+     [
+      "Husky",
+      0.677
+     ],
+     [
+      "LabradorRetriever",
+      0.672
+     ],
+     [
+      "Lynx",
+      0.667
+     ],
+     [
+      "Cougar",
+      0.656
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.656,
+    "candidates": [
+     [
+      "Cougar",
+      0.656
+     ],
+     [
+      "Panther",
+      0.656
+     ],
+     [
+      "Alpaca",
+      0.634
+     ],
+     [
+      "Fox_Red",
+      0.595
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "WildBoar",
+    "score": 0.842,
+    "candidates": [
+     [
+      "WildBoar",
+      0.842
+     ],
+     [
+      "Bear_Grizzly",
+      0.803
+     ],
+     [
+      "Bear_Polar",
+      0.788
+     ],
+     [
+      "Mastodon",
+      0.775
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "WildBoar",
+    "score": 0.842,
+    "candidates": [
+     [
+      "WildBoar",
+      0.842
+     ],
+     [
+      "Bear_Grizzly",
+      0.803
+     ],
+     [
+      "Bear_Polar",
+      0.788
+     ],
+     [
+      "Mastodon",
+      0.775
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Hippo",
+    "score": 0.813,
+    "candidates": [
+     [
+      "Hippo",
+      0.813
+     ],
+     [
+      "Bear_Grizzly",
+      0.803
+     ],
+     [
+      "Capybara",
+      0.796
+     ],
+     [
+      "Bear_Polar",
+      0.788
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Hippo",
+    "score": 0.813,
+    "candidates": [
+     [
+      "Hippo",
+      0.813
+     ],
+     [
+      "Bear_Grizzly",
+      0.803
+     ],
+     [
+      "Capybara",
+      0.796
+     ],
+     [
+      "Bear_Polar",
+      0.788
+     ]
+    ]
+   }
+  }
+ },
+ "VAEWaste_Wastedeer": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Alpaca",
+    "score": 0.661,
+    "candidates": [
+     [
+      "Alpaca",
+      0.661
+     ],
+     [
+      "Husky",
+      0.651
+     ],
+     [
+      "LabradorRetriever",
+      0.633
+     ],
+     [
+      "Lynx",
+      0.632
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Alpaca",
+    "score": 0.661,
+    "candidates": [
+     [
+      "Alpaca",
+      0.661
+     ],
+     [
+      "Cougar",
+      0.597
+     ],
+     [
+      "Panther",
+      0.597
+     ],
+     [
+      "Fox_Fennec",
+      0.566
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Cat_Scimitar",
+    "score": 0.699,
+    "candidates": [
+     [
+      "Cat_Scimitar",
+      0.699
+     ],
+     [
+      "Alpaca",
+      0.661
+     ],
+     [
+      "Horse",
+      0.66
+     ],
+     [
+      "Bear_Grizzly",
+      0.655
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Cat_Scimitar",
+    "score": 0.699,
+    "candidates": [
+     [
+      "Cat_Scimitar",
+      0.699
+     ],
+     [
+      "Alpaca",
+      0.661
+     ],
+     [
+      "Horse",
+      0.66
+     ],
+     [
+      "Bear_Grizzly",
+      0.655
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Boomalope",
+    "score": 0.696,
+    "candidates": [
+     [
+      "Boomalope",
+      0.696
+     ],
+     [
+      "Cow",
+      0.683
+     ],
+     [
+      "Dromedary",
+      0.681
+     ],
+     [
+      "Alpaca",
+      0.661
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Boomalope",
+    "score": 0.696,
+    "candidates": [
+     [
+      "Boomalope",
+      0.696
+     ],
+     [
+      "Cow",
+      0.683
+     ],
+     [
+      "Dromedary",
+      0.681
+     ],
+     [
+      "Alpaca",
+      0.661
+     ]
+    ]
+   }
+  }
+ },
+ "VAEWaste_Wasteffalo": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "LabradorRetriever",
+    "score": 0.636,
+    "candidates": [
+     [
+      "LabradorRetriever",
+      0.636
+     ],
+     [
+      "Lynx",
+      0.625
+     ],
+     [
+      "Husky",
+      0.613
+     ],
+     [
+      "Cougar",
+      0.599
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.599,
+    "candidates": [
+     [
+      "Cougar",
+      0.599
+     ],
+     [
+      "Panther",
+      0.599
+     ],
+     [
+      "Alpaca",
+      0.589
+     ],
+     [
+      "Fox_Red",
+      0.53
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Bear_Grizzly",
+    "score": 0.825,
+    "candidates": [
+     [
+      "Bear_Grizzly",
+      0.825
+     ],
+     [
+      "Rhinoceros",
+      0.824
+     ],
+     [
+      "Elephant",
+      0.769
+     ],
+     [
+      "WildBoar",
+      0.755
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Bear_Grizzly",
+    "score": 0.825,
+    "candidates": [
+     [
+      "Bear_Grizzly",
+      0.825
+     ],
+     [
+      "Rhinoceros",
+      0.824
+     ],
+     [
+      "Elephant",
+      0.769
+     ],
+     [
+      "WildBoar",
+      0.755
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Bear_Grizzly",
+    "score": 0.825,
+    "candidates": [
+     [
+      "Bear_Grizzly",
+      0.825
+     ],
+     [
+      "Rhinoceros",
+      0.824
+     ],
+     [
+      "Hippo",
+      0.807
+     ],
+     [
+      "Elephant",
+      0.769
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Bear_Grizzly",
+    "score": 0.825,
+    "candidates": [
+     [
+      "Bear_Grizzly",
+      0.825
+     ],
+     [
+      "Rhinoceros",
+      0.824
+     ],
+     [
+      "Hippo",
+      0.807
+     ],
+     [
+      "Elephant",
+      0.769
+     ]
+    ]
+   }
+  }
+ },
+ "Warg": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Cougar",
+    "score": 0.745,
+    "candidates": [
+     [
+      "Cougar",
+      0.745
+     ],
+     [
+      "Panther",
+      0.745
+     ],
+     [
+      "LabradorRetriever",
+      0.741
+     ],
+     [
+      "Lynx",
+      0.73
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.745,
+    "candidates": [
+     [
+      "Cougar",
+      0.745
+     ],
+     [
+      "Panther",
+      0.745
+     ],
+     [
+      "Fox_Fennec",
+      0.613
+     ],
+     [
+      "Fox_Arctic",
+      0.613
+     ]
+    ]
+   }
+  }
+ },
+ "WildBoar": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Lynx",
+    "score": 0.702,
+    "candidates": [
+     [
+      "Lynx",
+      0.702
+     ],
+     [
+      "LabradorRetriever",
+      0.697
+     ],
+     [
+      "Husky",
+      0.688
+     ],
+     [
+      "Cougar",
+      0.653
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.653,
+    "candidates": [
+     [
+      "Cougar",
+      0.653
+     ],
+     [
+      "Panther",
+      0.653
+     ],
+     [
+      "Alpaca",
+      0.642
+     ],
+     [
+      "Fox_Red",
+      0.616
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Capybara",
+    "score": 0.808,
+    "candidates": [
+     [
+      "Capybara",
+      0.808
+     ],
+     [
+      "Rhinoceros",
+      0.787
+     ],
+     [
+      "Bear_Grizzly",
+      0.784
+     ],
+     [
+      "Hippo",
+      0.768
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Capybara",
+    "score": 0.808,
+    "candidates": [
+     [
+      "Capybara",
+      0.808
+     ],
+     [
+      "Rhinoceros",
+      0.787
+     ],
+     [
+      "Bear_Grizzly",
+      0.784
+     ],
+     [
+      "Hippo",
+      0.768
+     ]
+    ]
+   }
+  }
+ },
+ "Wolf_Arctic": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Lynx",
+    "score": 0.87,
+    "candidates": [
+     [
+      "Lynx",
+      0.87
+     ],
+     [
+      "Husky",
+      0.847
+     ],
+     [
+      "LabradorRetriever",
+      0.842
+     ],
+     [
+      "Cougar",
+      0.838
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.838,
+    "candidates": [
+     [
+      "Cougar",
+      0.838
+     ],
+     [
+      "Panther",
+      0.838
+     ],
+     [
+      "Fox_Arctic",
+      0.82
+     ],
+     [
+      "Fox_Red",
+      0.815
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Wolf_Timber",
+    "score": 1.031,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      1.031
+     ],
+     [
+      "Husky",
+      0.847
+     ],
+     [
+      "Fox_Arctic",
+      0.82
+     ],
+     [
+      "Fox_Red",
+      0.815
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Wolf_Timber",
+    "score": 1.031,
+    "candidates": [
+     [
+      "Wolf_Timber",
+      1.031
+     ],
+     [
+      "Husky",
+      0.847
+     ],
+     [
+      "Fox_Arctic",
+      0.82
+     ],
+     [
+      "Fox_Red",
+      0.815
+     ]
+    ]
+   }
+  }
+ },
+ "Wolf_Great": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Cougar",
+    "score": 0.748,
+    "candidates": [
+     [
+      "Cougar",
+      0.748
+     ],
+     [
+      "Panther",
+      0.748
+     ],
+     [
+      "LabradorRetriever",
+      0.738
+     ],
+     [
+      "Lynx",
+      0.733
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.748,
+    "candidates": [
+     [
+      "Cougar",
+      0.748
+     ],
+     [
+      "Panther",
+      0.748
+     ],
+     [
+      "Fox_Arctic",
+      0.628
+     ],
+     [
+      "Fox_Fennec",
+      0.627
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Warg",
+    "score": 0.923,
+    "candidates": [
+     [
+      "Warg",
+      0.923
+     ],
+     [
+      "Cat_Scimitar",
+      0.818
+     ],
+     [
+      "Wolf_Arctic",
+      0.755
+     ],
+     [
+      "Wolf_Timber",
+      0.751
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Warg",
+    "score": 0.923,
+    "candidates": [
+     [
+      "Warg",
+      0.923
+     ],
+     [
+      "Cat_Scimitar",
+      0.818
+     ],
+     [
+      "Wolf_Arctic",
+      0.755
+     ],
+     [
+      "Wolf_Timber",
+      0.751
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Warg",
+    "score": 0.923,
+    "candidates": [
+     [
+      "Warg",
+      0.923
+     ],
+     [
+      "Wolf_Timber",
+      0.751
+     ],
+     [
+      "Megasloth",
+      0.717
+     ],
+     [
+      "Alligator",
+      0.716
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Warg",
+    "score": 0.923,
+    "candidates": [
+     [
+      "Warg",
+      0.923
+     ],
+     [
+      "Wolf_Timber",
+      0.751
+     ],
+     [
+      "Megasloth",
+      0.717
+     ],
+     [
+      "Alligator",
+      0.716
+     ]
+    ]
+   }
+  }
+ },
+ "Wolf_Timber": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Lynx",
+    "score": 0.876,
+    "candidates": [
+     [
+      "Lynx",
+      0.876
+     ],
+     [
+      "Husky",
+      0.851
+     ],
+     [
+      "LabradorRetriever",
+      0.842
+     ],
+     [
+      "Cougar",
+      0.84
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Cougar",
+    "score": 0.84,
+    "candidates": [
+     [
+      "Cougar",
+      0.84
+     ],
+     [
+      "Panther",
+      0.84
+     ],
+     [
+      "Fox_Arctic",
+      0.824
+     ],
+     [
+      "Fox_Red",
+      0.819
+     ]
+    ]
+   }
+  }
+ },
+ "Yak": {
+  "group": "quadruped",
+  "slots": {
+   "Body/Flak": {
+    "donor": "Alpaca",
+    "score": 0.705,
+    "candidates": [
+     [
+      "Alpaca",
+      0.705
+     ],
+     [
+      "LabradorRetriever",
+      0.675
+     ],
+     [
+      "Husky",
+      0.67
+     ],
+     [
+      "Lynx",
+      0.662
+     ]
+    ]
+   },
+   "Head/Flak": {
+    "donor": "Alpaca",
+    "score": 0.705,
+    "candidates": [
+     [
+      "Alpaca",
+      0.705
+     ],
+     [
+      "Cougar",
+      0.651
+     ],
+     [
+      "Panther",
+      0.651
+     ],
+     [
+      "Fox_Arctic",
+      0.593
+     ]
+    ]
+   },
+   "Body/Plate": {
+    "donor": "Horse",
+    "score": 0.827,
+    "candidates": [
+     [
+      "Horse",
+      0.827
+     ],
+     [
+      "Bear_Grizzly",
+      0.788
+     ],
+     [
+      "Bear_Polar",
+      0.783
+     ],
+     [
+      "Mastodon",
+      0.761
+     ]
+    ]
+   },
+   "Head/Plate": {
+    "donor": "Horse",
+    "score": 0.827,
+    "candidates": [
+     [
+      "Horse",
+      0.827
+     ],
+     [
+      "Bear_Grizzly",
+      0.788
+     ],
+     [
+      "Bear_Polar",
+      0.783
+     ],
+     [
+      "Mastodon",
+      0.761
+     ]
+    ]
+   },
+   "Body/Power": {
+    "donor": "Cow",
+    "score": 0.903,
+    "candidates": [
+     [
+      "Cow",
+      0.903
+     ],
+     [
+      "Hippo",
+      0.809
+     ],
+     [
+      "Dromedary",
+      0.8
+     ],
+     [
+      "Bear_Grizzly",
+      0.788
+     ]
+    ]
+   },
+   "Head/Power": {
+    "donor": "Cow",
+    "score": 0.903,
+    "candidates": [
+     [
+      "Cow",
+      0.903
+     ],
+     [
+      "Hippo",
+      0.809
+     ],
+     [
+      "Dromedary",
+      0.8
+     ],
+     [
+      "Bear_Grizzly",
+      0.788
+     ]
+    ]
+   }
+  }
+ }
+}
