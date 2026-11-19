@@ -7,8 +7,9 @@ Writes tools/landmarks.json: {defName: {rot: {"box": [x0, y0, x1, y1] or null, "
 fractions of the body texture canvas (the armor sprites share that framing at any resolution).
 
 Sources, in order:
+  - "sprite": animals with their own helmet sprites in that direction, the union of their helmets' bounding boxes
+    (hand-painted, so these win over hand-drawn boxes);
   - "manual": tools/landmark_overrides.json, same shape as landmarks.json ({"box": null} = no head to place);
-  - "sprite": donors with helmet sprites, the union of their helmets' bounding boxes;
   - "guess":  everything else in donors.json, the head boxes of the 3 most similar animals with "sprite" boxes
     (same family), carried over relative to each silhouette's bounding box and averaged by similarity.
 """
@@ -72,16 +73,17 @@ def build():
         needed |= {s["donor"] for s in r["slots"].values() if s["donor"]}
 
     result = {}
-    refs = {}  # animals with sprite head boxes in all three directions: name -> {rot: relative box}
+    sprite = {}  # name -> {rot: box} for directions with a helmet sprite
+    refs = {}    # animals with sprite head boxes in all three directions: name -> {rot: relative box}
     for name, a in animals.items():
         boxes = {rot: sprite_head_box(a, rot) for rot in ROTS}
+        if any(boxes.values()):
+            sprite[name] = {rot: b for rot, b in boxes.items() if b}
         if all(boxes.values()):
             refs[name] = {rot: to_relative(boxes[rot], silhouette_box(a, rot)) for rot in ROTS}
-            if name in needed:
-                result[name] = {rot: {"box": boxes[rot], "source": "sprite"} for rot in ROTS}
 
     shapes = {n: shape(animals[n]) for n in refs}
-    for name in sorted(needed - set(result)):
+    for name in sorted(needed):
         a = animals[name]
         s = shape(a)
         cands = sorted(((similarity(s, shapes[r], animals[r]["body"] == a["body"], a["bodySize"], animals[r]["bodySize"]), r)
@@ -100,6 +102,9 @@ def build():
     for name, rots in overrides.items():
         for rot, o in rots.items():
             result.setdefault(name, {})[rot] = {"box": o["box"], "source": "manual"}
+    for name in needed & set(sprite):
+        for rot, b in sprite[name].items():
+            result[name][rot] = {"box": b, "source": "sprite"}
 
     json.dump(result, open(os.path.join(HERE, "landmarks.json"), "w"), indent=1)
     return animals, donors_json, result

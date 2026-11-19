@@ -11,8 +11,11 @@ How one sprite is made, per direction:
     left edge, the head box's left and right edges and the silhouette's right edge (likewise along y), so the head box
     lands on the head box and the rest of the body stretches between head and silhouette edges. Helmets use the head
     box alone (extended linearly beyond it). Without a head box on either side, the silhouette box alone.
+    Reference sprites both animals have (tools/references.py: another armor tier, the caravan pack, riding gear) are
+    anchors too, ahead of the head box; a helmet with a shared helmet tier maps that helmet's box instead.
   - clip: keep only what falls on the target silhouette, grown by a couple of pixels (armor outlines sit just outside
     the body's own outline).
+    A new Flak piece also stays within the target's own Plate/Power pieces (references.own_bound).
   - outline: where the clip cut through armor, the new edge is redrawn in the donor sprite's outline colour.
   A helmet whose target direction has no head box (head hidden) is written fully transparent.
 """
@@ -24,9 +27,11 @@ from PIL import Image, ImageDraw
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # run with python -I
 from export_sheet import load as load_armor, ARM
 from select_donors import EXPORT, HERE, ROTS, body_image, SLOT_ORDER
+import references
 
 OUT = os.path.join(EXPORT, "Warped")
 GROW = 2 / 256      # clip margin as a fraction of the canvas
+BOUND = 6 / 256     # margin around the target's own armor when it bounds a new piece
 ALPHA = 128
 
 
@@ -34,16 +39,6 @@ def silhouette_box(alpha):
     ys, xs = np.nonzero(alpha)
     h, w = alpha.shape
     return [xs.min() / w, ys.min() / h, (xs.max() + 1) / w, (ys.max() + 1) / h]
-
-
-def knots(lo, hi, head_lo, head_hi):
-    """Monotonic knot list [lo, head_lo, head_hi, hi]; head edges outside (lo, hi) are dropped."""
-    k = [lo]
-    for v in (head_lo, head_hi):
-        if v is not None and k[-1] + 1e-3 < v < hi - 1e-3:
-            k.append(v)
-    k.append(hi)
-    return k
 
 
 def without_head(rng, head_lo, head_hi, end=0.15, span=0.6):
@@ -57,6 +52,16 @@ def without_head(rng, head_lo, head_hi, end=0.15, span=0.6):
     return rng
 
 
+def head_at_end(rng, head_lo, head_hi, end=0.15, span=0.7):
+    """Does the head mark off one end of the silhouette along this axis? (A side view's head spans most of the
+    height: its top and bottom say nothing about where the back and belly are.)"""
+    lo, hi = rng
+    n = hi - lo
+    if (head_hi - head_lo) / n > span:
+        return False
+    return (head_lo - lo) / n < end or (hi - head_hi) / n < end
+
+
 def piecewise(t, src, dst):
     """Piecewise-linear map of t through knots src -> dst, extended linearly past both ends."""
     out = np.interp(t, src, dst)
@@ -66,28 +71,40 @@ def piecewise(t, src, dst):
     return np.where(t > src[-1], dst[-1] + (t - src[-1]) * hi, out)
 
 
-def axis_maps(t_sil, d_sil, t_head, d_head, helmet):
-    """For x and y: (target knots, donor knots)."""
+def anchor_knots(pairs, eps=1e-3):
+    """Knots from (target, donor) edge pairs given best first: a pair is kept only if it keeps both knot lists
+    strictly increasing together with the pairs already kept."""
+    kept = []
+    for t, d in pairs:
+        if all((t - kt) * (d - kd) > 0 and abs(t - kt) > eps and abs(d - kd) > eps for kt, kd in kept):
+            kept.append((t, d))
+    kept.sort()
+    return [k[0] for k in kept], [k[1] for k in kept]
+
+
+def axis_maps(t_sil, d_sil, t_head, d_head, helmet, t_ref=None, d_ref=None):
+    """For x and y: (target knots, donor knots). Anchors, best first: the shared reference sprite's box, the head
+    box (only along an axis where it marks off one end of both bodies), the silhouette box."""
     maps = []
     for i in (0, 1):
         lo, hi = i, i + 2
         if helmet:
-            maps.append(([t_head[lo], t_head[hi]], [d_head[lo], d_head[hi]]))
-        elif bool(t_head) != bool(d_head):
+            # Another helmet tier both animals have says best where this one goes; else head box to head box.
+            t_box, d_box = (t_ref, d_ref) if t_ref and d_ref else (t_head, d_head)
+            maps.append(([t_box[lo], t_box[hi]], [d_box[lo], d_box[hi]]))
+            continue
+        t_rng, d_rng = [t_sil[lo], t_sil[hi]], [d_sil[lo], d_sil[hi]]
+        if bool(t_head) != bool(d_head):
             # Only one side shows its head here (e.g. hidden behind a bulky back): leave the visible head out.
-            t_rng, d_rng = [t_sil[lo], t_sil[hi]], [d_sil[lo], d_sil[hi]]
             if t_head: t_rng = without_head(t_rng, t_head[lo], t_head[hi])
             else: d_rng = without_head(d_rng, d_head[lo], d_head[hi])
-            maps.append((t_rng, d_rng))
-        elif t_head and d_head:
-            tk = knots(t_sil[lo], t_sil[hi], t_head[lo], t_head[hi])
-            dk = knots(d_sil[lo], d_sil[hi], d_head[lo], d_head[hi])
-            if len(tk) != len(dk):  # a head edge fell outside one silhouette only: keep the shared ones
-                tk = knots(t_sil[lo], t_sil[hi], None, None)
-                dk = knots(d_sil[lo], d_sil[hi], None, None)
-            maps.append((tk, dk))
-        else:
-            maps.append(([t_sil[lo], t_sil[hi]], [d_sil[lo], d_sil[hi]]))
+        pairs = []
+        if t_ref and d_ref:
+            pairs += [(t_ref[lo], d_ref[lo]), (t_ref[hi], d_ref[hi])]
+        if t_head and d_head and head_at_end(t_rng, t_head[lo], t_head[hi]) and head_at_end(d_rng, d_head[lo], d_head[hi]):
+            pairs += [(t_head[lo], d_head[lo]), (t_head[hi], d_head[hi])]
+        pairs += [(t_rng[0], d_rng[0]), (t_rng[1], d_rng[1])]
+        maps.append(anchor_knots(pairs))
     return maps
 
 
@@ -128,10 +145,15 @@ def outline_colour(arm):
 
 
 def warp_one(donor, target, slot, rot, landmarks):
-    """(armor image, mask image or None) for one direction, or None if the donor sprite is missing."""
+    """(armor image, mask image or None, note) for one direction, or None if the donor sprite is missing."""
     d, t = donor["defName"], target["defName"]
     path = os.path.join(ARM, slot, d, f"{d}_{rot}.png")
     if not os.path.isfile(path):
+        # A donor helmet missing a direction is hidden there (e.g. Rhinoceros Head/Power north): write it blank.
+        east = os.path.join(ARM, slot, d, f"{d}_east.png")
+        if slot.startswith("Head/") and os.path.isfile(east):
+            blank = Image.new("RGBA", load_armor(east).size)
+            return blank, None, "hidden"
         return None
     arm = premultiply(load_armor(path))
     size = arm.shape[0]
@@ -141,17 +163,25 @@ def warp_one(donor, target, slot, rot, landmarks):
     t_head, d_head = landmarks[t][rot]["box"], landmarks[d][rot]["box"]
     blank = Image.new("RGBA", (size, size))
     if helmet and not (t_head and d_head):
-        return blank, (blank if mask is not None else None)
+        return blank, (blank if mask is not None else None), "no head"
 
     t_alpha = np.array(body_image(target, rot).resize((size, size), Image.LANCZOS))[..., 3] > ALPHA
     d_alpha = np.array(body_image(donor, rot))[..., 3] > ALPHA
-    maps = axis_maps(silhouette_box(t_alpha), silhouette_box(d_alpha), t_head, d_head, helmet)
+    t_sil, d_sil = silhouette_box(t_alpha), silhouette_box(d_alpha)
+    ref = references.shared_anchor(donor, target, slot, rot, d_sil, t_sil)
+    t_ref = references.box(target, ref, rot) if ref else None
+    d_ref = references.box(donor, ref, rot) if ref else None
+    maps = axis_maps(t_sil, d_sil, t_head, d_head, helmet, t_ref, d_ref)
 
     warped = remap(arm, maps, size)
     # Clip: the target silhouette with fur fringes smoothed away, grown by a couple of pixels.
     grow = max(1, round(GROW * size))
     smooth = cv2.GaussianBlur(t_alpha.astype(np.float32), (0, 0), grow) > 0.5
     clip = cv2.dilate(smooth.astype(np.uint8), disk(grow)).astype(bool)
+    # Stay within the target's own armor of a similar size, where it has some.
+    bound = references.own_bound(target, slot, rot, size)
+    if bound is not None:
+        clip &= cv2.dilate(bound.astype(np.uint8), disk(max(1, round(BOUND * size)))).astype(bool)
     out = warped * clip[..., None]
 
     # Redraw the outline where the clip cut through the armor.
@@ -167,7 +197,8 @@ def warp_one(donor, target, slot, rot, landmarks):
     if mask is not None:
         mw = remap(mask, maps, size) * clip[..., None]
         mask_img = unpremultiply(mw)
-    return unpremultiply(out), mask_img
+    note = " ".join(x for x in (ref and f"@{ref}", bound is not None and "bound") if x)
+    return unpremultiply(out), mask_img, note
 
 
 def run(group=None, only=None):
@@ -175,6 +206,7 @@ def run(group=None, only=None):
     donors_json = json.load(open(os.path.join(HERE, "donors.json")))
     landmarks = json.load(open(os.path.join(HERE, "landmarks.json")))
     made = []
+    notes = {}
     for name, r in sorted(donors_json.items(), key=lambda t: (t[1]["group"], t[0])):
         if (group and r["group"] != group) or (only and name not in only):
             continue
@@ -187,15 +219,16 @@ def run(group=None, only=None):
                 res = warp_one(animals[s["donor"]], animals[name], slot, rot, landmarks)
                 if res is None:
                     continue
-                img, mask = res
+                img, mask, note = res
+                notes[(name, slot, rot)] = note
                 img.save(os.path.join(folder, f"{name}_{rot}.png"))
                 if mask is not None:
                     mask.save(os.path.join(folder, f"{name}_{rot}m.png"))
             made.append((name, slot, s["donor"], r["group"]))
-    return animals, made
+    return animals, made, notes
 
 
-def sheets(animals, made, out_dir, rows_per_page=24, C=112):
+def sheets(animals, made, notes, out_dir, rows_per_page=24, C=112):
     """Per generated sprite: donor wearing its armor, then the target wearing the result, for each direction."""
     by_group = {}
     for m in made:
@@ -216,6 +249,8 @@ def sheets(animals, made, out_dir, rows_per_page=24, C=112):
                         if os.path.isfile(p):
                             img.alpha_composite((load_armor(p) if k == 0 else Image.open(p).convert("RGBA")).resize((C, C), Image.LANCZOS))
                         sheet.alpha_composite(img, (x + k * C, y))
+                    if notes.get((name, slot, rot)):
+                        dr.text((x + C + 2, y + C - 12), notes[(name, slot, rot)], fill=(0, 255, 255, 255))
                 dr.text((2, y + 1), f"{name} {slot} <- {donor}", fill=(255, 255, 0, 255))
                 dr.line([(0, y), (sheet.width, y)], fill=(60, 60, 60, 255))
             path = os.path.join(out_dir, f"warp_{group}_{page // rows_per_page + 1}.png")
@@ -227,10 +262,10 @@ def main():
     sheet_dir = sys.argv[1] if len(sys.argv) > 1 else None
     group = sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] != "all" else None
     only = set(sys.argv[3].split(",")) if len(sys.argv) > 3 else None
-    animals, made = run(group, only)
+    animals, made, notes = run(group, only)
     print(f"{len(made)} sprites ({len(set(m[0] for m in made))} targets) -> {os.path.abspath(OUT)}")
     if sheet_dir:
-        sheets(animals, made, sheet_dir)
+        sheets(animals, made, notes, sheet_dir)
 
 
 if __name__ == "__main__":

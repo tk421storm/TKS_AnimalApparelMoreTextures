@@ -72,9 +72,15 @@ namespace AnimalApparelMoreTextures
                 {
                     // Same path the framework looks up (RenderHelpers.TryGetGraphicApparelForAnimal).
                     string name = race.defName.CapitalizeFirst();
-                    var slots = armor.Select(a => (a.slot,
-                        hasSprite: ContentFinder<Texture2D>.Get($"{a.def.apparel.wornGraphicPath}/{name}/{name}_east", reportFailure: false) != null,
-                        hasTag: a.def.apparel.tags?.Contains("defName" + race.defName) ?? false)).ToList();
+                    // Sprites this mod generated don't count: they would hide every target after the first install.
+                    var slots = armor.Select(a =>
+                    {
+                        string spritePath = $"{a.def.apparel.wornGraphicPath}/{name}/{name}_east";
+                        bool ours = File.Exists(Path.Combine(mod.RootDir, "Textures", spritePath + ".png"));
+                        bool found = ContentFinder<Texture2D>.Get(spritePath, reportFailure: false) != null;
+                        return (a.slot, hasSprite: found && !ours,
+                            hasTag: a.def.apparel.tags?.Contains("defName" + race.defName) ?? false);
+                    }).ToList();
 
                     bool isDonor = slots.Any(s => s.hasSprite);
                     bool isTarget = race.race.baseBodySize >= MinTargetBodySize && slots.Any(s => !s.hasSprite);
@@ -102,9 +108,28 @@ namespace AnimalApparelMoreTextures
                             height = tex.height;
                             files++;
                         }
+                        // Caravan pack, drawn over the body of pack animals (PawnRenderNode_AnimalPack): a reference for
+                        // where body armor sits on the back.
+                        var packWritten = new List<string>();
+                        string packPath = data.texPath + "Pack";
+                        if (race.race.packAnimal && ContentFinder<Texture2D>.Get(packPath + "_east", reportFailure: false) != null)
+                        {
+                            Graphic pack = GraphicDatabase.Get<Graphic_Multi>(packPath, ShaderDatabase.Cutout, data.drawSize, Color.white);
+                            foreach (var (rot, rotName) in Rotations)
+                            {
+                                Texture tex = pack.MatAt(rot)?.mainTexture;
+                                if (tex == null)
+                                    continue;
+                                string file = $"{variant}Pack_{rotName}.png";
+                                SavePng(tex, Path.Combine(dir, file));
+                                packWritten.Add(Str(file));
+                                files++;
+                            }
+                        }
                         graphics.Add($"{{\"kind\": {Str(kind.defName)}, \"sex\": {Str(sex)}, \"texPath\": {Str(data.texPath)}, " +
                             $"\"graphicClass\": {Str(data.graphicClass?.Name)}, \"drawSize\": [{Num(data.drawSize.x)}, {Num(data.drawSize.y)}], " +
-                            $"\"size\": [{width}, {height}], \"files\": [{string.Join(", ", written)}]}}");
+                            $"\"size\": [{width}, {height}], \"files\": [{string.Join(", ", written)}], " +
+                            $"\"pack\": [{string.Join(", ", packWritten)}]}}");
                     }
 
                     if (isTarget) targets++;

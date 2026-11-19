@@ -11,7 +11,8 @@ sprite must use the same framing as the animal's body texture. Any mod's `Textur
 
 1. **Export bodies (in game).** Build the exporter (`dotnet build AnimalApparelMoreTextures.csproj -c 1.6`), enable
    the mod, start the game in dev mode, then Debug actions → *Animal Apparel: More Textures* → *Export animal body
-   textures*. Writes `Export/Bodies/<DefName>/<variant>_{east,north,south}.png` and `Export/manifest.json` for
+   textures*. Writes `Export/Bodies/<DefName>/<variant>_{east,north,south}.png` (+ `<variant>Pack_*.png` for pack
+   animals) and `Export/manifest.json` for
    - targets: bodySize ≥ 0.85 and missing at least one armor sprite,
    - donors: animals with at least one armor sprite.
 2. **Choose targets.** `tools/targets.json` puts every exported target in one group: `quadruped`, `insect`, `bird`
@@ -31,17 +32,26 @@ sprite must use the same framing as the animal's body texture. Any mod's `Textur
 5. **Warp.** `python -I tools/warp.py [SHEET_DIR] [group|all] [Target,...]` writes
    `Export/Warped/<Body|Head>/<Tier>/<Target>/<Target>_<rot>.png` (+ `m` masks) at the donor sprite's resolution in
    the target's framing. Each direction uses a piecewise-linear map anchored on the silhouette box and the head box
-   (helmets: head box only); where only one of the two animals shows its head, that head is left out of the map. The
+   (helmets: head box only). The head box is used only along an axis where it marks off one end of both bodies
+   (a side view's head often spans the full height, which says nothing about back and belly); where only one of the
+   two animals shows its head, that head is left out of the map. The
    result is clipped to the target silhouette (fur fringe smoothed, grown 2px) and the cut edge is redrawn in the
-   donor's outline colour. SHEET_DIR gets `warp_<group>_<n>.png`: donor wearing the armor beside the result.
-6. Write `Textures/Things/Pawn/Animal/Apparel/...` and a patch adding `defName<X>` tags. *(to do)*
+   donor's outline colour.
+   Reference sprites (`tools/references.py`) refine this: another armor tier, the caravan pack or riding gear that
+   both animals have becomes an extra anchor (when it covers a similar part of both bodies), and a new Flak piece
+   stays within the target's own Plate/Power pieces. `tools/anchor_overrides.json` (`{"Target": ["Pack"]}`) turns an anchor
+   kind off for a target where it misleads. SHEET_DIR gets `warp_<group>_<n>.png`: donor wearing the armor beside the result.
+6. **Install.** `python -I tools/install.py` copies `Export/Warped` into `Textures/Things/Pawn/Animal/Apparel/` and
+   writes `Patches/AnimalArmorTags.xml`, adding a `defName<Target>` tag to each armor def (inside a
+   `PatchOperationConditional`, so the Royalty pieces are skipped without Royalty).
 
 ## tools/
 
 - `targets.json` / `targets.py`: which animals we generate for (see step 2).
 - `select_donors.py`, `donors.json`, `donor_overrides.json`: donor picks (see step 3).
 - `landmarks.py`, `landmarks.json`, `landmark_overrides.json`, `landmark_editor.py`: head boxes (see step 4).
-- `warp.py`: the warp (see step 5).
+- `warp.py`, `references.py`, `anchor_overrides.json`: the warp and its reference sprites (see step 5).
+- `install.py`: sprites into `Textures/` + tag patch (see step 6).
 - `export_sheet.py targets|donors OUT.png [rot] [group]`: review sheets of the export; `donors` draws existing armor
   over each donor's exported body.
 - `contact_sheet.py OUT.png Horse,Alpaca,...`: existing armor drawn over vanilla art (LudeonPublicArtAssets).

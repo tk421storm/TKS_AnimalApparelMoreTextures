@@ -3,7 +3,7 @@
   python -I landmark_editor.py
 
 Open the page in a browser (it reads images from Export/Bodies next to it). Drag on an image to draw its head box,
-use "no head" for directions where the head is hidden, then "Save overrides" and put the downloaded
+use "no head" for directions where the head is hidden (directions with the animal's own helmet sprites are fixed), then "Save overrides" and put the downloaded
 landmark_overrides.json in tools/. Re-run landmarks.py afterwards. Existing overrides are loaded into the page.
 """
 import json, os, sys
@@ -36,6 +36,7 @@ const overrides = DATA.overrides;
 const colors = { guess: "#f90", sprite: "#0f0", manual: "#4af" };
 
 function current(name, rot) {
+  if (DATA.landmarks[name][rot].source === "sprite") return DATA.landmarks[name][rot];
   if (overrides[name] && overrides[name][rot]) return { box: overrides[name][rot].box, source: "manual" };
   return DATA.landmarks[name][rot];
 }
@@ -82,7 +83,8 @@ function render() {
       let start = null;
       const pos = ev => { const r = cv.getBoundingClientRect(); return [(ev.clientX - r.left) / C, (ev.clientY - r.top) / C]; };
       const boxOf = (p, q) => [Math.min(p[0], q[0]), Math.min(p[1], q[1]), Math.max(p[0], q[0]), Math.max(p[1], q[1])].map(v => Math.round(Math.min(1, Math.max(0, v)) * 1e4) / 1e4);
-      cv.onmousedown = ev => { start = pos(ev); };
+      const locked = DATA.landmarks[a.name][rot].source === "sprite";  // from the animal's own helmets
+      cv.onmousedown = ev => { if (!locked) start = pos(ev); };
       cv.onmousemove = ev => { if (start) draw(cv, img, a.name, rot, boxOf(start, pos(ev))); };
       window.addEventListener("mouseup", ev => {
         if (!start) return;
@@ -94,7 +96,8 @@ function render() {
       none.onclick = () => { setOverride(a.name, rot, null); row.classList.add("edited"); draw(cv, img, a.name, rot); };
       const reset = document.createElement("button"); reset.textContent = "reset";
       reset.onclick = () => { if (overrides[a.name]) { delete overrides[a.name][rot]; if (!Object.keys(overrides[a.name]).length) delete overrides[a.name]; } updateCount(); draw(cv, img, a.name, rot); };
-      cell.append(cv, document.createTextNode(rot + " "), none, reset);
+      if (locked) cell.append(cv, document.createTextNode(rot + " (from helmet sprites)"));
+      else cell.append(cv, document.createTextNode(rot + " "), none, reset);
       row.appendChild(cell);
     });
     list.appendChild(row);
