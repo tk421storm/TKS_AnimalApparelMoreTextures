@@ -1,6 +1,9 @@
 # Exported body textures belong to the game and other mods; regenerate with the dev action
 Export/
 
+# Review sheets (tools/warp.py SHEET_DIR) show other mods' art too
+Review/
+
 # C# build output (dotnet build AnimalApparelMoreTextures.csproj -c 1.6); the exporter DLL is dev-only
 obj/
 bin/

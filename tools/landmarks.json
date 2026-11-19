@@ -1,0 +1,4266 @@
+{
+ "Bear_Grizzly": {
+  "east": {
+   "box": [
+    0.62109375,
+    0.265625,
+    1.0,
+    0.5625
+   ],
+   "source": "sprite"
+  },
+  "north": {
+   "box": null,
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3333,
+    0.3021,
+    0.6563,
+    0.6458
+   ],
+   "source": "manual"
+  }
+ },
+ "Bear_Polar": {
+  "east": {
+   "box": [
+    0.62109375,
+    0.265625,
+    1.0,
+    0.5625
+   ],
+   "source": "sprite"
+  },
+  "north": {
+   "box": [
+    0.29296875,
+    0.15625,
+    0.68359375,
+    0.3203125
+   ],
+   "source": "sprite"
+  },
+  "south": {
+   "box": [
+    0.28125,
+    0.390625,
+    0.70703125,
+    0.6875
+   ],
+   "source": "sprite"
+  }
+ },
+ "Cougar": {
+  "east": {
+   "box": [
+    0.75390625,
+    0.27734375,
+    0.9765625,
+    0.5234375
+   ],
+   "source": "sprite"
+  },
+  "north": {
+   "box": [
+    0.359375,
+    0.13671875,
+    0.640625,
+    0.29296875
+   ],
+   "source": "sprite"
+  },
+  "south": {
+   "box": [
+    0.34765625,
+    0.421875,
+    0.63671875,
+    0.6875
+   ],
+   "source": "sprite"
+  }
+ },
+ "Panther": {
+  "east": {
+   "box": [
+    0.75390625,
+    0.27734375,
+    0.9765625,
+    0.5234375
+   ],
+   "source": "sprite"
+  },
+  "north": {
+   "box": [
+    0.359375,
+    0.13671875,
+    0.640625,
+    0.29296875
+   ],
+   "source": "sprite"
+  },
+  "south": {
+   "box": [
+    0.34765625,
+    0.421875,
+    0.63671875,
+    0.6875
+   ],
+   "source": "sprite"
+  }
+ },
+ "Lynx": {
+  "east": {
+   "box": [
+    0.7265625,
+    0.32421875,
+    0.96875,
+    0.60546875
+   ],
+   "source": "sprite"
+  },
+  "north": {
+   "box": [
+    0.36328125,
+    0.171875,
+    0.7109375,
+    0.4140625
+   ],
+   "source": "sprite"
+  },
+  "south": {
+   "box": [
+    0.359375,
+    0.50390625,
+    0.6953125,
+    0.765625
+   ],
+   "source": "sprite"
+  }
+ },
+ "Husky": {
+  "east": {
+   "box": [
+    0.59375,
+    0.1640625,
+    0.984375,
+    0.5234375
+   ],
+   "source": "sprite"
+  },
+  "north": {
+   "box": [
+    0.359375,
+    0.1015625,
+    0.671875,
+    0.40625
+   ],
+   "source": "sprite"
+  },
+  "south": {
+   "box": [
+    0.3515625,
+    0.46875,
+    0.703125,
+    0.828125
+   ],
+   "source": "sprite"
+  }
+ },
+ "Cow": {
+  "east": {
+   "box": [
+    0.65625,
+    0.234375,
+    0.9921875,
+    0.5390625
+   ],
+   "source": "sprite"
+  },
+  "north": {
+   "box": [
+    0.3203125,
+    0.09375,
+    0.6875,
+    0.2890625
+   ],
+   "source": "sprite"
+  },
+  "south": {
+   "box": [
+    0.3203125,
+    0.546875,
+    0.671875,
+    0.859375
+   ],
+   "source": "sprite"
+  }
+ },
+ "Boomalope": {
+  "east": {
+   "box": [
+    0.7083,
+    0.2135,
+    1,
+    0.474
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.375,
+    0.15625,
+    0.6015625,
+    0.3046875
+   ],
+   "source": "sprite"
+  },
+  "south": {
+   "box": [
+    0.3385,
+    0.3281,
+    0.6302,
+    0.6146
+   ],
+   "source": "manual"
+  }
+ },
+ "Dromedary": {
+  "east": {
+   "box": [
+    0.515625,
+    0.21875,
+    0.953125,
+    0.5
+   ],
+   "source": "sprite"
+  },
+  "north": {
+   "box": [
+    0.375,
+    0.171875,
+    0.6640625,
+    0.296875
+   ],
+   "source": "sprite"
+  },
+  "south": {
+   "box": [
+    0.390625,
+    0.4296875,
+    0.6484375,
+    0.796875
+   ],
+   "source": "sprite"
+  }
+ },
+ "Horse": {
+  "east": {
+   "box": [
+    0.6042,
+    0.1042,
+    0.9635,
+    0.4688
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3854,
+    0.0208,
+    0.6406,
+    0.2865
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.375,
+    0.2604,
+    0.6042,
+    0.6042
+   ],
+   "source": "manual"
+  }
+ },
+ "Elephant": {
+  "east": {
+   "box": [
+    0.5469,
+    0.2083,
+    0.9531,
+    0.5677
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3177,
+    0.0781,
+    0.6771,
+    0.4375
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3438,
+    0.349,
+    0.651,
+    0.6563
+   ],
+   "source": "manual"
+  }
+ },
+ "Rhinoceros": {
+  "east": {
+   "box": [
+    0.6539589442815249,
+    0.25513196480938416,
+    0.9921875,
+    0.7265625
+   ],
+   "source": "sprite"
+  },
+  "north": {
+   "box": null,
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.31871345029239767,
+    0.28125,
+    0.6796875,
+    0.7109375
+   ],
+   "source": "sprite"
+  }
+ },
+ "Megascarab": {
+  "east": {
+   "box": [
+    0.4609375,
+    0.421875,
+    0.7734375,
+    0.65625
+   ],
+   "source": "sprite"
+  },
+  "north": {
+   "box": [
+    0.359375,
+    0.2421875,
+    0.625,
+    0.4921875
+   ],
+   "source": "sprite"
+  },
+  "south": {
+   "box": [
+    0.375,
+    0.4609375,
+    0.609375,
+    0.765625
+   ],
+   "source": "sprite"
+  }
+ },
+ "Spelopede": {
+  "east": {
+   "box": [
+    0.4296875,
+    0.4140625,
+    0.9765625,
+    0.75
+   ],
+   "source": "sprite"
+  },
+  "north": {
+   "box": [
+    0.3046875,
+    0.1484375,
+    0.6953125,
+    0.5
+   ],
+   "source": "sprite"
+  },
+  "south": {
+   "box": [
+    0.2890625,
+    0.4375,
+    0.6875,
+    0.875
+   ],
+   "source": "sprite"
+  }
+ },
+ "Thrumbo": {
+  "east": {
+   "box": [
+    0.4531,
+    0.0781,
+    0.7031,
+    0.3021
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3958,
+    0.0625,
+    0.6146,
+    0.25
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.4063,
+    0.1198,
+    0.599,
+    0.3385
+   ],
+   "source": "manual"
+  }
+ },
+ "WildBoar": {
+  "east": {
+   "box": [
+    0.5625,
+    0.3646,
+    0.7708,
+    0.6354
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": null,
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3698,
+    0.4323,
+    0.6042,
+    0.6667
+   ],
+   "source": "manual"
+  }
+ },
+ "Alpaca": {
+  "east": {
+   "box": [
+    0.568,
+    0.048,
+    0.866,
+    0.31
+   ],
+   "source": "sprite"
+  },
+  "north": {
+   "box": [
+    0.364,
+    0.018,
+    0.632,
+    0.254
+   ],
+   "source": "sprite"
+  },
+  "south": {
+   "box": [
+    0.368,
+    0.16015625,
+    0.622,
+    0.416
+   ],
+   "source": "sprite"
+  }
+ },
+ "Megasloth": {
+  "east": {
+   "box": [
+    0.7448,
+    0.3802,
+    0.9792,
+    0.6979
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.38671875,
+    0.2265625,
+    0.61328125,
+    0.35546875
+   ],
+   "source": "sprite"
+  },
+  "south": {
+   "box": [
+    0.375,
+    0.526,
+    0.6146,
+    0.7396
+   ],
+   "source": "manual"
+  }
+ },
+ "Capybara": {
+  "east": {
+   "box": [
+    0.59375,
+    0.25,
+    0.984375,
+    0.546875
+   ],
+   "source": "sprite"
+  },
+  "north": {
+   "box": [
+    0.375,
+    0.1953125,
+    0.6171875,
+    0.375
+   ],
+   "source": "sprite"
+  },
+  "south": {
+   "box": [
+    0.3671875,
+    0.3515625,
+    0.625,
+    0.71875
+   ],
+   "source": "sprite"
+  }
+ },
+ "Warg": {
+  "east": {
+   "box": [
+    0.640625,
+    0.30078125,
+    0.9921875,
+    0.64453125
+   ],
+   "source": "sprite"
+  },
+  "north": {
+   "box": [
+    0.3125,
+    0.171875,
+    0.65625,
+    0.390625
+   ],
+   "source": "sprite"
+  },
+  "south": {
+   "box": [
+    0.3021,
+    0.5,
+    0.6771,
+    0.8177
+   ],
+   "source": "manual"
+  }
+ },
+ "Wolf_Timber": {
+  "east": {
+   "box": [
+    0.6406,
+    0.1927,
+    1,
+    0.5208
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3542,
+    0.0625,
+    0.6406,
+    0.2865
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.375,
+    0.5365,
+    0.6146,
+    0.8438
+   ],
+   "source": "manual"
+  }
+ },
+ "Wolf_Arctic": {
+  "east": {
+   "box": [
+    0.5677,
+    0.2188,
+    1,
+    0.5313
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3438,
+    0.1146,
+    0.6354,
+    0.276
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3594,
+    0.5781,
+    0.625,
+    0.8333
+   ],
+   "source": "manual"
+  }
+ },
+ "Fox_Fennec": {
+  "east": {
+   "box": [
+    0.6484375,
+    0.296875,
+    1.0,
+    0.5234375
+   ],
+   "source": "sprite"
+  },
+  "north": {
+   "box": [
+    0.328125,
+    0.109375,
+    0.6953125,
+    0.328125
+   ],
+   "source": "sprite"
+  },
+  "south": {
+   "box": [
+    0.3359375,
+    0.6171875,
+    0.6875,
+    0.8515625
+   ],
+   "source": "sprite"
+  }
+ },
+ "Fox_Red": {
+  "east": {
+   "box": [
+    0.6484375,
+    0.296875,
+    1.0,
+    0.5234375
+   ],
+   "source": "sprite"
+  },
+  "north": {
+   "box": [
+    0.328125,
+    0.109375,
+    0.6953125,
+    0.328125
+   ],
+   "source": "sprite"
+  },
+  "south": {
+   "box": [
+    0.3359375,
+    0.6171875,
+    0.6875,
+    0.8515625
+   ],
+   "source": "sprite"
+  }
+ },
+ "Mastodon": {
+  "east": {
+   "box": [
+    0.5938,
+    0.2656,
+    0.8906,
+    0.6146
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3802083333333333,
+    0.140625,
+    0.6197916666666666,
+    0.2708333333333333
+   ],
+   "source": "sprite"
+  },
+  "south": {
+   "box": [
+    0.3906,
+    0.349,
+    0.6094,
+    0.6771
+   ],
+   "source": "manual"
+  }
+ },
+ "Cat_Scimitar": {
+  "east": {
+   "box": [
+    0.7188,
+    0.3021,
+    1,
+    0.7031
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.2969,
+    0.0573,
+    0.6927,
+    0.2813
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.2969,
+    0.4167,
+    0.6927,
+    0.7552
+   ],
+   "source": "manual"
+  }
+ },
+ "AlphaThrumbo": {
+  "east": {
+   "box": [
+    0.3828125,
+    0.04296875,
+    0.7421875,
+    0.359375
+   ],
+   "source": "sprite"
+  },
+  "north": {
+   "box": [
+    0.35546875,
+    0.01953125,
+    0.63671875,
+    0.31640625
+   ],
+   "source": "sprite"
+  },
+  "south": {
+   "box": [
+    0.3359375,
+    0.04296875,
+    0.6640625,
+    0.421875
+   ],
+   "source": "sprite"
+  }
+ },
+ "AA_DesertAve": {
+  "east": {
+   "box": [
+    0.4140625,
+    0.0,
+    0.92578125,
+    0.30859375
+   ],
+   "source": "sprite"
+  },
+  "north": {
+   "box": [
+    0.3359375,
+    0.0625,
+    0.6640625,
+    0.42578125
+   ],
+   "source": "sprite"
+  },
+  "south": {
+   "box": [
+    0.3359375,
+    0.12890625,
+    0.6640625,
+    0.43359375
+   ],
+   "source": "sprite"
+  }
+ },
+ "AA_FrostAve": {
+  "east": {
+   "box": [
+    0.53515625,
+    0.0390625,
+    0.91796875,
+    0.30078125
+   ],
+   "source": "sprite"
+  },
+  "north": {
+   "box": [
+    0.3594,
+    0,
+    0.6302,
+    0.2552
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3073,
+    0,
+    0.6927,
+    0.4115
+   ],
+   "source": "manual"
+  }
+ },
+ "AA_MeadowAve": {
+  "east": {
+   "box": [
+    0.5104,
+    0.0729,
+    0.8906,
+    0.3177
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.349,
+    0.0156,
+    0.6406,
+    0.2813
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.375,
+    0.1328125,
+    0.62890625,
+    0.44921875
+   ],
+   "source": "sprite"
+  }
+ },
+ "AA_NightAve": {
+  "east": {
+   "box": [
+    0.53125,
+    0.046875,
+    0.9296875,
+    0.28515625
+   ],
+   "source": "sprite"
+  },
+  "north": {
+   "box": [
+    0.3828125,
+    0.05078125,
+    0.62109375,
+    0.26953125
+   ],
+   "source": "sprite"
+  },
+  "south": {
+   "box": [
+    0.4140625,
+    0.1171875,
+    0.5859375,
+    0.42578125
+   ],
+   "source": "sprite"
+  }
+ },
+ "AA_RoyalAve": {
+  "east": {
+   "box": [
+    0.6015625,
+    0.04296875,
+    1.0,
+    0.30078125
+   ],
+   "source": "sprite"
+  },
+  "north": {
+   "box": [
+    0.3958,
+    0.0469,
+    0.625,
+    0.2552
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.4167,
+    0.1354,
+    0.5781,
+    0.3854
+   ],
+   "source": "manual"
+  }
+ },
+ "AAVPE_BlackQueen": {
+  "east": {
+   "box": [
+    0.5625,
+    0.1146,
+    0.8594,
+    0.4375
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.375,
+    0.0521,
+    0.6823,
+    0.2865
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3958,
+    0.2031,
+    0.6458,
+    0.4583
+   ],
+   "source": "manual"
+  }
+ },
+ "AA_Animalisk": {
+  "east": {
+   "box": [
+    0.6458,
+    0.3438,
+    0.9583,
+    0.7292
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": null,
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3229,
+    0.5104,
+    0.6615,
+    0.8906
+   ],
+   "source": "manual"
+  }
+ },
+ "AA_ArcticLion": {
+  "east": {
+   "box": [
+    0.6667,
+    0.3594,
+    0.9479,
+    0.7292
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3362,
+    0.1328,
+    0.6502,
+    0.296
+   ],
+   "source": "guess",
+   "from": [
+    "Cat_Scimitar",
+    "Bear_Grizzly",
+    "Warg"
+   ]
+  },
+  "south": {
+   "box": [
+    0.3438,
+    0.3125,
+    0.651,
+    0.724
+   ],
+   "source": "manual"
+  }
+ },
+ "AA_BlackSpelopede": {
+  "east": {
+   "box": [
+    0.4309,
+    0.3951,
+    1.0054,
+    0.7483
+   ],
+   "source": "guess",
+   "from": [
+    "Spelopede",
+    "Megascarab"
+   ]
+  },
+  "north": {
+   "box": [
+    0.2676,
+    0.1497,
+    0.7219,
+    0.512
+   ],
+   "source": "guess",
+   "from": [
+    "Spelopede",
+    "Megascarab"
+   ]
+  },
+  "south": {
+   "box": [
+    0.2766,
+    0.425,
+    0.6975,
+    0.9091
+   ],
+   "source": "guess",
+   "from": [
+    "Spelopede",
+    "Megascarab"
+   ]
+  }
+ },
+ "AA_BlackSpider": {
+  "east": {
+   "box": [
+    0.6146,
+    0.2448,
+    1,
+    0.5885
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.2931,
+    0.1064,
+    0.6929,
+    0.4984
+   ],
+   "source": "guess",
+   "from": [
+    "Spelopede",
+    "Megascarab"
+   ]
+  },
+  "south": {
+   "box": [
+    0.3038,
+    0.378,
+    0.6771,
+    0.809
+   ],
+   "source": "guess",
+   "from": [
+    "Spelopede",
+    "Megascarab"
+   ]
+  }
+ },
+ "AA_Blizzarisk": {
+  "east": {
+   "box": [
+    0.651,
+    0.4427,
+    0.9219,
+    0.8333
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": null,
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3229,
+    0.5052,
+    0.6615,
+    0.8542
+   ],
+   "source": "manual"
+  }
+ },
+ "AA_BlizzariskClutchMother": {
+  "east": {
+   "box": [
+    0.4366,
+    0.3394,
+    0.9831,
+    0.7444
+   ],
+   "source": "guess",
+   "from": [
+    "Spelopede",
+    "Megascarab"
+   ]
+  },
+  "north": {
+   "box": [
+    0.1653,
+    0.2169,
+    0.8167,
+    0.5235
+   ],
+   "source": "guess",
+   "from": [
+    "Spelopede",
+    "Megascarab"
+   ]
+  },
+  "south": {
+   "box": [
+    0.2013,
+    0.3987,
+    0.7638,
+    0.8628
+   ],
+   "source": "guess",
+   "from": [
+    "Spelopede",
+    "Megascarab"
+   ]
+  }
+ },
+ "AA_ChameleonYak": {
+  "east": {
+   "box": [
+    0.6517,
+    0.192,
+    1.0034,
+    0.619
+   ],
+   "source": "guess",
+   "from": [
+    "Bear_Grizzly",
+    "Rhinoceros",
+    "Bear_Polar"
+   ]
+  },
+  "north": {
+   "box": [
+    0.2981,
+    0.0848,
+    0.6884,
+    0.2387
+   ],
+   "source": "guess",
+   "from": [
+    "Bear_Grizzly",
+    "Rhinoceros",
+    "Bear_Polar"
+   ]
+  },
+  "south": {
+   "box": [
+    0.2658,
+    0.3218,
+    0.7303,
+    0.714
+   ],
+   "source": "guess",
+   "from": [
+    "Bear_Grizzly",
+    "Rhinoceros",
+    "Bear_Polar"
+   ]
+  }
+ },
+ "AA_ChemfuelMyrmidon": {
+  "east": {
+   "box": [
+    0.4896,
+    0.2813,
+    0.7292,
+    0.6354
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3385,
+    0.2031,
+    0.6563,
+    0.4479
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.2917,
+    0.3906,
+    0.7135,
+    0.599
+   ],
+   "source": "manual"
+  }
+ },
+ "AA_Cinderlisk": {
+  "east": {
+   "box": [
+    0.6302,
+    0.349,
+    0.8854,
+    0.6771
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": null,
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3542,
+    0.4688,
+    0.6406,
+    0.7448
+   ],
+   "source": "manual"
+  }
+ },
+ "AA_CrepuscularBeetle": {
+  "east": {
+   "box": [
+    0.4167,
+    0.2813,
+    0.6823,
+    0.6354
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3333,
+    0.2604,
+    0.6979,
+    0.4375
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.2708,
+    0.4167,
+    0.724,
+    0.6406
+   ],
+   "source": "manual"
+  }
+ },
+ "AA_Darkbeast": {
+  "east": {
+   "box": [
+    0.6875,
+    0.2031,
+    0.9948,
+    0.5781
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3372,
+    0.1312,
+    0.6429,
+    0.305
+   ],
+   "source": "guess",
+   "from": [
+    "Cat_Scimitar",
+    "Warg",
+    "Bear_Polar"
+   ]
+  },
+  "south": {
+   "box": [
+    0.3802,
+    0.2344,
+    0.6042,
+    0.7188
+   ],
+   "source": "manual"
+  }
+ },
+ "AA_Dunealisk": {
+  "east": {
+   "box": [
+    0.625,
+    0.4479,
+    0.9323,
+    0.8125
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": null,
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3438,
+    0.526,
+    0.651,
+    0.8646
+   ],
+   "source": "manual"
+  }
+ },
+ "AA_DunealiskClutchMother": {
+  "east": {
+   "box": [
+    0.6823,
+    0.3385,
+    0.9792,
+    0.7344
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": null,
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3281,
+    0.5104,
+    0.6458,
+    0.901
+   ],
+   "source": "manual"
+  }
+ },
+ "AA_DuskProwler": {
+  "east": {
+   "box": [
+    0.6927,
+    0.2865,
+    0.9167,
+    0.5625
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.401,
+    0.1042,
+    0.5833,
+    0.2344
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3958,
+    0.599,
+    0.599,
+    0.7865
+   ],
+   "source": "manual"
+  }
+ },
+ "AA_Feralisk": {
+  "east": {
+   "box": [
+    0.6302,
+    0.4531,
+    0.9167,
+    0.7917
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": null,
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3385,
+    0.5885,
+    0.651,
+    0.8646
+   ],
+   "source": "manual"
+  }
+ },
+ "AA_FeraliskClutchMother": {
+  "east": {
+   "box": [
+    0.6354,
+    0.3646,
+    0.9219,
+    0.6667
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": null,
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3542,
+    0.5156,
+    0.6302,
+    0.7865
+   ],
+   "source": "manual"
+  }
+ },
+ "AA_FrostLynx": {
+  "east": {
+   "box": [
+    0.8021,
+    0.2448,
+    0.974,
+    0.4948
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3377,
+    0.0935,
+    0.6458,
+    0.2797
+   ],
+   "source": "guess",
+   "from": [
+    "Fox_Red",
+    "Fox_Arctic",
+    "Panther"
+   ]
+  },
+  "south": {
+   "box": [
+    0.4063,
+    0.4792,
+    0.5781,
+    0.7344
+   ],
+   "source": "manual"
+  }
+ },
+ "AA_Frostling": {
+  "east": {
+   "box": [
+    0.724,
+    0.2969,
+    0.9375,
+    0.5625
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3655,
+    0.1624,
+    0.625,
+    0.3163
+   ],
+   "source": "guess",
+   "from": [
+    "Cat_Scimitar",
+    "Warg",
+    "Panther"
+   ]
+  },
+  "south": {
+   "box": [
+    0.4115,
+    0.5417,
+    0.599,
+    0.7708
+   ],
+   "source": "manual"
+  }
+ },
+ "AA_Genix": {
+  "east": {
+   "box": [
+    0.7813,
+    0.3073,
+    0.974,
+    0.5417
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.401,
+    0.2031,
+    0.6406,
+    0.3177
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.4167,
+    0.5521,
+    0.6094,
+    0.7135
+   ],
+   "source": "manual"
+  }
+ },
+ "AA_GiantCrownedSilkie": {
+  "east": {
+   "box": [
+    0.5,
+    0.0104,
+    0.8698,
+    0.401
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.2969,
+    0.0104,
+    0.6875,
+    0.3438
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3229,
+    0.0156,
+    0.6563,
+    0.375
+   ],
+   "source": "manual"
+  }
+ },
+ "AA_Gigantelope": {
+  "east": {
+   "box": [
+    0.7031,
+    0.3542,
+    0.974,
+    0.6198
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": null,
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3125,
+    0.3906,
+    0.6615,
+    0.6667
+   ],
+   "source": "manual"
+  }
+ },
+ "AA_Groundrunner": {
+  "east": {
+   "box": [
+    0.599,
+    0.2292,
+    0.9583,
+    0.5625
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3004,
+    0.2012,
+    0.6928,
+    0.3369
+   ],
+   "source": "guess",
+   "from": [
+    "Bear_Grizzly",
+    "Rhinoceros",
+    "Dromedary"
+   ]
+  },
+  "south": {
+   "box": [
+    0.2656,
+    0.2083,
+    0.7083,
+    0.5625
+   ],
+   "source": "manual"
+  }
+ },
+ "AA_IronhuskBeetle": {
+  "east": {
+   "box": [
+    0.7031,
+    0.4063,
+    0.9583,
+    0.6667
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3542,
+    0.0938,
+    0.6146,
+    0.2396
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3542,
+    0.5885,
+    0.6354,
+    0.8385
+   ],
+   "source": "manual"
+  }
+ },
+ "AA_Junglelisk": {
+  "east": {
+   "box": [
+    0.6354,
+    0.4792,
+    0.9167,
+    0.8021
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": null,
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3385,
+    0.599,
+    0.6458,
+    0.8802
+   ],
+   "source": "manual"
+  }
+ },
+ "AA_NightMule": {
+  "east": {
+   "box": [
+    0.776,
+    0.3958,
+    0.9948,
+    0.6198
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3646,
+    0.1146,
+    0.6354,
+    0.3125
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3958,
+    0.5938,
+    0.6302,
+    0.8177
+   ],
+   "source": "manual"
+  }
+ },
+ "AA_NightRam": {
+  "east": {
+   "box": [
+    0.7396,
+    0.3125,
+    0.9948,
+    0.6198
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3906,
+    0.1042,
+    0.625,
+    0.2552
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.4063,
+    0.5573,
+    0.5833,
+    0.7344
+   ],
+   "source": "manual"
+  }
+ },
+ "AA_Nightling": {
+  "east": {
+   "box": [
+    0.7083,
+    0.4427,
+    0.9427,
+    0.724
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": null,
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.349,
+    0.5365,
+    0.6406,
+    0.8802
+   ],
+   "source": "manual"
+  }
+ },
+ "AA_Radyak": {
+  "east": {
+   "box": [
+    0.651,
+    0.3802,
+    0.974,
+    0.651
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3594,
+    0.1771,
+    0.6302,
+    0.3021
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.375,
+    0.4479,
+    0.6042,
+    0.724
+   ],
+   "source": "manual"
+  }
+ },
+ "AA_Ravager": {
+  "east": {
+   "box": [
+    0.6354,
+    0.2188,
+    0.9271,
+    0.4323
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3802,
+    0.2083,
+    0.5781,
+    0.3438
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.375,
+    0.3021,
+    0.6146,
+    0.4896
+   ],
+   "source": "manual"
+  }
+ },
+ "AA_RayHound": {
+  "east": {
+   "box": [
+    0.8281,
+    0.3385,
+    0.9948,
+    0.5208
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3646,
+    0.2813,
+    0.6146,
+    0.3854
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.4271,
+    0.651,
+    0.5833,
+    0.7813
+   ],
+   "source": "manual"
+  }
+ },
+ "AA_RipperHound": {
+  "east": {
+   "box": [
+    0.6667,
+    0.4219,
+    0.9115,
+    0.6719
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": null,
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.4115,
+    0.4219,
+    0.6042,
+    0.6146
+   ],
+   "source": "manual"
+  }
+ },
+ "AA_SandLion": {
+  "east": {
+   "box": [
+    0.6615,
+    0.2552,
+    0.9479,
+    0.5885
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3385,
+    0.0625,
+    0.6719,
+    0.3177
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3906,
+    0.3854,
+    0.6198,
+    0.724
+   ],
+   "source": "manual"
+  }
+ },
+ "AA_SandProwler": {
+  "east": {
+   "box": [
+    0.776,
+    0.4063,
+    0.9844,
+    0.6406
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": null,
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3594,
+    0.6979,
+    0.6198,
+    0.9688
+   ],
+   "source": "manual"
+  }
+ },
+ "AA_SpinedGow": {
+  "east": {
+   "box": [
+    0.5833,
+    0.1615,
+    0.9688,
+    0.4167
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3619,
+    0.0616,
+    0.6417,
+    0.4143
+   ],
+   "source": "guess",
+   "from": [
+    "Horse",
+    "Cow",
+    "Thrumbo"
+   ]
+  },
+  "south": {
+   "box": [
+    0.3177,
+    0.375,
+    0.6823,
+    0.7344
+   ],
+   "source": "manual"
+  }
+ },
+ "AA_Thermadon": {
+  "east": {
+   "box": [
+    0.6146,
+    0.2656,
+    0.9635,
+    0.4896
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3281,
+    0.1458,
+    0.651,
+    0.3542
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3281,
+    0.4688,
+    0.6615,
+    0.7292
+   ],
+   "source": "manual"
+  }
+ },
+ "AA_Thunderbeast": {
+  "east": {
+   "box": [
+    0.7292,
+    0.4115,
+    0.9583,
+    0.6406
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3646,
+    0.2344,
+    0.6302,
+    0.3594
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3906,
+    0.4688,
+    0.5833,
+    0.7396
+   ],
+   "source": "manual"
+  }
+ },
+ "AA_Thunderox": {
+  "east": {
+   "box": [
+    0.7188,
+    0.2656,
+    0.9948,
+    0.6354
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": null,
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3229,
+    0.526,
+    0.6719,
+    0.8177
+   ],
+   "source": "manual"
+  }
+ },
+ "AA_WindBeast": {
+  "east": {
+   "box": [
+    0.7135,
+    0.3958,
+    0.9479,
+    0.6667
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3802,
+    0.2188,
+    0.625,
+    0.375
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3594,
+    0.5313,
+    0.5885,
+    0.7813
+   ],
+   "source": "manual"
+  }
+ },
+ "AEXP_AfricanWildDog": {
+  "east": {
+   "box": [
+    0.625,
+    0.2656,
+    0.974,
+    0.5
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3854,
+    0.125,
+    0.651,
+    0.3542
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3698,
+    0.526,
+    0.651,
+    0.7552
+   ],
+   "source": "manual"
+  }
+ },
+ "AEXP_BlackBear": {
+  "east": {
+   "box": [
+    0.6223,
+    0.3096,
+    0.9855,
+    0.5776
+   ],
+   "source": "guess",
+   "from": [
+    "Bear_Polar",
+    "Bear_Grizzly",
+    "Capybara"
+   ]
+  },
+  "north": {
+   "box": [
+    0.3334,
+    0.159,
+    0.6491,
+    0.3285
+   ],
+   "source": "guess",
+   "from": [
+    "Bear_Polar",
+    "Bear_Grizzly",
+    "Capybara"
+   ]
+  },
+  "south": {
+   "box": [
+    0.3119,
+    0.399,
+    0.6823,
+    0.6974
+   ],
+   "source": "guess",
+   "from": [
+    "Bear_Polar",
+    "Bear_Grizzly",
+    "Capybara"
+   ]
+  }
+ },
+ "AEXP_BlackRhino": {
+  "east": {
+   "box": [
+    0.7135,
+    0.4219,
+    0.9635,
+    0.6719
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": null,
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3281,
+    0.4219,
+    0.651,
+    0.6823
+   ],
+   "source": "manual"
+  }
+ },
+ "AEXP_Camel": {
+  "east": {
+   "box": [
+    0.5934,
+    0.2411,
+    0.9422,
+    0.5319
+   ],
+   "source": "guess",
+   "from": [
+    "Dromedary",
+    "Boomalope",
+    "Bear_Grizzly"
+   ]
+  },
+  "north": {
+   "box": [
+    0.3646,
+    0.0938,
+    0.6719,
+    0.2552
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3958,
+    0.4792,
+    0.6302,
+    0.7552
+   ],
+   "source": "manual"
+  }
+ },
+ "AEXP_CatMaineCoon": {
+  "east": {
+   "box": [
+    0.6979,
+    0.3438,
+    0.9635,
+    0.5573
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3125,
+    0.1667,
+    0.6927,
+    0.3385
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.349,
+    0.4375,
+    0.6406,
+    0.6771
+   ],
+   "source": "manual"
+  }
+ },
+ "AEXP_Cheetah": {
+  "east": {
+   "box": [
+    0.776,
+    0.2969,
+    0.9896,
+    0.5156
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3742,
+    0.1237,
+    0.6331,
+    0.3176
+   ],
+   "source": "guess",
+   "from": [
+    "Panther",
+    "Cougar",
+    "Wolf_Timber"
+   ]
+  },
+  "south": {
+   "box": [
+    0.3438,
+    0.4219,
+    0.625,
+    0.6563
+   ],
+   "source": "manual"
+  }
+ },
+ "AEXP_GermanShepherd": {
+  "east": {
+   "box": [
+    0.6771,
+    0.3333,
+    0.9896,
+    0.526
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3385,
+    0.1667,
+    0.6458,
+    0.3281
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3646,
+    0.526,
+    0.6198,
+    0.849
+   ],
+   "source": "manual"
+  }
+ },
+ "AEXP_Giraffe": {
+  "east": {
+   "box": [
+    0.7031,
+    0.0156,
+    0.9115,
+    0.1823
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3958,
+    0.0052,
+    0.5885,
+    0.1458
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3958,
+    0.0781,
+    0.5938,
+    0.2448
+   ],
+   "source": "manual"
+  }
+ },
+ "AEXP_GreatDane": {
+  "east": {
+   "box": [
+    0.6563,
+    0.25,
+    0.9896,
+    0.526
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3958,
+    0.1563,
+    0.6198,
+    0.3021
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.401,
+    0.599,
+    0.6094,
+    0.9427
+   ],
+   "source": "manual"
+  }
+ },
+ "AEXP_IndianElephant": {
+  "east": {
+   "box": [
+    0.5729,
+    0.1927,
+    0.9271,
+    0.5677
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.375,
+    0.1563,
+    0.6302,
+    0.3281
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3646,
+    0.3646,
+    0.6146,
+    0.7031
+   ],
+   "source": "manual"
+  }
+ },
+ "AEXP_Jaguar": {
+  "east": {
+   "box": [
+    0.692,
+    0.2232,
+    0.9818,
+    0.5133
+   ],
+   "source": "guess",
+   "from": [
+    "Panther",
+    "Cougar",
+    "Wolf_Timber"
+   ]
+  },
+  "north": {
+   "box": [
+    0.3749,
+    0.1116,
+    0.6403,
+    0.3083
+   ],
+   "source": "guess",
+   "from": [
+    "Panther",
+    "Cougar",
+    "Wolf_Timber"
+   ]
+  },
+  "south": {
+   "box": [
+    0.3385,
+    0.4375,
+    0.6458,
+    0.7031
+   ],
+   "source": "manual"
+  }
+ },
+ "AEXP_Lion": {
+  "east": {
+   "box": [
+    0.7969,
+    0.276,
+    0.9896,
+    0.5781
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3438,
+    0.0573,
+    0.6615,
+    0.1875
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3542,
+    0.4219,
+    0.6406,
+    0.6875
+   ],
+   "source": "manual"
+  }
+ },
+ "AEXP_MegaWolverine": {
+  "east": {
+   "box": [
+    0.6875,
+    0.2917,
+    1,
+    0.5781
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3569,
+    0.1568,
+    0.6432,
+    0.3015
+   ],
+   "source": "guess",
+   "from": [
+    "Cat_Scimitar",
+    "Megasloth",
+    "Bear_Polar"
+   ]
+  },
+  "south": {
+   "box": [
+    0.3385,
+    0.4375,
+    0.6458,
+    0.6823
+   ],
+   "source": "manual"
+  }
+ },
+ "AEXP_Moa": {
+  "east": {
+   "box": [
+    0.6458,
+    0.0156,
+    0.8958,
+    0.1771
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3906,
+    0.0365,
+    0.6198,
+    0.2031
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3698,
+    0.0208,
+    0.6146,
+    0.2292
+   ],
+   "source": "manual"
+  }
+ },
+ "AEXP_Quagga": {
+  "east": {
+   "box": [
+    0.7344,
+    0.151,
+    1,
+    0.5729
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3646,
+    0.0142,
+    0.6532,
+    0.3031
+   ],
+   "source": "guess",
+   "from": [
+    "Horse",
+    "Cow",
+    "Alpaca"
+   ]
+  },
+  "south": {
+   "box": [
+    0.3698,
+    0.3281,
+    0.6042,
+    0.7031
+   ],
+   "source": "manual"
+  }
+ },
+ "AEXP_Tapir": {
+  "east": {
+   "box": [
+    0.625,
+    0.1927,
+    1,
+    0.625
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.2866,
+    0.0485,
+    0.7224,
+    0.3545
+   ],
+   "source": "guess",
+   "from": [
+    "WildBoar",
+    "Cow",
+    "Capybara"
+   ]
+  },
+  "south": {
+   "box": [
+    0.2552,
+    0.4688,
+    0.724,
+    0.9792
+   ],
+   "source": "manual"
+  }
+ },
+ "AEXP_Thylacine": {
+  "east": {
+   "box": [
+    0.7604,
+    0.3021,
+    0.9896,
+    0.5469
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.4136,
+    0.1728,
+    0.5892,
+    0.3771
+   ],
+   "source": "guess",
+   "from": [
+    "Wolf_Timber",
+    "Wolf_Arctic",
+    "Panther"
+   ]
+  },
+  "south": {
+   "box": [
+    0.3646,
+    0.625,
+    0.599,
+    0.8906
+   ],
+   "source": "manual"
+  }
+ },
+ "AEXP_WelshTerrier": {
+  "east": {
+   "box": [
+    0.5918,
+    0.313,
+    0.9093,
+    0.5534
+   ],
+   "source": "guess",
+   "from": [
+    "Wolf_Timber",
+    "Wolf_Arctic",
+    "Husky"
+   ]
+  },
+  "north": {
+   "box": [
+    0.4003,
+    0.173,
+    0.5989,
+    0.4375
+   ],
+   "source": "guess",
+   "from": [
+    "Wolf_Timber",
+    "Wolf_Arctic",
+    "Husky"
+   ]
+  },
+  "south": {
+   "box": [
+    0.4029,
+    0.489,
+    0.638,
+    0.8156
+   ],
+   "source": "guess",
+   "from": [
+    "Wolf_Timber",
+    "Wolf_Arctic",
+    "Husky"
+   ]
+  }
+ },
+ "AEXP_Wildebeest": {
+  "east": {
+   "box": [
+    0.64,
+    0.2465,
+    0.9907,
+    0.5988
+   ],
+   "source": "guess",
+   "from": [
+    "Cow",
+    "Horse",
+    "Boomalope"
+   ]
+  },
+  "north": {
+   "box": [
+    0.338,
+    0.097,
+    0.6662,
+    0.3059
+   ],
+   "source": "guess",
+   "from": [
+    "Cow",
+    "Horse",
+    "Boomalope"
+   ]
+  },
+  "south": {
+   "box": [
+    0.2988,
+    0.468,
+    0.6951,
+    0.7887
+   ],
+   "source": "guess",
+   "from": [
+    "Cow",
+    "Horse",
+    "Boomalope"
+   ]
+  }
+ },
+ "AEXP_Zebra": {
+  "east": {
+   "box": [
+    0.6563,
+    0.1875,
+    0.9896,
+    0.5313
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3907,
+    0.0335,
+    0.6159,
+    0.3185
+   ],
+   "source": "guess",
+   "from": [
+    "Horse",
+    "Cow",
+    "Dromedary"
+   ]
+  },
+  "south": {
+   "box": [
+    0.375,
+    0.2448,
+    0.6146,
+    0.5521
+   ],
+   "source": "manual"
+  }
+ },
+ "Bison": {
+  "east": {
+   "box": [
+    0.6354,
+    0.3385,
+    0.9531,
+    0.7292
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": null,
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.349,
+    0.4427,
+    0.651,
+    0.7656
+   ],
+   "source": "manual"
+  }
+ },
+ "BogHound": {
+  "east": {
+   "box": [
+    0.6273,
+    0.2539,
+    0.931,
+    0.5707
+   ],
+   "source": "guess",
+   "from": [
+    "Cat_Scimitar",
+    "Warg",
+    "Wolf_Arctic"
+   ]
+  },
+  "north": {
+   "box": [
+    0.3559,
+    0.0863,
+    0.6427,
+    0.3029
+   ],
+   "source": "guess",
+   "from": [
+    "Cat_Scimitar",
+    "Warg",
+    "Wolf_Arctic"
+   ]
+  },
+  "south": {
+   "box": [
+    0.3542,
+    0.4948,
+    0.651,
+    0.9115
+   ],
+   "source": "manual"
+  }
+ },
+ "BotchJob_UndeadHorse": {
+  "east": {
+   "box": [
+    0.6667,
+    0.1094,
+    0.9583,
+    0.474
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3646,
+    0.0365,
+    0.6094,
+    0.3385
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3802,
+    0.2552,
+    0.6094,
+    0.6198
+   ],
+   "source": "manual"
+  }
+ },
+ "BotchJob_UndeadWarg": {
+  "east": {
+   "box": [
+    0.6771,
+    0.3125,
+    0.9792,
+    0.6146
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3554,
+    0.201,
+    0.6418,
+    0.3921
+   ],
+   "source": "guess",
+   "from": [
+    "Warg",
+    "Cat_Scimitar",
+    "Wolf_Arctic"
+   ]
+  },
+  "south": {
+   "box": [
+    0.3177,
+    0.5052,
+    0.6823,
+    0.8542
+   ],
+   "source": "manual"
+  }
+ },
+ "Caribou": {
+  "east": {
+   "box": [
+    0.5885,
+    0.4167,
+    0.7604,
+    0.5417
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.375,
+    0.3073,
+    0.6302,
+    0.4219
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.4375,
+    0.4375,
+    0.5573,
+    0.6042
+   ],
+   "source": "manual"
+  }
+ },
+ "Deer": {
+  "east": {
+   "box": [
+    0.6354,
+    0.2708,
+    0.8802,
+    0.4844
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3438,
+    0.2135,
+    0.6615,
+    0.3854
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.401,
+    0.3802,
+    0.5885,
+    0.5885
+   ],
+   "source": "manual"
+  }
+ },
+ "Donkey": {
+  "east": {
+   "box": [
+    0.6354,
+    0.2552,
+    0.974,
+    0.5938
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3125,
+    0.1354,
+    0.6771,
+    0.3281
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3594,
+    0.3229,
+    0.6198,
+    0.6146
+   ],
+   "source": "manual"
+  }
+ },
+ "Elk": {
+  "east": {
+   "box": [
+    0.6823,
+    0.3802,
+    0.9063,
+    0.5365
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3542,
+    0.2656,
+    0.6146,
+    0.375
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3958,
+    0.4479,
+    0.5573,
+    0.6719
+   ],
+   "source": "manual"
+  }
+ },
+ "Hippo": {
+  "east": {
+   "box": [
+    0.6927,
+    0.4219,
+    1,
+    0.8125
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3125,
+    0.1094,
+    0.6927,
+    0.2604
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3073,
+    0.4063,
+    0.6771,
+    0.8177
+   ],
+   "source": "manual"
+  }
+ },
+ "Ibex": {
+  "east": {
+   "box": [
+    0.5938,
+    0.3021,
+    0.9948,
+    0.5365
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.375,
+    0.1302,
+    0.6458,
+    0.3958
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3958,
+    0.3854,
+    0.625,
+    0.7188
+   ],
+   "source": "manual"
+  }
+ },
+ "LabradorRetriever": {
+  "east": {
+   "box": [
+    0.5926,
+    0.2636,
+    0.955,
+    0.5475
+   ],
+   "source": "guess",
+   "from": [
+    "Wolf_Timber",
+    "Wolf_Arctic",
+    "Lynx"
+   ]
+  },
+  "north": {
+   "box": [
+    0.3673,
+    0.169,
+    0.6331,
+    0.4009
+   ],
+   "source": "guess",
+   "from": [
+    "Wolf_Timber",
+    "Wolf_Arctic",
+    "Lynx"
+   ]
+  },
+  "south": {
+   "box": [
+    0.3545,
+    0.4581,
+    0.6413,
+    0.7463
+   ],
+   "source": "guess",
+   "from": [
+    "Wolf_Timber",
+    "Wolf_Arctic",
+    "Lynx"
+   ]
+  }
+ },
+ "Megaspider": {
+  "east": {
+   "box": [
+    0.4948,
+    0.1927,
+    0.974,
+    0.599
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.2135,
+    0.1667,
+    0.7708,
+    0.4115
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.2749,
+    0.4338,
+    0.6989,
+    0.8485
+   ],
+   "source": "guess",
+   "from": [
+    "Spelopede",
+    "Megascarab"
+   ]
+  }
+ },
+ "Moose": {
+  "east": {
+   "box": [
+    0.6667,
+    0.3906,
+    0.8958,
+    0.6042
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.375,
+    0.2188,
+    0.599,
+    0.3698
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.4167,
+    0.3958,
+    0.5729,
+    0.651
+   ],
+   "source": "manual"
+  }
+ },
+ "Muffalo": {
+  "east": {
+   "box": [
+    0.6354,
+    0.3281,
+    0.901,
+    0.7344
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": null,
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3385,
+    0.3854,
+    0.6302,
+    0.7813
+   ],
+   "source": "manual"
+  }
+ },
+ "Muskox": {
+  "east": {
+   "box": [
+    0.6458,
+    0.3073,
+    0.9844,
+    0.7813
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": null,
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.2682,
+    0.3286,
+    0.7222,
+    0.7848
+   ],
+   "source": "guess",
+   "from": [
+    "Bear_Grizzly",
+    "Bear_Polar",
+    "Rhinoceros"
+   ]
+  }
+ },
+ "Ostrich": {
+  "east": {
+   "box": [
+    0.5222,
+    0.1433,
+    0.9366,
+    0.448
+   ],
+   "source": "guess",
+   "from": [
+    "AA_MeadowAve",
+    "AA_DesertAve",
+    "AA_NightAve"
+   ]
+  },
+  "north": {
+   "box": [
+    0.3341,
+    0.0599,
+    0.6736,
+    0.4111
+   ],
+   "source": "guess",
+   "from": [
+    "AA_MeadowAve",
+    "AA_DesertAve",
+    "AA_NightAve"
+   ]
+  },
+  "south": {
+   "box": [
+    0.3802,
+    0.1042,
+    0.6146,
+    0.5052
+   ],
+   "source": "manual"
+  }
+ },
+ "Panda": {
+  "east": {
+   "box": [
+    0.6146,
+    0.3229,
+    0.8958,
+    0.6458
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3111,
+    0.1501,
+    0.6775,
+    0.3378
+   ],
+   "source": "guess",
+   "from": [
+    "Bear_Polar",
+    "Bear_Grizzly",
+    "Capybara"
+   ]
+  },
+  "south": {
+   "box": [
+    0.2998,
+    0.3936,
+    0.6939,
+    0.709
+   ],
+   "source": "guess",
+   "from": [
+    "Bear_Polar",
+    "Bear_Grizzly",
+    "Capybara"
+   ]
+  }
+ },
+ "Pig": {
+  "east": {
+   "box": [
+    0.6354,
+    0.2344,
+    0.9792,
+    0.6563
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.265,
+    0.0631,
+    0.723,
+    0.2832
+   ],
+   "source": "guess",
+   "from": [
+    "Cow",
+    "Bear_Polar",
+    "Bear_Grizzly"
+   ]
+  },
+  "south": {
+   "box": [
+    0.2656,
+    0.6042,
+    0.7031,
+    0.901
+   ],
+   "source": "manual"
+  }
+ },
+ "RG_Hemolope": {
+  "east": {
+   "box": [
+    0.6979,
+    0.2031,
+    1,
+    0.474
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3021,
+    0.1458,
+    0.6719,
+    0.3229
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3594,
+    0.3385,
+    0.6302,
+    0.5885
+   ],
+   "source": "manual"
+  }
+ },
+ "RG_Neutrolope": {
+  "east": {
+   "box": [
+    0.6458,
+    0.2031,
+    1,
+    0.4635
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3333,
+    0.1406,
+    0.6667,
+    0.3281
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3802,
+    0.3385,
+    0.6094,
+    0.6042
+   ],
+   "source": "manual"
+  }
+ },
+ "RG_Synthetion": {
+  "east": {
+   "box": [
+    0.6094,
+    0.2813,
+    0.9896,
+    0.4896
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3385,
+    0.1042,
+    0.6719,
+    0.2656
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3542,
+    0.4427,
+    0.6563,
+    0.6823
+   ],
+   "source": "manual"
+  }
+ },
+ "RK_KingHamster": {
+  "east": {
+   "box": [
+    0.5305,
+    0.445,
+    0.7955,
+    0.707
+   ],
+   "source": "guess",
+   "from": [
+    "Rhinoceros",
+    "WildBoar",
+    "Bear_Grizzly"
+   ]
+  },
+  "north": {
+   "box": [
+    0.3577,
+    0.2956,
+    0.6312,
+    0.4124
+   ],
+   "source": "guess",
+   "from": [
+    "Rhinoceros",
+    "WildBoar",
+    "Bear_Grizzly"
+   ]
+  },
+  "south": {
+   "box": [
+    0.3542,
+    0.5104,
+    0.6302,
+    0.7552
+   ],
+   "source": "manual"
+  }
+ },
+ "Tiger": {
+  "east": {
+   "box": [
+    0.7292,
+    0.3021,
+    0.9896,
+    0.5625
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3559,
+    0.0404,
+    0.6524,
+    0.2586
+   ],
+   "source": "guess",
+   "from": [
+    "Panther",
+    "Cougar",
+    "Wolf_Timber"
+   ]
+  },
+  "south": {
+   "box": [
+    0.327,
+    0.4386,
+    0.6688,
+    0.733
+   ],
+   "source": "guess",
+   "from": [
+    "Panther",
+    "Cougar",
+    "Wolf_Timber"
+   ]
+  }
+ },
+ "Toxalope": {
+  "east": {
+   "box": [
+    0.7292,
+    0.2656,
+    0.9688,
+    0.5417
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.349,
+    0.1719,
+    0.625,
+    0.3385
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3594,
+    0.4219,
+    0.6406,
+    0.6875
+   ],
+   "source": "manual"
+  }
+ },
+ "VAEWaste_Toxbear": {
+  "east": {
+   "box": [
+    0.6823,
+    0.2396,
+    0.9844,
+    0.6823
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": null,
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.2656,
+    0.3438,
+    0.7135,
+    0.7604
+   ],
+   "source": "manual"
+  }
+ },
+ "VAEWaste_Toxlion": {
+  "east": {
+   "box": [
+    0.724,
+    0.2344,
+    0.9844,
+    0.599
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": null,
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3641,
+    0.4798,
+    0.6352,
+    0.7291
+   ],
+   "source": "guess",
+   "from": [
+    "Cat_Scimitar",
+    "Wolf_Timber",
+    "Wolf_Arctic"
+   ]
+  }
+ },
+ "VAEWaste_Wasteboar": {
+  "east": {
+   "box": [
+    0.6823,
+    0.3073,
+    0.9948,
+    0.6615
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": null,
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.2865,
+    0.4948,
+    0.7188,
+    0.8698
+   ],
+   "source": "manual"
+  }
+ },
+ "VAEWaste_Wastedeer": {
+  "east": {
+   "box": [
+    0.6458,
+    0.4271,
+    0.9063,
+    0.651
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.4115,
+    0.1667,
+    0.6458,
+    0.3698
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3177,
+    0.3802,
+    0.5313,
+    0.6198
+   ],
+   "source": "manual"
+  }
+ },
+ "VAEWaste_Wasteffalo": {
+  "east": {
+   "box": [
+    0.5313,
+    0.3698,
+    0.8177,
+    0.7135
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": null,
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.224,
+    0.4531,
+    0.5208,
+    0.7813
+   ],
+   "source": "manual"
+  }
+ },
+ "VFEI2_Acidspitter": {
+  "east": {
+   "box": [
+    0.7604,
+    0.4063,
+    0.9792,
+    0.6875
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.375,
+    0.0885,
+    0.6198,
+    0.2708
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3438,
+    0.5208,
+    0.6458,
+    0.8177
+   ],
+   "source": "manual"
+  }
+ },
+ "VFEI2_BlackEmpress": {
+  "east": {
+   "box": [
+    0.2969,
+    0.0313,
+    0.8698,
+    0.4844
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3438,
+    0.0469,
+    0.6302,
+    0.4219
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3281,
+    0.0729,
+    0.6563,
+    0.6563
+   ],
+   "source": "manual"
+  }
+ },
+ "VFEI2_BlackQueen": {
+  "east": {
+   "box": [
+    0.625,
+    0.151,
+    0.8542,
+    0.4375
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3906,
+    0.0938,
+    0.6458,
+    0.3125
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3906,
+    0.2292,
+    0.6406,
+    0.4583
+   ],
+   "source": "manual"
+  }
+ },
+ "VFEI2_Empress": {
+  "east": {
+   "box": [
+    0.2396,
+    0.099,
+    0.7292,
+    0.4688
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.229,
+    0.1233,
+    0.7571,
+    0.5047
+   ],
+   "source": "guess",
+   "from": [
+    "Spelopede",
+    "Megascarab"
+   ]
+  },
+  "south": {
+   "box": [
+    0.2135,
+    0.1198,
+    0.7396,
+    0.5417
+   ],
+   "source": "manual"
+  }
+ },
+ "VFEI2_Fuelmite": {
+  "east": {
+   "box": [
+    0.6146,
+    0.1927,
+    0.9948,
+    0.5313
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3646,
+    0.0313,
+    0.651,
+    0.3906
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.4063,
+    0.3125,
+    0.6146,
+    0.7135
+   ],
+   "source": "manual"
+  }
+ },
+ "VFEI2_Gigalocust": {
+  "east": {
+   "box": [
+    0.6094,
+    0.2396,
+    0.974,
+    0.6042
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.2292,
+    0.0938,
+    0.7448,
+    0.3438
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.2917,
+    0.4375,
+    0.7188,
+    0.9219
+   ],
+   "source": "manual"
+  }
+ },
+ "VFEI2_Gigamite": {
+  "east": {
+   "box": [
+    0.7292,
+    0.4219,
+    0.9531,
+    0.7083
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3802,
+    0.0573,
+    0.6198,
+    0.2708
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3542,
+    0.6563,
+    0.6458,
+    0.9115
+   ],
+   "source": "manual"
+  }
+ },
+ "VFEI2_Hellbeetle": {
+  "east": {
+   "box": [
+    0.5,
+    0.2552,
+    0.974,
+    0.625
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.2587,
+    0.18,
+    0.7602,
+    0.5309
+   ],
+   "source": "guess",
+   "from": [
+    "Spelopede",
+    "Megascarab"
+   ]
+  },
+  "south": {
+   "box": [
+    0.2457,
+    0.4176,
+    0.7247,
+    0.8671
+   ],
+   "source": "guess",
+   "from": [
+    "Spelopede",
+    "Megascarab"
+   ]
+  }
+ },
+ "VFEI2_Ironclad": {
+  "east": {
+   "box": [
+    0.4531,
+    0.099,
+    0.9635,
+    0.7917
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.1771,
+    0.0365,
+    0.7969,
+    0.4323
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.1979,
+    0.0625,
+    0.8021,
+    0.7604
+   ],
+   "source": "manual"
+  }
+ },
+ "VFEI2_Megapede": {
+  "east": {
+   "box": [
+    0.6198,
+    0.1927,
+    1,
+    0.651
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3385,
+    0.0365,
+    0.6406,
+    0.3125
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3125,
+    0.4063,
+    0.6927,
+    0.8438
+   ],
+   "source": "manual"
+  }
+ },
+ "VFEI2_Megawasp": {
+  "east": {
+   "box": [
+    0.5104,
+    0.1615,
+    0.9635,
+    0.6406
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3125,
+    0.1198,
+    0.6979,
+    0.4323
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3073,
+    0.3906,
+    0.7083,
+    0.9167
+   ],
+   "source": "manual"
+  }
+ },
+ "VFEI2_Patriarch": {
+  "east": {
+   "box": [
+    0.2292,
+    0.1458,
+    0.7969,
+    0.5104
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.276,
+    0.099,
+    0.7292,
+    0.3958
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.276,
+    0.1615,
+    0.7344,
+    0.6354
+   ],
+   "source": "manual"
+  }
+ },
+ "VFEI2_Queen": {
+  "east": {
+   "box": [
+    0.6458,
+    0.0052,
+    0.9531,
+    0.3229
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3177,
+    0.0208,
+    0.6667,
+    0.2865
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3125,
+    0.0729,
+    0.6719,
+    0.4271
+   ],
+   "source": "manual"
+  }
+ },
+ "VFEI2_RoyalMegaspider": {
+  "east": {
+   "box": [
+    0.5469,
+    0.1615,
+    0.9323,
+    0.6094
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.2813,
+    0.0833,
+    0.7135,
+    0.4583
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.2708,
+    0.2969,
+    0.7083,
+    0.776
+   ],
+   "source": "manual"
+  }
+ },
+ "VFEI2_RoyalSpelopede": {
+  "east": {
+   "box": [
+    0.5521,
+    0.349,
+    0.8646,
+    0.7396
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3385,
+    0.1927,
+    0.6667,
+    0.4167
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3021,
+    0.5104,
+    0.7083,
+    0.849
+   ],
+   "source": "manual"
+  }
+ },
+ "VFEI2_Silverfish": {
+  "east": {
+   "box": [
+    0.5156,
+    0.3073,
+    0.9115,
+    0.5521
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": null,
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3021,
+    0.2917,
+    0.7135,
+    0.4688
+   ],
+   "source": "manual"
+  }
+ },
+ "VFEI2_Tankroach": {
+  "east": {
+   "box": [
+    0.5469,
+    0.1406,
+    0.9896,
+    0.8021
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3125,
+    0.0313,
+    0.6771,
+    0.3333
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.1458,
+    0.1615,
+    0.8698,
+    0.9167
+   ],
+   "source": "manual"
+  }
+ },
+ "VFEI2_Teramantis": {
+  "east": {
+   "box": [
+    0.625,
+    0.2083,
+    0.8698,
+    0.5729
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.375,
+    0.125,
+    0.6146,
+    0.3958
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.4063,
+    0.3542,
+    0.6042,
+    0.8125
+   ],
+   "source": "manual"
+  }
+ },
+ "VFEI2_Titantick": {
+  "east": {
+   "box": [
+    0.6406,
+    0.5208,
+    0.9115,
+    0.7969
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": null,
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3333,
+    0.625,
+    0.6927,
+    0.8906
+   ],
+   "source": "manual"
+  }
+ },
+ "VFEI2_Venomite": {
+  "east": {
+   "box": [
+    0.5104,
+    0.1406,
+    0.9167,
+    0.7552
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.272,
+    0.1112,
+    0.7172,
+    0.5165
+   ],
+   "source": "guess",
+   "from": [
+    "Spelopede",
+    "Megascarab"
+   ]
+  },
+  "south": {
+   "box": [
+    0.2821,
+    0.4041,
+    0.6926,
+    0.9048
+   ],
+   "source": "guess",
+   "from": [
+    "Spelopede",
+    "Megascarab"
+   ]
+  }
+ },
+ "Wolf_Great": {
+  "east": {
+   "box": [
+    0.6875,
+    0.3542,
+    0.9896,
+    0.6302
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3542,
+    0.0729,
+    0.6563,
+    0.276
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3542,
+    0.599,
+    0.6354,
+    0.9219
+   ],
+   "source": "manual"
+  }
+ },
+ "Yak": {
+  "east": {
+   "box": [
+    0.6771,
+    0.3438,
+    0.9531,
+    0.6771
+   ],
+   "source": "manual"
+  },
+  "north": {
+   "box": [
+    0.3333,
+    0.1823,
+    0.6823,
+    0.3073
+   ],
+   "source": "manual"
+  },
+  "south": {
+   "box": [
+    0.3229,
+    0.5833,
+    0.6875,
+    0.8698
+   ],
+   "source": "manual"
+  }
+ }
+}

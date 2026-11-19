@@ -22,16 +22,28 @@ sprite must use the same framing as the animal's body texture. Any mod's `Textur
    most alike, preferring similar body size and keeping body + helmet of a tier from one donor. Ranked candidates are
    kept for review; `tools/donor_overrides.json` (`{"Target": {"Body/Plate": "Horse", "Head/Flak": null}}`) replaces
    picks. SHEET_DIR gets review sheets: each target beside its donors wearing the armor.
-4. Mark body parts (torso / head / tail / hump boxes per direction), with a review sheet. *(to do)*
-5. Warp each part, clip to the target silhouette, redraw outlines. *(to do)*
+4. **Head boxes.** The warp needs one landmark per direction: the head (body armor maps the silhouette minus the
+   head, helmets map head to head). Silhouette shape alone can't find it on chunky animals, so
+   `python -I tools/landmarks.py [SHEET_DIR]` writes `tools/landmarks.json` from donors' helmet sprites ("sprite"),
+   carries those over to the other animals by silhouette similarity ("guess"), and applies
+   `tools/landmark_overrides.json` ("manual"). `python -I tools/landmark_editor.py` writes
+   `Export/landmark_editor.html`, a local drag-a-box page that saves that overrides file.
+5. **Warp.** `python -I tools/warp.py [SHEET_DIR] [group|all] [Target,...]` writes
+   `Export/Warped/<Body|Head>/<Tier>/<Target>/<Target>_<rot>.png` (+ `m` masks) at the donor sprite's resolution in
+   the target's framing. Each direction uses a piecewise-linear map anchored on the silhouette box and the head box
+   (helmets: head box only); where only one of the two animals shows its head, that head is left out of the map. The
+   result is clipped to the target silhouette (fur fringe smoothed, grown 2px) and the cut edge is redrawn in the
+   donor's outline colour. SHEET_DIR gets `warp_<group>_<n>.png`: donor wearing the armor beside the result.
 6. Write `Textures/Things/Pawn/Animal/Apparel/...` and a patch adding `defName<X>` tags. *(to do)*
 
 ## tools/
 
 - `targets.json` / `targets.py`: which animals we generate for (see step 2).
 - `select_donors.py`, `donors.json`, `donor_overrides.json`: donor picks (see step 3).
+- `landmarks.py`, `landmarks.json`, `landmark_overrides.json`, `landmark_editor.py`: head boxes (see step 4).
+- `warp.py`: the warp (see step 5).
 - `export_sheet.py targets|donors OUT.png [rot] [group]`: review sheets of the export; `donors` draws existing armor
   over each donor's exported body.
 - `contact_sheet.py OUT.png Horse,Alpaca,...`: existing armor drawn over vanilla art (LudeonPublicArtAssets).
 - `warp_prototype.py OUT.png`: first warp test (whole-silhouette, column by column). Fine for near-identical body
-  plans (Horse → Donkey, Deer); covers heads and humps when they differ (Dromedary, Husky), hence step 4.
+  plans (Horse → Donkey, Deer); covers heads and humps when they differ (Dromedary, Husky), hence the head boxes.
