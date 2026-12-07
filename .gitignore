@@ -4,7 +4,7 @@ Export/
 # Review sheets (tools/warp.py SHEET_DIR) show other mods' art too
 Review/
 
-# C# build output (dotnet build AnimalApparelMoreTextures.csproj -c 1.6); the exporter DLL is dev-only
+# C# build output (BuildForTesting.ps1); the exporter DLL is dev-only
 obj/
 bin/
 1.6/Assemblies/
